@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd0f1627ba17",
+  "name": "Name der Organisation",
+  "type": "text",
+  "x": 13481,
+  "y": -9105,
+  "width": 199.99999999999636,
+  "height": 25,
+  "rotation": 0,
+  "selrect": {
+    "x": 13481,
+    "y": -9105,
+    "width": 199.99999999999636,
+    "height": 25,
+    "x1": 13481,
+    "y1": -9105,
+    "x2": 13680.999999999996,
+    "y2": -9080
+  },
+  "points": [
+    {
+      "x": 13481,
+      "y": -9105
+    },
+    {
+      "x": 13680.999999999996,
+      "y": -9105
+    },
+    {
+      "x": 13680.999999999996,
+      "y": -9080
+    },
+    {
+      "x": 13481,
+      "y": -9080
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd0f1627ba01",
+  "frameId": "027aa980-7c8e-8028-8008-dd0dd5d61e8f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Name der Organisation"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 13481,
+      "y": -9085.5,
+      "width": 175.7578125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 175.7578125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Name der Organisation"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

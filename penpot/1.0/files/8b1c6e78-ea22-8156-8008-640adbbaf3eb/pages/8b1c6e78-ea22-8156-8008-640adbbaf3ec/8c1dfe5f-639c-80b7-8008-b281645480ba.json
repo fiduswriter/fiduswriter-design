@@ -1,0 +1,94 @@
+{
+  "id": "8c1dfe5f-639c-80b7-8008-b281645480ba",
+  "name": "Group",
+  "type": "group",
+  "x": 11161,
+  "y": -11504,
+  "width": 1188,
+  "height": 627,
+  "rotation": 0,
+  "selrect": {
+    "x": 11161,
+    "y": -11504,
+    "width": 1188,
+    "height": 627,
+    "x1": 11161,
+    "y1": -11504,
+    "x2": 12349,
+    "y2": -10877
+  },
+  "points": [
+    {
+      "x": 11161,
+      "y": -11504
+    },
+    {
+      "x": 12349,
+      "y": -11504
+    },
+    {
+      "x": 12349,
+      "y": -10877
+    },
+    {
+      "x": 11161,
+      "y": -10877
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "8c1dfe5f-639c-80b7-8008-b28ca543a234",
+  "frameId": "027aa980-7c8e-8028-8008-d6fc5a5760bc",
+  "flipX": false,
+  "flipY": false,
+  "index": 49,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "8c1dfe5f-639c-80b7-8008-b281645480bb",
+    "8c1dfe5f-639c-80b7-8008-b283d6072ed3",
+    "8c1dfe5f-639c-80b7-8008-b281645480c1",
+    "8c1dfe5f-639c-80b7-8008-b289866064c8",
+    "8c1dfe5f-639c-80b7-8008-b289b81ab10d",
+    "8c1dfe5f-639c-80b7-8008-b289f0f2a57f",
+    "8c1dfe5f-639c-80b7-8008-b29ecf19e17e",
+    "8c1dfe5f-639c-80b7-8008-b29eed710fd4",
+    "8c1dfe5f-639c-80b7-8008-b29f0e9ff4f8",
+    "8c1dfe5f-639c-80b7-8008-b29f3210f1fe",
+    "8c1dfe5f-639c-80b7-8008-b29f564becd0",
+    "8c1dfe5f-639c-80b7-8008-b284564d2c21",
+    "8c1dfe5f-639c-80b7-8008-b2847ccbd2e7",
+    "8c1dfe5f-639c-80b7-8008-b284ab42f96e",
+    "8c1dfe5f-639c-80b7-8008-b28516a337f3",
+    "8c1dfe5f-639c-80b7-8008-b28568629fb8",
+    "8c1dfe5f-639c-80b7-8008-b285b4418b5f",
+    "8c1dfe5f-639c-80b7-8008-b285c8efebe2",
+    "8c1dfe5f-639c-80b7-8008-b28623a92d63",
+    "8c1dfe5f-639c-80b7-8008-b28678b41351",
+    "8c1dfe5f-639c-80b7-8008-b2868ca40323",
+    "8c1dfe5f-639c-80b7-8008-b28882a0a683",
+    "8c1dfe5f-639c-80b7-8008-b288adf7d6d0",
+    "8c1dfe5f-639c-80b7-8008-b288dbb5d48e",
+    "8c1dfe5f-639c-80b7-8008-b28920cb7ac5",
+    "8c1dfe5f-639c-80b7-8008-b2894d41cb86"
+  ]
+}

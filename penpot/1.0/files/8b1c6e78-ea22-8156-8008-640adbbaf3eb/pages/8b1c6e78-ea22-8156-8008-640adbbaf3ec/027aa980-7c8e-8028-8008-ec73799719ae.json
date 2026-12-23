@@ -1,0 +1,297 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec73799719ae",
+  "name": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
+  "type": "text",
+  "x": 16634,
+  "y": 1085.999999999999,
+  "width": 186,
+  "height": 141,
+  "rotation": 0,
+  "selrect": {
+    "x": 16634,
+    "y": 1085.999999999999,
+    "width": 186,
+    "height": 141,
+    "x1": 16634,
+    "y1": 1085.999999999999,
+    "x2": 16820,
+    "y2": 1226.999999999999
+  },
+  "points": [
+    {
+      "x": 16634,
+      "y": 1085.999999999999
+    },
+    {
+      "x": 16820,
+      "y": 1085.999999999999
+    },
+    {
+      "x": 16820,
+      "y": 1226.999999999999
+    },
+    {
+      "x": 16634,
+      "y": 1226.999999999999
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec73799719ab",
+  "frameId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.5",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. "
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 16634,
+      "y": 1105.999999999999,
+      "width": 153.78125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 0.5,
+      "x2": 153.78125,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Lorem ipsum dolor sit "
+    },
+    {
+      "x": 16634,
+      "y": 1126.999999999999,
+      "width": 123.375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 21.5,
+      "x2": 123.375,
+      "y2": 41,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "amet, consetetur "
+    },
+    {
+      "x": 16634,
+      "y": 1147.999999999999,
+      "width": 182.6796875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 42.5,
+      "x2": 182.6796875,
+      "y2": 62,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "sadipscing elitr, sed diam "
+    },
+    {
+      "x": 16634,
+      "y": 1168.999999999999,
+      "width": 171.390625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 63.5,
+      "x2": 171.390625,
+      "y2": 83,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "nonumy eirmod tempor "
+    },
+    {
+      "x": 16634,
+      "y": 1189.999999999999,
+      "width": 144.203125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 84.5,
+      "x2": 144.203125,
+      "y2": 104,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "invidunt ut labore et "
+    },
+    {
+      "x": 16634,
+      "y": 1210.999999999999,
+      "width": 174.265625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 105.5,
+      "x2": 174.265625,
+      "y2": 125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "dolore magna aliquyam "
+    },
+    {
+      "x": 16634,
+      "y": 1231.999999999999,
+      "width": 173.578125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 126.5,
+      "x2": 173.578125,
+      "y2": 146,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "erat, sed diam voluptua. "
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

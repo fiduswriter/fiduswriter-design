@@ -1,0 +1,215 @@
+{
+  "id": "672ea398-b462-80df-8008-b69b47248bb5",
+  "name": "FIDUS, Pandoc JSON (json), ODT (odt), DOCX (docx), \nZip Dateien (in einem dieser Formate), Bilder, Bibtex Datei",
+  "type": "text",
+  "x": 7513,
+  "y": -11137,
+  "width": 442,
+  "height": 82,
+  "rotation": 0,
+  "selrect": {
+    "x": 7513,
+    "y": -11137,
+    "width": 442,
+    "height": 82,
+    "x1": 7513,
+    "y1": -11137,
+    "x2": 7955,
+    "y2": -11055
+  },
+  "points": [
+    {
+      "x": 7513,
+      "y": -11137
+    },
+    {
+      "x": 7955,
+      "y": -11137
+    },
+    {
+      "x": 7955,
+      "y": -11055
+    },
+    {
+      "x": 7513,
+      "y": -11055
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "672ea398-b462-80df-8008-b69b47248baf",
+  "frameId": "027aa980-7c8e-8028-8008-d6f95a9df13f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "FIDUS, Pandoc JSON (json), ODT (odt), DOCX (docx), "
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Zip Dateien (in einem dieser Formate), Bilder, Bibtex Datei"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "9oiec",
+            "fontSize": "15",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 7513,
+      "y": -11111.5,
+      "width": 390.5703125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 4,
+      "x2": 390.5703125,
+      "y2": 25.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "FIDUS, Pandoc JSON (json), ODT (odt), DOCX (docx), "
+    },
+    {
+      "x": 7513,
+      "y": -11081.5,
+      "width": 432.8984375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 34,
+      "x2": 432.8984375,
+      "y2": 55.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Zip Dateien (in einem dieser Formate), Bilder, Bibtex Datei"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

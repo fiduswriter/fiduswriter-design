@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e374fa6a5e6c",
+  "name": "Nach rechts drehen",
+  "type": "text",
+  "x": 7850,
+  "y": -7254.848426336318,
+  "width": 143,
+  "height": 13,
+  "rotation": 0,
+  "selrect": {
+    "x": 7850,
+    "y": -7254.848426336318,
+    "width": 143,
+    "height": 13,
+    "x1": 7850,
+    "y1": -7254.848426336318,
+    "x2": 7993,
+    "y2": -7241.848426336318
+  },
+  "points": [
+    {
+      "x": 7850,
+      "y": -7254.848426336318
+    },
+    {
+      "x": 7993,
+      "y": -7254.848426336318
+    },
+    {
+      "x": 7993,
+      "y": -7241.848426336318
+    },
+    {
+      "x": 7850,
+      "y": -7241.848426336318
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e374fa6a5e66",
+  "frameId": "027aa980-7c8e-8028-8008-e373fafed828",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Nach rechts drehen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 7850,
+      "y": -7236.848426336318,
+      "width": 137.9765625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 137.9765625,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Nach rechts drehen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

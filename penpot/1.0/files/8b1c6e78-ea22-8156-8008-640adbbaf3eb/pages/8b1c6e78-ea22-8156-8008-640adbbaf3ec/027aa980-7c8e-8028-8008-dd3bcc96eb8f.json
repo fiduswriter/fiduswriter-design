@@ -1,0 +1,88 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd3bcc96eb8f",
+  "name": "Group",
+  "type": "group",
+  "x": 1144,
+  "y": -5702,
+  "width": 1438,
+  "height": 398,
+  "rotation": 0,
+  "selrect": {
+    "x": 1144,
+    "y": -5702,
+    "width": 1438,
+    "height": 398,
+    "x1": 1144,
+    "y1": -5702,
+    "x2": 2582,
+    "y2": -5304
+  },
+  "points": [
+    {
+      "x": 1144,
+      "y": -5702
+    },
+    {
+      "x": 2582,
+      "y": -5702
+    },
+    {
+      "x": 2582,
+      "y": -5304
+    },
+    {
+      "x": 1144,
+      "y": -5304
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ec83fd9f-8273-8018-8008-c0f9b26421b6",
+  "frameId": "ec83fd9f-8273-8018-8008-c0f9b26421b6",
+  "flipX": false,
+  "flipY": false,
+  "index": 50,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-dd3baefa341b",
+    "027aa980-7c8e-8028-8008-dd3baefa3420",
+    "027aa980-7c8e-8028-8008-dd3baefa3421",
+    "027aa980-7c8e-8028-8008-dd3baefa3422",
+    "027aa980-7c8e-8028-8008-dd3cfb08ffbe",
+    "027aa980-7c8e-8028-8008-dd3baefa3423",
+    "027aa980-7c8e-8028-8008-dd3baefa3425",
+    "027aa980-7c8e-8028-8008-dd3baefa3426",
+    "027aa980-7c8e-8028-8008-dd3baefa3427",
+    "027aa980-7c8e-8028-8008-dd3baefa342b",
+    "027aa980-7c8e-8028-8008-dd3baefa342e",
+    "027aa980-7c8e-8028-8008-dd3cc5993311",
+    "027aa980-7c8e-8028-8008-dd3baefa3434",
+    "027aa980-7c8e-8028-8008-dd3baefa3435",
+    "027aa980-7c8e-8028-8008-dd3baefa3436",
+    "027aa980-7c8e-8028-8008-dd3baefa3437",
+    "027aa980-7c8e-8028-8008-dd3baefa343a",
+    "027aa980-7c8e-8028-8008-dd3baefa3443",
+    "027aa980-7c8e-8028-8008-dd3baefa3446",
+    "027aa980-7c8e-8028-8008-dd3baefa3449"
+  ]
+}

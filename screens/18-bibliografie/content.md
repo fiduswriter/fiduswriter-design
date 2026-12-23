@@ -1,0 +1,144 @@
+# Bibliografie
+
+- Board ID: `027aa980-7c8e-8028-8008-d7dbc1c55447`
+- Size: 1920×1080 px
+- Position on canvas: x=841, y=-10168
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BIBLIOGRAFIE
+- Neue Quelle registrieren
+- Bibliografie importieren
+- Alle Kategorien
+- Kategorie bearbeiten
+- Bibliografie durchsuchen
+- Dokumententyp
+- Veröffentlicht
+- Titel
+- Shortcode
+- Autor
+- A University of Arizona Web Exhibit
+- The Bisbee Deportation of 1917 ---
+- 1997
+- Bonnard, Sheila
+- Anderes
+- bonnand97
+- Artikel
+- The Hispanic Challenge
+- huntington04
+- Frank, Andre Gunder
+- 1975
+- Development and
+- Underdevelopment in the New World: Smith and Marx vs. the Weberians
+- 1975
+- Huntington, Samuel P.
+- Artikel
+- frank75
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [rect] Rectangle
+  - [text] The Bisbee Deportation of 1917 --- 
+A University of Arizona Web Exhibit
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [text] Anderes
+  - [text] Dokumententyp
+  - [text] 1997
+  - [text] 1975
+  - [text] Veröffentlicht
+  - [text] Titel
+  - [rect] Rectangle
+  - [text] 1975
+  - [path] Rectangle
+  - [text] Artikel
+  - [rect] Rectangle
+  - [text] The Hispanic Challenge
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Artikel
+  - [text] Shortcode
+  - [text] bonnand97
+  - [text] huntington04
+  - [text] frank75
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Kategorie bearbeiten
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [text] Neue Quelle registrieren
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [text] Bibliografie importieren
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Alle Kategorien
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] BIBLIOGRAFIE
+  - [group] Group
+    - [text] Autor
+  - [group] Group
+    - [text] Bonnard, Sheila
+  - [group] Group
+    - [text] Frank, Andre Gunder
+  - [group] Group
+    - [text] Huntington, Samuel P.
+  - [text] Development and
+Underdevelopment in the New World: Smith and Marx vs. the Weberians
+
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [text] Bibliografie durchsuchen
+  - [group] arrow-up-short-wide-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path

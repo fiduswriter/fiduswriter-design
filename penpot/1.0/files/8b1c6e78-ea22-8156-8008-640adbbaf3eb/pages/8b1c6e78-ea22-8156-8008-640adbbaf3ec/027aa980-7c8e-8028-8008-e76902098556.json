@@ -1,0 +1,145 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e76902098556",
+  "name": "Betonung",
+  "type": "text",
+  "x": 9567.01211142968,
+  "y": 5438.545222791097,
+  "width": 68,
+  "height": 17,
+  "rotation": 0,
+  "selrect": {
+    "x": 9567.01211142968,
+    "y": 5438.545222791097,
+    "width": 68,
+    "height": 17,
+    "x1": 9567.01211142968,
+    "y1": 5438.545222791097,
+    "x2": 9635.01211142968,
+    "y2": 5455.545222791097
+  },
+  "points": [
+    {
+      "x": 9567.01211142968,
+      "y": 5438.545222791097
+    },
+    {
+      "x": 9635.01211142968,
+      "y": 5438.545222791097
+    },
+    {
+      "x": 9635.01211142968,
+      "y": 5455.545222791097
+    },
+    {
+      "x": 9567.01211142968,
+      "y": 5455.545222791097
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e767ceb2cc1c",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Betonung"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "1bn1v",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "positionData": [
+    {
+      "x": 9567.01211142968,
+      "y": 5456.545222791097,
+      "width": 67.6640625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 67.6640625,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Betonung"
+    }
+  ],
+  "strokes": [],
+  "fills": [],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

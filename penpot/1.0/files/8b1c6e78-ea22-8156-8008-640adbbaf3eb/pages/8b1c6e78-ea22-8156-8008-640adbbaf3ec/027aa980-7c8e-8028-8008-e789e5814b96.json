@@ -1,0 +1,215 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e789e5814b96",
+  "name": "Sind Sie auf einen Fehler gesto\u00dfen?\nBeschreiben Sie kurz, was passiert ist.",
+  "type": "text",
+  "x": 7672,
+  "y": -14381.378787878788,
+  "width": 475,
+  "height": 62.939393939393995,
+  "rotation": 0,
+  "selrect": {
+    "x": 7672,
+    "y": -14381.378787878788,
+    "width": 475,
+    "height": 62.939393939393995,
+    "x1": 7672,
+    "y1": -14381.378787878788,
+    "x2": 8147,
+    "y2": -14318.439393939394
+  },
+  "points": [
+    {
+      "x": 7672,
+      "y": -14381.378787878788
+    },
+    {
+      "x": 8147,
+      "y": -14381.378787878788
+    },
+    {
+      "x": 8147,
+      "y": -14318.439393939394
+    },
+    {
+      "x": 7672,
+      "y": -14318.439393939394
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e789e5814b93",
+  "frameId": "027aa980-7c8e-8028-8008-e789d21cd433",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Sind Sie auf einen Fehler gesto\u00dfen?"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Beschreiben Sie kurz, was passiert ist."
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "4ci17",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 7672,
+      "y": -14360.878787878788,
+      "width": 257.4375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 257.4375,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Sind Sie auf einen Fehler gesto\u00dfen?"
+    },
+    {
+      "x": 7672,
+      "y": -14338.480350378788,
+      "width": 270.7734375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 23.3984375,
+      "x2": 270.7734375,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Beschreiben Sie kurz, was passiert ist."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

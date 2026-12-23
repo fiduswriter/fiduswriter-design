@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec83e186dab2",
+  "name": "1",
+  "type": "text",
+  "x": 20401.6171875,
+  "y": 1373.7215576171875,
+  "width": 20,
+  "height": 32,
+  "rotation": 0,
+  "selrect": {
+    "x": 20401.6171875,
+    "y": 1373.7215576171875,
+    "width": 20,
+    "height": 32,
+    "x1": 20401.6171875,
+    "y1": 1373.7215576171875,
+    "x2": 20421.6171875,
+    "y2": 1405.7215576171875
+  },
+  "points": [
+    {
+      "x": 20401.6171875,
+      "y": 1373.7215576171875
+    },
+    {
+      "x": 20421.6171875,
+      "y": 1373.7215576171875
+    },
+    {
+      "x": 20421.6171875,
+      "y": 1405.7215576171875
+    },
+    {
+      "x": 20401.6171875,
+      "y": 1405.7215576171875
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "frameId": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-playfair-display",
+                "fontSize": "18",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Playfair Display",
+                "text": "1"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-playfair-display",
+            "key": "5glj",
+            "fontSize": "18",
+            "fontWeight": "600",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Playfair Display"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 20401.6171875,
+      "y": 1399.7215576171875,
+      "width": 6.8203125,
+      "height": 24,
+      "x1": 0,
+      "y1": 2,
+      "x2": 6.8203125,
+      "y2": 26,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "18px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Playfair Display\"",
+      "text": "1"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

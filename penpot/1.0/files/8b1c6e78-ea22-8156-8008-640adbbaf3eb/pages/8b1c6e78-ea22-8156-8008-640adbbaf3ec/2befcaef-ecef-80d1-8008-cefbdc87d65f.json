@@ -1,0 +1,355 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d65f",
+  "name": "Unbegrenzte Anzahl an Dokumenten\nUnbegrenzte Anzahl von Kontakten\nUnbegrenzte Anzahl von \nLiteraturangaben",
+  "type": "text",
+  "x": 6024.072286205441,
+  "y": -14392.7333984375,
+  "width": 307,
+  "height": 264.2148148148153,
+  "rotation": 0,
+  "selrect": {
+    "x": 6024.072286205441,
+    "y": -14392.7333984375,
+    "width": 307,
+    "height": 264.2148148148153,
+    "x1": 6024.072286205441,
+    "y1": -14392.7333984375,
+    "x2": 6331.072286205441,
+    "y2": -14128.518583622685
+  },
+  "points": [
+    {
+      "x": 6024.072286205441,
+      "y": -14392.7333984375
+    },
+    {
+      "x": 6331.072286205441,
+      "y": -14392.7333984375
+    },
+    {
+      "x": 6331.072286205441,
+      "y": -14128.518583622685
+    },
+    {
+      "x": 6024.072286205441,
+      "y": -14128.518583622685
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "frameId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "2.5",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Unbegrenzte Anzahl an Dokumenten"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "16",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2.5",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Unbegrenzte Anzahl von Kontakten"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "1gmmp",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2.5",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Unbegrenzte Anzahl von "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "1huue",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Literaturangaben"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "eits5",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 6024.072286205441,
+      "y": -14361.7333984375,
+      "width": 301.28125,
+      "height": 22.5,
+      "x1": 0,
+      "y1": 8.5,
+      "x2": 301.28125,
+      "y2": 31,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Unbegrenzte Anzahl an Dokumenten"
+    },
+    {
+      "x": 6024.072286205441,
+      "y": -14321.7333984375,
+      "width": 281.1875,
+      "height": 22.5,
+      "x1": 0,
+      "y1": 48.5,
+      "x2": 281.1875,
+      "y2": 71,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Unbegrenzte Anzahl von Kontakten"
+    },
+    {
+      "x": 6024.072286205441,
+      "y": -14281.7333984375,
+      "width": 199.9453125,
+      "height": 22.5,
+      "x1": 0,
+      "y1": 88.5,
+      "x2": 199.9453125,
+      "y2": 111,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Unbegrenzte Anzahl von "
+    },
+    {
+      "x": 6024.072286205441,
+      "y": -14253.7333984375,
+      "width": 140.8671875,
+      "height": 22.5,
+      "x1": 0,
+      "y1": 116.5,
+      "x2": 140.8671875,
+      "y2": 139,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Literaturangaben"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

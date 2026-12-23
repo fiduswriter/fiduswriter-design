@@ -1,0 +1,2973 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec810f5dce65",
+  "name": "Die Jubliarin hatte das Privileg, im Rahmen ihrer Dissertation einen der wenigen bekannten bandkeramischen Fundpl\u00e4tzen zu bearbeiten, bei denen die neolithische Oberfl\u00e4che noch erhalten ist . Als Besonderheit der j\u00fcnger- und j\u00fcngstbandkeramische Siedlung von Hanau-Klein-Auheim is",
+  "type": "text",
+  "x": 17359,
+  "y": 1203,
+  "width": 859,
+  "height": 383.9999999999998,
+  "rotation": 0,
+  "selrect": {
+    "x": 17359,
+    "y": 1203,
+    "width": 859,
+    "height": 383.9999999999998,
+    "x1": 17359,
+    "y1": 1203,
+    "x2": 18218,
+    "y2": 1586.9999999999998
+  },
+  "points": [
+    {
+      "x": 17359,
+      "y": 1203
+    },
+    {
+      "x": 18218,
+      "y": 1203
+    },
+    {
+      "x": 18218,
+      "y": 1587
+    },
+    {
+      "x": 17359,
+      "y": 1587
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "frameId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-merriweather",
+                "fontSize": "20",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Merriweather",
+                "text": "Die Jubliarin hatte das Privileg, im Rahmen ihrer Dissertation einen der wenigen bekannten bandkeramischen Fundpl\u00e4tzen zu bearbeiten, bei denen die neolithische Oberfl\u00e4che noch erhalten ist . Als Besonderheit der j\u00fcnger- und j\u00fcngstbandkeramische Siedlung von Hanau-Klein-Auheim ist die Existenz eines Laufhorizontes inklusive von Feuerstellen und Schlagpl\u00e4tzen herauszustellen. Anhand der Keramik arbeitete die Jubiliarin fundreiche und fundarme Areale innerhalb H\u00e4user heraus, musste aber konstatieren, dass die Ergebnisse hinsichtlich der Erhaltung der Scherben widerspr\u00fcchlich bleiben (ebd. 82). Leider liegt die zugeh\u00f6rige Dissertation von Ulrike Sommer bisher nur in Ausz\u00fcgen vor , so dass eine abschlie\u00dfende Bewertung des Fundplatzes  noch nicht m\u00f6glich ist. In jedem Fall ist eine \u00e4hnliche Erhaltung nur von wenigen anderen bandkeramischen Siedlungen bekannt."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-merriweather",
+            "key": "5glj",
+            "fontSize": "20",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Merriweather"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 17359,
+      "y": 1235.5,
+      "width": 31.3125,
+      "height": 25,
+      "x1": 0,
+      "y1": 7.5,
+      "x2": 31.3125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Die"
+    },
+    {
+      "x": 17404.0078125,
+      "y": 1235.5,
+      "width": 80.8359375,
+      "height": 25,
+      "x1": 45.0078125,
+      "y1": 7.5,
+      "x2": 125.84375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Jubliarin"
+    },
+    {
+      "x": 17498.53125,
+      "y": 1235.5,
+      "width": 48.7734375,
+      "height": 25,
+      "x1": 139.53125,
+      "y1": 7.5,
+      "x2": 188.3046875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "hatte"
+    },
+    {
+      "x": 17560.9921875,
+      "y": 1235.5,
+      "width": 32.109375,
+      "height": 25,
+      "x1": 201.9921875,
+      "y1": 7.5,
+      "x2": 234.1015625,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "das"
+    },
+    {
+      "x": 17606.7890625,
+      "y": 1235.5,
+      "width": 77.6328125,
+      "height": 25,
+      "x1": 247.7890625,
+      "y1": 7.5,
+      "x2": 325.421875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Privileg,"
+    },
+    {
+      "x": 17698.109375,
+      "y": 1235.5,
+      "width": 25.9453125,
+      "height": 25,
+      "x1": 339.109375,
+      "y1": 7.5,
+      "x2": 365.0546875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "im"
+    },
+    {
+      "x": 17737.75,
+      "y": 1235.5,
+      "width": 80.1171875,
+      "height": 25,
+      "x1": 378.75,
+      "y1": 7.5,
+      "x2": 458.8671875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Rahmen"
+    },
+    {
+      "x": 17831.5546875,
+      "y": 1235.5,
+      "width": 46.421875,
+      "height": 25,
+      "x1": 472.5546875,
+      "y1": 7.5,
+      "x2": 518.9765625,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "ihrer"
+    },
+    {
+      "x": 17891.6640625,
+      "y": 1235.5,
+      "width": 115.8828125,
+      "height": 25,
+      "x1": 532.6640625,
+      "y1": 7.5,
+      "x2": 648.546875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Dissertation"
+    },
+    {
+      "x": 18021.234375,
+      "y": 1235.5,
+      "width": 52.7265625,
+      "height": 25,
+      "x1": 662.234375,
+      "y1": 7.5,
+      "x2": 714.9609375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "einen"
+    },
+    {
+      "x": 18087.65625,
+      "y": 1235.5,
+      "width": 31.0859375,
+      "height": 25,
+      "x1": 728.65625,
+      "y1": 7.5,
+      "x2": 759.7421875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "der"
+    },
+    {
+      "x": 18132.4296875,
+      "y": 1235.5,
+      "width": 80.828125,
+      "height": 25,
+      "x1": 773.4296875,
+      "y1": 7.5,
+      "x2": 854.2578125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "wenigen"
+    },
+    {
+      "x": 17359,
+      "y": 1275.5,
+      "width": 101.6875,
+      "height": 25,
+      "x1": 0,
+      "y1": 47.5,
+      "x2": 101.6875,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bekannten"
+    },
+    {
+      "x": 17473.53125,
+      "y": 1275.5,
+      "width": 170.0390625,
+      "height": 25,
+      "x1": 114.53125,
+      "y1": 47.5,
+      "x2": 284.5703125,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bandkeramischen"
+    },
+    {
+      "x": 17656.421875,
+      "y": 1275.5,
+      "width": 118.765625,
+      "height": 25,
+      "x1": 297.421875,
+      "y1": 47.5,
+      "x2": 416.1875,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Fundpl\u00e4tzen"
+    },
+    {
+      "x": 17788.0390625,
+      "y": 1275.5,
+      "width": 23.3125,
+      "height": 25,
+      "x1": 429.0390625,
+      "y1": 47.5,
+      "x2": 452.3515625,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "zu"
+    },
+    {
+      "x": 17824.1953125,
+      "y": 1275.5,
+      "width": 105.4921875,
+      "height": 25,
+      "x1": 465.1953125,
+      "y1": 47.5,
+      "x2": 570.6875,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bearbeiten,"
+    },
+    {
+      "x": 17942.5390625,
+      "y": 1275.5,
+      "width": 28.8359375,
+      "height": 25,
+      "x1": 583.5390625,
+      "y1": 47.5,
+      "x2": 612.375,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bei"
+    },
+    {
+      "x": 17984.2265625,
+      "y": 1275.5,
+      "width": 58.59375,
+      "height": 25,
+      "x1": 625.2265625,
+      "y1": 47.5,
+      "x2": 683.8203125,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "denen"
+    },
+    {
+      "x": 18055.671875,
+      "y": 1275.5,
+      "width": 28.421875,
+      "height": 25,
+      "x1": 696.671875,
+      "y1": 47.5,
+      "x2": 725.09375,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "die"
+    },
+    {
+      "x": 18096.9375,
+      "y": 1275.5,
+      "width": 116.3203125,
+      "height": 25,
+      "x1": 737.9375,
+      "y1": 47.5,
+      "x2": 854.2578125,
+      "y2": 72.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "neolithische"
+    },
+    {
+      "x": 17359,
+      "y": 1315.5,
+      "width": 103.296875,
+      "height": 25,
+      "x1": 0,
+      "y1": 87.5,
+      "x2": 103.296875,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Oberfl\u00e4che"
+    },
+    {
+      "x": 17470.828125,
+      "y": 1315.5,
+      "width": 47.8984375,
+      "height": 25,
+      "x1": 111.828125,
+      "y1": 87.5,
+      "x2": 159.7265625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "noch"
+    },
+    {
+      "x": 17527.265625,
+      "y": 1315.5,
+      "width": 78.40625,
+      "height": 25,
+      "x1": 168.265625,
+      "y1": 87.5,
+      "x2": 246.671875,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "erhalten"
+    },
+    {
+      "x": 17614.2109375,
+      "y": 1315.5,
+      "width": 23.3359375,
+      "height": 25,
+      "x1": 255.2109375,
+      "y1": 87.5,
+      "x2": 278.546875,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "ist"
+    },
+    {
+      "x": 17646.0859375,
+      "y": 1315.5,
+      "width": 4.828125,
+      "height": 25,
+      "x1": 287.0859375,
+      "y1": 87.5,
+      "x2": 291.9140625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "."
+    },
+    {
+      "x": 17659.453125,
+      "y": 1315.5,
+      "width": 29.8515625,
+      "height": 25,
+      "x1": 300.453125,
+      "y1": 87.5,
+      "x2": 330.3046875,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Als"
+    },
+    {
+      "x": 17697.8359375,
+      "y": 1315.5,
+      "width": 125.390625,
+      "height": 25,
+      "x1": 338.8359375,
+      "y1": 87.5,
+      "x2": 464.2265625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Besonderheit"
+    },
+    {
+      "x": 17831.765625,
+      "y": 1315.5,
+      "width": 31.0859375,
+      "height": 25,
+      "x1": 472.765625,
+      "y1": 87.5,
+      "x2": 503.8515625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "der"
+    },
+    {
+      "x": 17871.390625,
+      "y": 1315.5,
+      "width": 71.015625,
+      "height": 25,
+      "x1": 512.390625,
+      "y1": 87.5,
+      "x2": 583.40625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "j\u00fcnger-"
+    },
+    {
+      "x": 17950.9453125,
+      "y": 1315.5,
+      "width": 37.21875,
+      "height": 25,
+      "x1": 591.9453125,
+      "y1": 87.5,
+      "x2": 629.1640625,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "und"
+    },
+    {
+      "x": 17996.703125,
+      "y": 1315.5,
+      "width": 216.5546875,
+      "height": 25,
+      "x1": 637.703125,
+      "y1": 87.5,
+      "x2": 854.2578125,
+      "y2": 112.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "j\u00fcngstbandkeramische"
+    },
+    {
+      "x": 17359,
+      "y": 1355.5,
+      "width": 83,
+      "height": 25,
+      "x1": 0,
+      "y1": 127.5,
+      "x2": 83,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Siedlung"
+    },
+    {
+      "x": 17451.2421875,
+      "y": 1355.5,
+      "width": 35.5390625,
+      "height": 25,
+      "x1": 92.2421875,
+      "y1": 127.5,
+      "x2": 127.78125,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "von"
+    },
+    {
+      "x": 17496.015625,
+      "y": 1355.5,
+      "width": 203.6484375,
+      "height": 25,
+      "x1": 137.015625,
+      "y1": 127.5,
+      "x2": 340.6640625,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Hanau-Klein-Auheim"
+    },
+    {
+      "x": 17708.8984375,
+      "y": 1355.5,
+      "width": 23.34375,
+      "height": 25,
+      "x1": 349.8984375,
+      "y1": 127.5,
+      "x2": 373.2421875,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "ist"
+    },
+    {
+      "x": 17741.4765625,
+      "y": 1355.5,
+      "width": 28.421875,
+      "height": 25,
+      "x1": 382.4765625,
+      "y1": 127.5,
+      "x2": 410.8984375,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "die"
+    },
+    {
+      "x": 17779.1328125,
+      "y": 1355.5,
+      "width": 81.4296875,
+      "height": 25,
+      "x1": 420.1328125,
+      "y1": 127.5,
+      "x2": 501.5625,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Existenz"
+    },
+    {
+      "x": 17869.796875,
+      "y": 1355.5,
+      "width": 49.3359375,
+      "height": 25,
+      "x1": 510.796875,
+      "y1": 127.5,
+      "x2": 560.1328125,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "eines"
+    },
+    {
+      "x": 17928.375,
+      "y": 1355.5,
+      "width": 144.6328125,
+      "height": 25,
+      "x1": 569.375,
+      "y1": 127.5,
+      "x2": 714.0078125,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Laufhorizontes"
+    },
+    {
+      "x": 18082.25,
+      "y": 1355.5,
+      "width": 86.234375,
+      "height": 25,
+      "x1": 723.25,
+      "y1": 127.5,
+      "x2": 809.484375,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "inklusive"
+    },
+    {
+      "x": 18177.7265625,
+      "y": 1355.5,
+      "width": 35.53125,
+      "height": 25,
+      "x1": 818.7265625,
+      "y1": 127.5,
+      "x2": 854.2578125,
+      "y2": 152.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "von"
+    },
+    {
+      "x": 17359,
+      "y": 1395.5,
+      "width": 114.734375,
+      "height": 25,
+      "x1": 0,
+      "y1": 167.5,
+      "x2": 114.734375,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Feuerstellen"
+    },
+    {
+      "x": 17488.3125,
+      "y": 1395.5,
+      "width": 37.21875,
+      "height": 25,
+      "x1": 129.3125,
+      "y1": 167.5,
+      "x2": 166.53125,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "und"
+    },
+    {
+      "x": 17540.1015625,
+      "y": 1395.5,
+      "width": 133.296875,
+      "height": 25,
+      "x1": 181.1015625,
+      "y1": 167.5,
+      "x2": 314.3984375,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Schlagpl\u00e4tzen"
+    },
+    {
+      "x": 17687.9765625,
+      "y": 1395.5,
+      "width": 153.6484375,
+      "height": 25,
+      "x1": 328.9765625,
+      "y1": 167.5,
+      "x2": 482.625,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "herauszustellen."
+    },
+    {
+      "x": 17856.203125,
+      "y": 1395.5,
+      "width": 75.5234375,
+      "height": 25,
+      "x1": 497.203125,
+      "y1": 167.5,
+      "x2": 572.7265625,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Anhand"
+    },
+    {
+      "x": 17946.3046875,
+      "y": 1395.5,
+      "width": 31.0859375,
+      "height": 25,
+      "x1": 587.3046875,
+      "y1": 167.5,
+      "x2": 618.390625,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "der"
+    },
+    {
+      "x": 17991.96875,
+      "y": 1395.5,
+      "width": 81.1640625,
+      "height": 25,
+      "x1": 632.96875,
+      "y1": 167.5,
+      "x2": 714.1328125,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Keramik"
+    },
+    {
+      "x": 18087.7109375,
+      "y": 1395.5,
+      "width": 82.5625,
+      "height": 25,
+      "x1": 728.7109375,
+      "y1": 167.5,
+      "x2": 811.2734375,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "arbeitete"
+    },
+    {
+      "x": 18184.84375,
+      "y": 1395.5,
+      "width": 28.421875,
+      "height": 25,
+      "x1": 825.84375,
+      "y1": 167.5,
+      "x2": 854.265625,
+      "y2": 192.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "die"
+    },
+    {
+      "x": 17359,
+      "y": 1435.5,
+      "width": 87.15625,
+      "height": 25,
+      "x1": 0,
+      "y1": 207.5,
+      "x2": 87.15625,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Jubiliarin"
+    },
+    {
+      "x": 17461.390625,
+      "y": 1435.5,
+      "width": 102.15625,
+      "height": 25,
+      "x1": 102.390625,
+      "y1": 207.5,
+      "x2": 204.546875,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "fundreiche"
+    },
+    {
+      "x": 17578.78125,
+      "y": 1435.5,
+      "width": 37.21875,
+      "height": 25,
+      "x1": 219.78125,
+      "y1": 207.5,
+      "x2": 257,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "und"
+    },
+    {
+      "x": 17631.234375,
+      "y": 1435.5,
+      "width": 93.9609375,
+      "height": 25,
+      "x1": 272.234375,
+      "y1": 207.5,
+      "x2": 366.1953125,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "fundarme"
+    },
+    {
+      "x": 17740.4296875,
+      "y": 1435.5,
+      "width": 59.34375,
+      "height": 25,
+      "x1": 381.4296875,
+      "y1": 207.5,
+      "x2": 440.7734375,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Areale"
+    },
+    {
+      "x": 17815.0078125,
+      "y": 1435.5,
+      "width": 92.0625,
+      "height": 25,
+      "x1": 456.0078125,
+      "y1": 207.5,
+      "x2": 548.0703125,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "innerhalb"
+    },
+    {
+      "x": 17922.3046875,
+      "y": 1435.5,
+      "width": 66.84375,
+      "height": 25,
+      "x1": 563.3046875,
+      "y1": 207.5,
+      "x2": 630.1484375,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "H\u00e4user"
+    },
+    {
+      "x": 18004.3828125,
+      "y": 1435.5,
+      "width": 68.71875,
+      "height": 25,
+      "x1": 645.3828125,
+      "y1": 207.5,
+      "x2": 714.1015625,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "heraus,"
+    },
+    {
+      "x": 18088.3359375,
+      "y": 1435.5,
+      "width": 67.9296875,
+      "height": 25,
+      "x1": 729.3359375,
+      "y1": 207.5,
+      "x2": 797.265625,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "musste"
+    },
+    {
+      "x": 18171.5,
+      "y": 1435.5,
+      "width": 41.7578125,
+      "height": 25,
+      "x1": 812.5,
+      "y1": 207.5,
+      "x2": 854.2578125,
+      "y2": 232.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "aber"
+    },
+    {
+      "x": 17359,
+      "y": 1475.5,
+      "width": 124.671875,
+      "height": 25,
+      "x1": 0,
+      "y1": 247.5,
+      "x2": 124.671875,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "konstatieren,"
+    },
+    {
+      "x": 17488.53125,
+      "y": 1475.5,
+      "width": 41.6015625,
+      "height": 25,
+      "x1": 129.53125,
+      "y1": 247.5,
+      "x2": 171.1328125,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "dass"
+    },
+    {
+      "x": 17534.9921875,
+      "y": 1475.5,
+      "width": 28.4140625,
+      "height": 25,
+      "x1": 175.9921875,
+      "y1": 247.5,
+      "x2": 204.40625,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "die"
+    },
+    {
+      "x": 17568.265625,
+      "y": 1475.5,
+      "width": 102.953125,
+      "height": 25,
+      "x1": 209.265625,
+      "y1": 247.5,
+      "x2": 312.21875,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Ergebnisse"
+    },
+    {
+      "x": 17676.078125,
+      "y": 1475.5,
+      "width": 112.8984375,
+      "height": 25,
+      "x1": 317.078125,
+      "y1": 247.5,
+      "x2": 429.9765625,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "hinsichtlich"
+    },
+    {
+      "x": 17793.8359375,
+      "y": 1475.5,
+      "width": 31.0859375,
+      "height": 25,
+      "x1": 434.8359375,
+      "y1": 247.5,
+      "x2": 465.921875,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "der"
+    },
+    {
+      "x": 17829.78125,
+      "y": 1475.5,
+      "width": 94.7265625,
+      "height": 25,
+      "x1": 470.78125,
+      "y1": 247.5,
+      "x2": 565.5078125,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Erhaltung"
+    },
+    {
+      "x": 17929.3671875,
+      "y": 1475.5,
+      "width": 31.0859375,
+      "height": 25,
+      "x1": 570.3671875,
+      "y1": 247.5,
+      "x2": 601.453125,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "der"
+    },
+    {
+      "x": 17965.3203125,
+      "y": 1475.5,
+      "width": 89.1640625,
+      "height": 25,
+      "x1": 606.3203125,
+      "y1": 247.5,
+      "x2": 695.484375,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Scherben"
+    },
+    {
+      "x": 18059.34375,
+      "y": 1475.5,
+      "width": 153.921875,
+      "height": 25,
+      "x1": 700.34375,
+      "y1": 247.5,
+      "x2": 854.265625,
+      "y2": 272.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "widerspr\u00fcchlich"
+    },
+    {
+      "x": 17359,
+      "y": 1515.5,
+      "width": 69.421875,
+      "height": 25,
+      "x1": 0,
+      "y1": 287.5,
+      "x2": 69.421875,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bleiben"
+    },
+    {
+      "x": 17433.5625,
+      "y": 1515.5,
+      "width": 45.0703125,
+      "height": 25,
+      "x1": 74.5625,
+      "y1": 287.5,
+      "x2": 119.6328125,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "(ebd."
+    },
+    {
+      "x": 17483.7734375,
+      "y": 1515.5,
+      "width": 33.7265625,
+      "height": 25,
+      "x1": 124.7734375,
+      "y1": 287.5,
+      "x2": 158.5,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "82)."
+    },
+    {
+      "x": 17522.6484375,
+      "y": 1515.5,
+      "width": 59.84375,
+      "height": 25,
+      "x1": 163.6484375,
+      "y1": 287.5,
+      "x2": 223.4921875,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Leider"
+    },
+    {
+      "x": 17587.6328125,
+      "y": 1515.5,
+      "width": 42.1328125,
+      "height": 25,
+      "x1": 228.6328125,
+      "y1": 287.5,
+      "x2": 270.765625,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "liegt"
+    },
+    {
+      "x": 17634.90625,
+      "y": 1515.5,
+      "width": 28.4140625,
+      "height": 25,
+      "x1": 275.90625,
+      "y1": 287.5,
+      "x2": 304.3203125,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "die"
+    },
+    {
+      "x": 17668.46875,
+      "y": 1515.5,
+      "width": 105.8359375,
+      "height": 25,
+      "x1": 309.46875,
+      "y1": 287.5,
+      "x2": 415.3046875,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "zugeh\u00f6rige"
+    },
+    {
+      "x": 17779.4453125,
+      "y": 1515.5,
+      "width": 115.875,
+      "height": 25,
+      "x1": 420.4453125,
+      "y1": 287.5,
+      "x2": 536.3203125,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Dissertation"
+    },
+    {
+      "x": 17900.4609375,
+      "y": 1515.5,
+      "width": 35.5390625,
+      "height": 25,
+      "x1": 541.4609375,
+      "y1": 287.5,
+      "x2": 577,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "von"
+    },
+    {
+      "x": 17941.1484375,
+      "y": 1515.5,
+      "width": 57.8125,
+      "height": 25,
+      "x1": 582.1484375,
+      "y1": 287.5,
+      "x2": 639.9609375,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Ulrike"
+    },
+    {
+      "x": 18004.1015625,
+      "y": 1515.5,
+      "width": 81.75,
+      "height": 25,
+      "x1": 645.1015625,
+      "y1": 287.5,
+      "x2": 726.8515625,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Sommer"
+    },
+    {
+      "x": 18090.9921875,
+      "y": 1515.5,
+      "width": 59.1484375,
+      "height": 25,
+      "x1": 731.9921875,
+      "y1": 287.5,
+      "x2": 791.140625,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bisher"
+    },
+    {
+      "x": 18155.28125,
+      "y": 1515.5,
+      "width": 33.53125,
+      "height": 25,
+      "x1": 796.28125,
+      "y1": 287.5,
+      "x2": 829.8125,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "nur"
+    },
+    {
+      "x": 18193.953125,
+      "y": 1515.5,
+      "width": 19.3125,
+      "height": 25,
+      "x1": 834.953125,
+      "y1": 287.5,
+      "x2": 854.265625,
+      "y2": 312.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "in"
+    },
+    {
+      "x": 17359,
+      "y": 1555.5,
+      "width": 93.1328125,
+      "height": 25,
+      "x1": 0,
+      "y1": 327.5,
+      "x2": 93.1328125,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Ausz\u00fcgen"
+    },
+    {
+      "x": 17463.703125,
+      "y": 1555.5,
+      "width": 31.1484375,
+      "height": 25,
+      "x1": 104.703125,
+      "y1": 327.5,
+      "x2": 135.8515625,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "vor"
+    },
+    {
+      "x": 17506.4140625,
+      "y": 1555.5,
+      "width": 4.828125,
+      "height": 25,
+      "x1": 147.4140625,
+      "y1": 327.5,
+      "x2": 152.2421875,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": ","
+    },
+    {
+      "x": 17522.8046875,
+      "y": 1555.5,
+      "width": 20.96875,
+      "height": 25,
+      "x1": 163.8046875,
+      "y1": 327.5,
+      "x2": 184.7734375,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "so"
+    },
+    {
+      "x": 17555.34375,
+      "y": 1555.5,
+      "width": 41.59375,
+      "height": 25,
+      "x1": 196.34375,
+      "y1": 327.5,
+      "x2": 237.9375,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "dass"
+    },
+    {
+      "x": 17608.5078125,
+      "y": 1555.5,
+      "width": 39.6640625,
+      "height": 25,
+      "x1": 249.5078125,
+      "y1": 327.5,
+      "x2": 289.171875,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "eine"
+    },
+    {
+      "x": 17659.7421875,
+      "y": 1555.5,
+      "width": 135.34375,
+      "height": 25,
+      "x1": 300.7421875,
+      "y1": 327.5,
+      "x2": 436.0859375,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "abschlie\u00dfende"
+    },
+    {
+      "x": 17806.65625,
+      "y": 1555.5,
+      "width": 104.34375,
+      "height": 25,
+      "x1": 447.65625,
+      "y1": 327.5,
+      "x2": 552,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Bewertung"
+    },
+    {
+      "x": 17922.5703125,
+      "y": 1555.5,
+      "width": 31.96875,
+      "height": 25,
+      "x1": 563.5703125,
+      "y1": 327.5,
+      "x2": 595.5390625,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "des"
+    },
+    {
+      "x": 17966.1015625,
+      "y": 1555.5,
+      "width": 115.359375,
+      "height": 25,
+      "x1": 607.1015625,
+      "y1": 327.5,
+      "x2": 722.4609375,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Fundplatzes"
+    },
+    {
+      "x": 17966.1015625,
+      "y": 1555.5,
+      "width": 115.359375,
+      "height": 25,
+      "x1": 607.1015625,
+      "y1": 327.5,
+      "x2": 722.4609375,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": ""
+    },
+    {
+      "x": 18104.6015625,
+      "y": 1555.5,
+      "width": 47.8984375,
+      "height": 25,
+      "x1": 745.6015625,
+      "y1": 327.5,
+      "x2": 793.5,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "noch"
+    },
+    {
+      "x": 18164.0625,
+      "y": 1555.5,
+      "width": 49.1953125,
+      "height": 25,
+      "x1": 805.0625,
+      "y1": 327.5,
+      "x2": 854.2578125,
+      "y2": 352.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "nicht"
+    },
+    {
+      "x": 17359,
+      "y": 1595.5,
+      "width": 78.03125,
+      "height": 25,
+      "x1": 0,
+      "y1": 367.5,
+      "x2": 78.03125,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "m\u00f6glich"
+    },
+    {
+      "x": 17451.1328125,
+      "y": 1595.5,
+      "width": 28.15625,
+      "height": 25,
+      "x1": 92.1328125,
+      "y1": 367.5,
+      "x2": 120.2890625,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "ist."
+    },
+    {
+      "x": 17493.3828125,
+      "y": 1595.5,
+      "width": 19.90625,
+      "height": 25,
+      "x1": 134.3828125,
+      "y1": 367.5,
+      "x2": 154.2890625,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "In"
+    },
+    {
+      "x": 17527.390625,
+      "y": 1595.5,
+      "width": 58.5859375,
+      "height": 25,
+      "x1": 168.390625,
+      "y1": 367.5,
+      "x2": 226.9765625,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "jedem"
+    },
+    {
+      "x": 17600.0703125,
+      "y": 1595.5,
+      "width": 33.8828125,
+      "height": 25,
+      "x1": 241.0703125,
+      "y1": 367.5,
+      "x2": 274.953125,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Fall"
+    },
+    {
+      "x": 17648.046875,
+      "y": 1595.5,
+      "width": 23.3359375,
+      "height": 25,
+      "x1": 289.046875,
+      "y1": 367.5,
+      "x2": 312.3828125,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "ist"
+    },
+    {
+      "x": 17685.4765625,
+      "y": 1595.5,
+      "width": 39.671875,
+      "height": 25,
+      "x1": 326.4765625,
+      "y1": 367.5,
+      "x2": 366.1484375,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "eine"
+    },
+    {
+      "x": 17739.2421875,
+      "y": 1595.5,
+      "width": 81.671875,
+      "height": 25,
+      "x1": 380.2421875,
+      "y1": 367.5,
+      "x2": 461.9140625,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "\u00e4hnliche"
+    },
+    {
+      "x": 17835.0078125,
+      "y": 1595.5,
+      "width": 94.7265625,
+      "height": 25,
+      "x1": 476.0078125,
+      "y1": 367.5,
+      "x2": 570.734375,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Erhaltung"
+    },
+    {
+      "x": 17943.828125,
+      "y": 1595.5,
+      "width": 33.53125,
+      "height": 25,
+      "x1": 584.828125,
+      "y1": 367.5,
+      "x2": 618.359375,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "nur"
+    },
+    {
+      "x": 17991.453125,
+      "y": 1595.5,
+      "width": 35.5390625,
+      "height": 25,
+      "x1": 632.453125,
+      "y1": 367.5,
+      "x2": 667.9921875,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "von"
+    },
+    {
+      "x": 18041.0859375,
+      "y": 1595.5,
+      "width": 80.828125,
+      "height": 25,
+      "x1": 682.0859375,
+      "y1": 367.5,
+      "x2": 762.9140625,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "wenigen"
+    },
+    {
+      "x": 18136.015625,
+      "y": 1595.5,
+      "width": 77.2421875,
+      "height": 25,
+      "x1": 777.015625,
+      "y1": 367.5,
+      "x2": 854.2578125,
+      "y2": 392.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "anderen"
+    },
+    {
+      "x": 17359,
+      "y": 1635.5,
+      "width": 170.03125,
+      "height": 25,
+      "x1": 0,
+      "y1": 407.5,
+      "x2": 170.03125,
+      "y2": 432.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bandkeramischen"
+    },
+    {
+      "x": 17533.765625,
+      "y": 1635.5,
+      "width": 106.15625,
+      "height": 25,
+      "x1": 174.765625,
+      "y1": 407.5,
+      "x2": 280.921875,
+      "y2": 432.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "Siedlungen"
+    },
+    {
+      "x": 17644.65625,
+      "y": 1635.5,
+      "width": 83.5546875,
+      "height": 25,
+      "x1": 285.65625,
+      "y1": 407.5,
+      "x2": 369.2109375,
+      "y2": 432.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Merriweather",
+      "text": "bekannt."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

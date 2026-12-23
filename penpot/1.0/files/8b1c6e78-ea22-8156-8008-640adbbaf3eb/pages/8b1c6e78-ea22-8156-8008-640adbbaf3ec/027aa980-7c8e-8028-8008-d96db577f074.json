@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d96db577f074",
+  "name": "Dokumentennavigator",
+  "type": "text",
+  "x": -708,
+  "y": 261.00000000000273,
+  "width": 181,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": -708,
+    "y": 261.00000000000273,
+    "width": 181,
+    "height": 19,
+    "x1": -708,
+    "y1": 261.00000000000273,
+    "x2": -527,
+    "y2": 280.00000000000273
+  },
+  "points": [
+    {
+      "x": -708,
+      "y": 261.00000000000273
+    },
+    {
+      "x": -527,
+      "y": 261.00000000000273
+    },
+    {
+      "x": -527,
+      "y": 280.00000000000273
+    },
+    {
+      "x": -708,
+      "y": 280.00000000000273
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d96db577f06e",
+  "frameId": "027aa980-7c8e-8028-8008-d3f9ac6defbd",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Dokumentennavigator"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -708,
+      "y": 280.50000000000273,
+      "width": 176.8515625,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 176.8515625,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Dokumentennavigator"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

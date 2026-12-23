@@ -1,0 +1,3698 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec8705f90357",
+  "name": "How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper \u017ditava Valley (south-west Slovakia): V",
+  "type": "text",
+  "x": 21750,
+  "y": 578,
+  "width": 859,
+  "height": 384,
+  "rotation": 0,
+  "selrect": {
+    "x": 21750,
+    "y": 578,
+    "width": 859,
+    "height": 384,
+    "x1": 21750,
+    "y1": 578,
+    "x2": 22609,
+    "y2": 962
+  },
+  "points": [
+    {
+      "x": 21750,
+      "y": 578.0000000000001
+    },
+    {
+      "x": 22609,
+      "y": 578.0000000000001
+    },
+    {
+      "x": 22609,
+      "y": 962
+    },
+    {
+      "x": 21750,
+      "y": 962
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "frameId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-lato",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Lato",
+                "text": "How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper \u017ditava Valley (south-west Slovakia): Vr\u00e1ble, Vlkas and U\u013eany nad \u017ditavou. In all three sites, postholes are generally preserved only about 0.8 m below the present surface. Whether this reflects the original construction depth or substantial post-depositional surface loss depends largely on the assumed depth of the house posts. Two competing models are therefore evaluated, based on post depths of c. 0.8 m and 1.5 m, respectively. The resulting estimates of surface loss (from negligible to 0.3\u20130.7 m) have major implications for reconstructing the enclosure ditches and palisades at Vr\u00e1ble, as well as for assessing the preservation of archaeological deposits, including the unique headless human skeletons there."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-lato",
+            "key": "5glj",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Lato"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 21750,
+      "y": 610.5,
+      "width": 45.71875,
+      "height": 26,
+      "x1": 0,
+      "y1": 6.5,
+      "x2": 45.71875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "How"
+    },
+    {
+      "x": 21800.8828125,
+      "y": 610.5,
+      "width": 52.8125,
+      "height": 26,
+      "x1": 50.8828125,
+      "y1": 6.5,
+      "x2": 103.6953125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "much"
+    },
+    {
+      "x": 21858.859375,
+      "y": 610.5,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 108.859375,
+      "y1": 6.5,
+      "x2": 128.515625,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 21883.6796875,
+      "y": 610.5,
+      "width": 31.96875,
+      "height": 26,
+      "x1": 133.6796875,
+      "y1": 6.5,
+      "x2": 165.6484375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 21920.8203125,
+      "y": 610.5,
+      "width": 72.625,
+      "height": 26,
+      "x1": 170.8203125,
+      "y1": 6.5,
+      "x2": 243.4453125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "original"
+    },
+    {
+      "x": 21998.609375,
+      "y": 610.5,
+      "width": 88.0078125,
+      "height": 26,
+      "x1": 248.609375,
+      "y1": 6.5,
+      "x2": 336.6171875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Neolithic"
+    },
+    {
+      "x": 22091.7890625,
+      "y": 610.5,
+      "width": 69.109375,
+      "height": 26,
+      "x1": 341.7890625,
+      "y1": 6.5,
+      "x2": 410.8984375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "ground"
+    },
+    {
+      "x": 22166.0625,
+      "y": 610.5,
+      "width": 71.0234375,
+      "height": 26,
+      "x1": 416.0625,
+      "y1": 6.5,
+      "x2": 487.0859375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "surface"
+    },
+    {
+      "x": 22242.25,
+      "y": 610.5,
+      "width": 32.9453125,
+      "height": 26,
+      "x1": 492.25,
+      "y1": 6.5,
+      "x2": 525.1953125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "has"
+    },
+    {
+      "x": 22280.359375,
+      "y": 610.5,
+      "width": 47.59375,
+      "height": 26,
+      "x1": 530.359375,
+      "y1": 6.5,
+      "x2": 577.953125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "been"
+    },
+    {
+      "x": 22333.1171875,
+      "y": 610.5,
+      "width": 35.625,
+      "height": 26,
+      "x1": 583.1171875,
+      "y1": 6.5,
+      "x2": 618.7421875,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "lost"
+    },
+    {
+      "x": 22373.90625,
+      "y": 610.5,
+      "width": 49.2265625,
+      "height": 26,
+      "x1": 623.90625,
+      "y1": 6.5,
+      "x2": 673.1328125,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "since"
+    },
+    {
+      "x": 22428.296875,
+      "y": 610.5,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 678.296875,
+      "y1": 6.5,
+      "x2": 710.2734375,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22465.4375,
+      "y": 610.5,
+      "width": 60.7265625,
+      "height": 26,
+      "x1": 715.4375,
+      "y1": 6.5,
+      "x2": 776.1640625,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Linear"
+    },
+    {
+      "x": 22531.328125,
+      "y": 610.5,
+      "width": 73.421875,
+      "height": 26,
+      "x1": 781.328125,
+      "y1": 6.5,
+      "x2": 854.75,
+      "y2": 32.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Pottery"
+    },
+    {
+      "x": 21750,
+      "y": 650.09375,
+      "width": 73.7734375,
+      "height": 26,
+      "x1": 0,
+      "y1": 46.09375,
+      "x2": 73.7734375,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Culture"
+    },
+    {
+      "x": 21833.4453125,
+      "y": 650.09375,
+      "width": 62.484375,
+      "height": 26,
+      "x1": 83.4453125,
+      "y1": 46.09375,
+      "x2": 145.9296875,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "(LBK)?"
+    },
+    {
+      "x": 21905.609375,
+      "y": 650.09375,
+      "width": 40.3984375,
+      "height": 26,
+      "x1": 155.609375,
+      "y1": 46.09375,
+      "x2": 196.0078125,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "This"
+    },
+    {
+      "x": 21955.6796875,
+      "y": 650.09375,
+      "width": 55.84375,
+      "height": 26,
+      "x1": 205.6796875,
+      "y1": 46.09375,
+      "x2": 261.5234375,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "paper"
+    },
+    {
+      "x": 22021.203125,
+      "y": 650.09375,
+      "width": 96.3203125,
+      "height": 26,
+      "x1": 271.203125,
+      "y1": 46.09375,
+      "x2": 367.5234375,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "addresses"
+    },
+    {
+      "x": 22127.203125,
+      "y": 650.09375,
+      "width": 35.625,
+      "height": 26,
+      "x1": 377.203125,
+      "y1": 46.09375,
+      "x2": 412.828125,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "this"
+    },
+    {
+      "x": 22172.5,
+      "y": 650.09375,
+      "width": 83.9140625,
+      "height": 26,
+      "x1": 422.5,
+      "y1": 46.09375,
+      "x2": 506.4140625,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "question"
+    },
+    {
+      "x": 22266.09375,
+      "y": 650.09375,
+      "width": 23.28125,
+      "height": 26,
+      "x1": 516.09375,
+      "y1": 46.09375,
+      "x2": 539.375,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "by"
+    },
+    {
+      "x": 22299.046875,
+      "y": 650.09375,
+      "width": 101.8515625,
+      "height": 26,
+      "x1": 549.046875,
+      "y1": 46.09375,
+      "x2": 650.8984375,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "comparing"
+    },
+    {
+      "x": 22410.5703125,
+      "y": 650.09375,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 660.5703125,
+      "y1": 46.09375,
+      "x2": 692.546875,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22452.21875,
+      "y": 650.09375,
+      "width": 123.2109375,
+      "height": 26,
+      "x1": 702.21875,
+      "y1": 46.09375,
+      "x2": 825.4296875,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "preservation"
+    },
+    {
+      "x": 22585.1015625,
+      "y": 650.09375,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 835.1015625,
+      "y1": 46.09375,
+      "x2": 854.7578125,
+      "y2": 72.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 21750,
+      "y": 689.6875,
+      "width": 93.3046875,
+      "height": 26,
+      "x1": 0,
+      "y1": 85.6875,
+      "x2": 93.3046875,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "postholes"
+    },
+    {
+      "x": 21852.5078125,
+      "y": 689.6875,
+      "width": 46.578125,
+      "height": 26,
+      "x1": 102.5078125,
+      "y1": 85.6875,
+      "x2": 149.0859375,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "from"
+    },
+    {
+      "x": 21908.2890625,
+      "y": 689.6875,
+      "width": 52.3671875,
+      "height": 26,
+      "x1": 158.2890625,
+      "y1": 85.6875,
+      "x2": 210.65625,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "three"
+    },
+    {
+      "x": 21969.859375,
+      "y": 689.6875,
+      "width": 79.6875,
+      "height": 26,
+      "x1": 219.859375,
+      "y1": 85.6875,
+      "x2": 299.546875,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "partially"
+    },
+    {
+      "x": 22058.75,
+      "y": 689.6875,
+      "width": 96.828125,
+      "height": 26,
+      "x1": 308.75,
+      "y1": 85.6875,
+      "x2": 405.578125,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "excavated"
+    },
+    {
+      "x": 22164.78125,
+      "y": 689.6875,
+      "width": 40.53125,
+      "height": 26,
+      "x1": 414.78125,
+      "y1": 85.6875,
+      "x2": 455.3125,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "LBK"
+    },
+    {
+      "x": 22214.515625,
+      "y": 689.6875,
+      "width": 114.2265625,
+      "height": 26,
+      "x1": 464.515625,
+      "y1": 85.6875,
+      "x2": 578.7421875,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "settlements"
+    },
+    {
+      "x": 22337.9453125,
+      "y": 689.6875,
+      "width": 17.8671875,
+      "height": 26,
+      "x1": 587.9453125,
+      "y1": 85.6875,
+      "x2": 605.8125,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "in"
+    },
+    {
+      "x": 22365.015625,
+      "y": 689.6875,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 615.015625,
+      "y1": 85.6875,
+      "x2": 646.9921875,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22406.1875,
+      "y": 689.6875,
+      "width": 60.75,
+      "height": 26,
+      "x1": 656.1875,
+      "y1": 85.6875,
+      "x2": 716.9375,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Upper"
+    },
+    {
+      "x": 22476.140625,
+      "y": 689.6875,
+      "width": 60.796875,
+      "height": 26,
+      "x1": 726.140625,
+      "y1": 85.6875,
+      "x2": 786.9375,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "\u017ditava"
+    },
+    {
+      "x": 22546.1328125,
+      "y": 689.6875,
+      "width": 58.6171875,
+      "height": 26,
+      "x1": 796.1328125,
+      "y1": 85.6875,
+      "x2": 854.75,
+      "y2": 111.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Valley"
+    },
+    {
+      "x": 21750,
+      "y": 729.28125,
+      "width": 114.8203125,
+      "height": 26,
+      "x1": 0,
+      "y1": 125.28125,
+      "x2": 114.8203125,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "(south-west"
+    },
+    {
+      "x": 21871.65625,
+      "y": 729.28125,
+      "width": 92.1171875,
+      "height": 26,
+      "x1": 121.65625,
+      "y1": 125.28125,
+      "x2": 213.7734375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Slovakia):"
+    },
+    {
+      "x": 21970.609375,
+      "y": 729.28125,
+      "width": 67.7265625,
+      "height": 26,
+      "x1": 220.609375,
+      "y1": 125.28125,
+      "x2": 288.3359375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Vr\u00e1ble,"
+    },
+    {
+      "x": 22045.1640625,
+      "y": 729.28125,
+      "width": 52.8359375,
+      "height": 26,
+      "x1": 295.1640625,
+      "y1": 125.28125,
+      "x2": 348,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Vlkas"
+    },
+    {
+      "x": 22104.828125,
+      "y": 729.28125,
+      "width": 35.6953125,
+      "height": 26,
+      "x1": 354.828125,
+      "y1": 125.28125,
+      "x2": 390.5234375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "and"
+    },
+    {
+      "x": 22147.3515625,
+      "y": 729.28125,
+      "width": 59.1640625,
+      "height": 26,
+      "x1": 397.3515625,
+      "y1": 125.28125,
+      "x2": 456.515625,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "U\u013eany"
+    },
+    {
+      "x": 22213.3515625,
+      "y": 729.28125,
+      "width": 35.6953125,
+      "height": 26,
+      "x1": 463.3515625,
+      "y1": 125.28125,
+      "x2": 499.046875,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "nad"
+    },
+    {
+      "x": 22255.875,
+      "y": 729.28125,
+      "width": 78.484375,
+      "height": 26,
+      "x1": 505.875,
+      "y1": 125.28125,
+      "x2": 584.359375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "\u017ditavou."
+    },
+    {
+      "x": 22341.1953125,
+      "y": 729.28125,
+      "width": 18.9921875,
+      "height": 26,
+      "x1": 591.1953125,
+      "y1": 125.28125,
+      "x2": 610.1875,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "In"
+    },
+    {
+      "x": 22367.015625,
+      "y": 729.28125,
+      "width": 22.4296875,
+      "height": 26,
+      "x1": 617.015625,
+      "y1": 125.28125,
+      "x2": 639.4453125,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "all"
+    },
+    {
+      "x": 22396.28125,
+      "y": 729.28125,
+      "width": 52.3671875,
+      "height": 26,
+      "x1": 646.28125,
+      "y1": 125.28125,
+      "x2": 698.6484375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "three"
+    },
+    {
+      "x": 22455.4765625,
+      "y": 729.28125,
+      "width": 49.1328125,
+      "height": 26,
+      "x1": 705.4765625,
+      "y1": 125.28125,
+      "x2": 754.609375,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "sites,"
+    },
+    {
+      "x": 22511.4453125,
+      "y": 729.28125,
+      "width": 93.3125,
+      "height": 26,
+      "x1": 761.4453125,
+      "y1": 125.28125,
+      "x2": 854.7578125,
+      "y2": 151.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "postholes"
+    },
+    {
+      "x": 21750,
+      "y": 768.875,
+      "width": 31.5546875,
+      "height": 26,
+      "x1": 0,
+      "y1": 164.875,
+      "x2": 31.5546875,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "are"
+    },
+    {
+      "x": 21785.828125,
+      "y": 768.875,
+      "width": 88.6640625,
+      "height": 26,
+      "x1": 35.828125,
+      "y1": 164.875,
+      "x2": 124.4921875,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "generally"
+    },
+    {
+      "x": 21878.765625,
+      "y": 768.875,
+      "width": 97.2890625,
+      "height": 26,
+      "x1": 128.765625,
+      "y1": 164.875,
+      "x2": 226.0546875,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "preserved"
+    },
+    {
+      "x": 21980.328125,
+      "y": 768.875,
+      "width": 41.3671875,
+      "height": 26,
+      "x1": 230.328125,
+      "y1": 164.875,
+      "x2": 271.6953125,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "only"
+    },
+    {
+      "x": 22025.96875,
+      "y": 768.875,
+      "width": 56.1328125,
+      "height": 26,
+      "x1": 275.96875,
+      "y1": 164.875,
+      "x2": 332.1015625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "about"
+    },
+    {
+      "x": 22086.375,
+      "y": 768.875,
+      "width": 30.1875,
+      "height": 26,
+      "x1": 336.375,
+      "y1": 164.875,
+      "x2": 366.5625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "0.8"
+    },
+    {
+      "x": 22120.8359375,
+      "y": 768.875,
+      "width": 18.0703125,
+      "height": 26,
+      "x1": 370.8359375,
+      "y1": 164.875,
+      "x2": 388.90625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "m"
+    },
+    {
+      "x": 22143.1796875,
+      "y": 768.875,
+      "width": 58.546875,
+      "height": 26,
+      "x1": 393.1796875,
+      "y1": 164.875,
+      "x2": 451.7265625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "below"
+    },
+    {
+      "x": 22206,
+      "y": 768.875,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 456,
+      "y1": 164.875,
+      "x2": 487.9765625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22242.25,
+      "y": 768.875,
+      "width": 74.0546875,
+      "height": 26,
+      "x1": 492.25,
+      "y1": 164.875,
+      "x2": 566.3046875,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "present"
+    },
+    {
+      "x": 22320.578125,
+      "y": 768.875,
+      "width": 75.6875,
+      "height": 26,
+      "x1": 570.578125,
+      "y1": 164.875,
+      "x2": 646.265625,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "surface."
+    },
+    {
+      "x": 22400.5390625,
+      "y": 768.875,
+      "width": 87.015625,
+      "height": 26,
+      "x1": 650.5390625,
+      "y1": 164.875,
+      "x2": 737.5546875,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Whether"
+    },
+    {
+      "x": 22491.828125,
+      "y": 768.875,
+      "width": 35.625,
+      "height": 26,
+      "x1": 741.828125,
+      "y1": 164.875,
+      "x2": 777.453125,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "this"
+    },
+    {
+      "x": 22531.7265625,
+      "y": 768.875,
+      "width": 73.0234375,
+      "height": 26,
+      "x1": 781.7265625,
+      "y1": 164.875,
+      "x2": 854.75,
+      "y2": 190.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "reflects"
+    },
+    {
+      "x": 21750,
+      "y": 808.46875,
+      "width": 31.96875,
+      "height": 26,
+      "x1": 0,
+      "y1": 204.46875,
+      "x2": 31.96875,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 21791.6171875,
+      "y": 808.46875,
+      "width": 72.625,
+      "height": 26,
+      "x1": 41.6171875,
+      "y1": 204.46875,
+      "x2": 114.2421875,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "original"
+    },
+    {
+      "x": 21873.890625,
+      "y": 808.46875,
+      "width": 122.171875,
+      "height": 26,
+      "x1": 123.890625,
+      "y1": 204.46875,
+      "x2": 246.0625,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "construction"
+    },
+    {
+      "x": 22005.703125,
+      "y": 808.46875,
+      "width": 56.4140625,
+      "height": 26,
+      "x1": 255.703125,
+      "y1": 204.46875,
+      "x2": 312.1171875,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "depth"
+    },
+    {
+      "x": 22071.765625,
+      "y": 808.46875,
+      "width": 21.1015625,
+      "height": 26,
+      "x1": 321.765625,
+      "y1": 204.46875,
+      "x2": 342.8671875,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "or"
+    },
+    {
+      "x": 22102.515625,
+      "y": 808.46875,
+      "width": 105.84375,
+      "height": 26,
+      "x1": 352.515625,
+      "y1": 204.46875,
+      "x2": 458.359375,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "substantial"
+    },
+    {
+      "x": 22218.0078125,
+      "y": 808.46875,
+      "width": 168.2421875,
+      "height": 26,
+      "x1": 468.0078125,
+      "y1": 204.46875,
+      "x2": 636.25,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "post-depositional"
+    },
+    {
+      "x": 22395.890625,
+      "y": 808.46875,
+      "width": 71.0234375,
+      "height": 26,
+      "x1": 645.890625,
+      "y1": 204.46875,
+      "x2": 716.9140625,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "surface"
+    },
+    {
+      "x": 22476.5625,
+      "y": 808.46875,
+      "width": 36.9609375,
+      "height": 26,
+      "x1": 726.5625,
+      "y1": 204.46875,
+      "x2": 763.5234375,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "loss"
+    },
+    {
+      "x": 22523.171875,
+      "y": 808.46875,
+      "width": 81.5859375,
+      "height": 26,
+      "x1": 773.171875,
+      "y1": 204.46875,
+      "x2": 854.7578125,
+      "y2": 230.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "depends"
+    },
+    {
+      "x": 21750,
+      "y": 848.0625,
+      "width": 65.3203125,
+      "height": 26,
+      "x1": 0,
+      "y1": 244.0625,
+      "x2": 65.3203125,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "largely"
+    },
+    {
+      "x": 21822.328125,
+      "y": 848.0625,
+      "width": 24.46875,
+      "height": 26,
+      "x1": 72.328125,
+      "y1": 244.0625,
+      "x2": 96.796875,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "on"
+    },
+    {
+      "x": 21853.8046875,
+      "y": 848.0625,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 103.8046875,
+      "y1": 244.0625,
+      "x2": 135.78125,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 21892.78125,
+      "y": 848.0625,
+      "width": 84.3828125,
+      "height": 26,
+      "x1": 142.78125,
+      "y1": 244.0625,
+      "x2": 227.1640625,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "assumed"
+    },
+    {
+      "x": 21984.1640625,
+      "y": 848.0625,
+      "width": 56.421875,
+      "height": 26,
+      "x1": 234.1640625,
+      "y1": 244.0625,
+      "x2": 290.5859375,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "depth"
+    },
+    {
+      "x": 22047.5859375,
+      "y": 848.0625,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 297.5859375,
+      "y1": 244.0625,
+      "x2": 317.2421875,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 22074.25,
+      "y": 848.0625,
+      "width": 31.96875,
+      "height": 26,
+      "x1": 324.25,
+      "y1": 244.0625,
+      "x2": 356.21875,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22113.2265625,
+      "y": 848.0625,
+      "width": 57.78125,
+      "height": 26,
+      "x1": 363.2265625,
+      "y1": 244.0625,
+      "x2": 421.0078125,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "house"
+    },
+    {
+      "x": 22178.015625,
+      "y": 848.0625,
+      "width": 56.34375,
+      "height": 26,
+      "x1": 428.015625,
+      "y1": 244.0625,
+      "x2": 484.359375,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "posts."
+    },
+    {
+      "x": 22241.3671875,
+      "y": 848.0625,
+      "width": 40.53125,
+      "height": 26,
+      "x1": 491.3671875,
+      "y1": 244.0625,
+      "x2": 531.8984375,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Two"
+    },
+    {
+      "x": 22288.90625,
+      "y": 848.0625,
+      "width": 101.5625,
+      "height": 26,
+      "x1": 538.90625,
+      "y1": 244.0625,
+      "x2": 640.46875,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "competing"
+    },
+    {
+      "x": 22397.46875,
+      "y": 848.0625,
+      "width": 69.3125,
+      "height": 26,
+      "x1": 647.46875,
+      "y1": 244.0625,
+      "x2": 716.78125,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "models"
+    },
+    {
+      "x": 22473.78125,
+      "y": 848.0625,
+      "width": 31.5625,
+      "height": 26,
+      "x1": 723.78125,
+      "y1": 244.0625,
+      "x2": 755.34375,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "are"
+    },
+    {
+      "x": 22512.34375,
+      "y": 848.0625,
+      "width": 92.4140625,
+      "height": 26,
+      "x1": 762.34375,
+      "y1": 244.0625,
+      "x2": 854.7578125,
+      "y2": 270.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "therefore"
+    },
+    {
+      "x": 21750,
+      "y": 887.65625,
+      "width": 99.375,
+      "height": 26,
+      "x1": 0,
+      "y1": 283.65625,
+      "x2": 99.375,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "evaluated,"
+    },
+    {
+      "x": 21860.2578125,
+      "y": 887.65625,
+      "width": 56.828125,
+      "height": 26,
+      "x1": 110.2578125,
+      "y1": 283.65625,
+      "x2": 167.0859375,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "based"
+    },
+    {
+      "x": 21927.9609375,
+      "y": 887.65625,
+      "width": 24.4765625,
+      "height": 26,
+      "x1": 177.9609375,
+      "y1": 283.65625,
+      "x2": 202.4375,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "on"
+    },
+    {
+      "x": 21963.3125,
+      "y": 887.65625,
+      "width": 42.140625,
+      "height": 26,
+      "x1": 213.3125,
+      "y1": 283.65625,
+      "x2": 255.453125,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "post"
+    },
+    {
+      "x": 22016.328125,
+      "y": 887.65625,
+      "width": 65.9609375,
+      "height": 26,
+      "x1": 266.328125,
+      "y1": 283.65625,
+      "x2": 332.2890625,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "depths"
+    },
+    {
+      "x": 22093.1640625,
+      "y": 887.65625,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 343.1640625,
+      "y1": 283.65625,
+      "x2": 362.8203125,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 22123.6953125,
+      "y": 887.65625,
+      "width": 14.9453125,
+      "height": 26,
+      "x1": 373.6953125,
+      "y1": 283.65625,
+      "x2": 388.640625,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "c."
+    },
+    {
+      "x": 22149.5234375,
+      "y": 887.65625,
+      "width": 30.1875,
+      "height": 26,
+      "x1": 399.5234375,
+      "y1": 283.65625,
+      "x2": 429.7109375,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "0.8"
+    },
+    {
+      "x": 22190.5859375,
+      "y": 887.65625,
+      "width": 18.0703125,
+      "height": 26,
+      "x1": 440.5859375,
+      "y1": 283.65625,
+      "x2": 458.65625,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "m"
+    },
+    {
+      "x": 22219.5390625,
+      "y": 887.65625,
+      "width": 35.6875,
+      "height": 26,
+      "x1": 469.5390625,
+      "y1": 283.65625,
+      "x2": 505.2265625,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "and"
+    },
+    {
+      "x": 22266.1015625,
+      "y": 887.65625,
+      "width": 30.1953125,
+      "height": 26,
+      "x1": 516.1015625,
+      "y1": 283.65625,
+      "x2": 546.296875,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "1.5"
+    },
+    {
+      "x": 22307.171875,
+      "y": 887.65625,
+      "width": 22.734375,
+      "height": 26,
+      "x1": 557.171875,
+      "y1": 283.65625,
+      "x2": 579.90625,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "m,"
+    },
+    {
+      "x": 22340.78125,
+      "y": 887.65625,
+      "width": 120.3515625,
+      "height": 26,
+      "x1": 590.78125,
+      "y1": 283.65625,
+      "x2": 711.1328125,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "respectively."
+    },
+    {
+      "x": 22472.0078125,
+      "y": 887.65625,
+      "width": 36.75,
+      "height": 26,
+      "x1": 722.0078125,
+      "y1": 283.65625,
+      "x2": 758.7578125,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "The"
+    },
+    {
+      "x": 22519.6328125,
+      "y": 887.65625,
+      "width": 85.125,
+      "height": 26,
+      "x1": 769.6328125,
+      "y1": 283.65625,
+      "x2": 854.7578125,
+      "y2": 309.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "resulting"
+    },
+    {
+      "x": 21750,
+      "y": 927.25,
+      "width": 93.4140625,
+      "height": 26,
+      "x1": 0,
+      "y1": 323.25,
+      "x2": 93.4140625,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "estimates"
+    },
+    {
+      "x": 21853.734375,
+      "y": 927.25,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 103.734375,
+      "y1": 323.25,
+      "x2": 123.390625,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 21883.703125,
+      "y": 927.25,
+      "width": 71.0234375,
+      "height": 26,
+      "x1": 133.703125,
+      "y1": 323.25,
+      "x2": 204.7265625,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "surface"
+    },
+    {
+      "x": 21965.046875,
+      "y": 927.25,
+      "width": 36.96875,
+      "height": 26,
+      "x1": 215.046875,
+      "y1": 323.25,
+      "x2": 252.015625,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "loss"
+    },
+    {
+      "x": 22012.3359375,
+      "y": 927.25,
+      "width": 53.1796875,
+      "height": 26,
+      "x1": 262.3359375,
+      "y1": 323.25,
+      "x2": 315.515625,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "(from"
+    },
+    {
+      "x": 22075.8359375,
+      "y": 927.25,
+      "width": 92.6015625,
+      "height": 26,
+      "x1": 325.8359375,
+      "y1": 323.25,
+      "x2": 418.4375,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "negligible"
+    },
+    {
+      "x": 22178.7578125,
+      "y": 927.25,
+      "width": 20.4453125,
+      "height": 26,
+      "x1": 428.7578125,
+      "y1": 323.25,
+      "x2": 449.203125,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "to"
+    },
+    {
+      "x": 22209.5234375,
+      "y": 927.25,
+      "width": 72.609375,
+      "height": 26,
+      "x1": 459.5234375,
+      "y1": 323.25,
+      "x2": 532.1328125,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "0.3\u20130.7"
+    },
+    {
+      "x": 22292.4453125,
+      "y": 927.25,
+      "width": 24.671875,
+      "height": 26,
+      "x1": 542.4453125,
+      "y1": 323.25,
+      "x2": 567.1171875,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "m)"
+    },
+    {
+      "x": 22327.4375,
+      "y": 927.25,
+      "width": 45.546875,
+      "height": 26,
+      "x1": 577.4375,
+      "y1": 323.25,
+      "x2": 622.984375,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "have"
+    },
+    {
+      "x": 22383.3046875,
+      "y": 927.25,
+      "width": 55.90625,
+      "height": 26,
+      "x1": 633.3046875,
+      "y1": 323.25,
+      "x2": 689.2109375,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "major"
+    },
+    {
+      "x": 22449.53125,
+      "y": 927.25,
+      "width": 116.390625,
+      "height": 26,
+      "x1": 699.53125,
+      "y1": 323.25,
+      "x2": 815.921875,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "implications"
+    },
+    {
+      "x": 22576.234375,
+      "y": 927.25,
+      "width": 28.5234375,
+      "height": 26,
+      "x1": 826.234375,
+      "y1": 323.25,
+      "x2": 854.7578125,
+      "y2": 349.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "for"
+    },
+    {
+      "x": 21750,
+      "y": 966.84375,
+      "width": 141.5703125,
+      "height": 26,
+      "x1": 0,
+      "y1": 362.84375,
+      "x2": 141.5703125,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "reconstructing"
+    },
+    {
+      "x": 21897.296875,
+      "y": 966.84375,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 147.296875,
+      "y1": 362.84375,
+      "x2": 179.2734375,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 21935,
+      "y": 966.84375,
+      "width": 94.078125,
+      "height": 26,
+      "x1": 185,
+      "y1": 362.84375,
+      "x2": 279.078125,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "enclosure"
+    },
+    {
+      "x": 22034.796875,
+      "y": 966.84375,
+      "width": 69.7265625,
+      "height": 26,
+      "x1": 284.796875,
+      "y1": 362.84375,
+      "x2": 354.5234375,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "ditches"
+    },
+    {
+      "x": 22110.25,
+      "y": 966.84375,
+      "width": 35.6953125,
+      "height": 26,
+      "x1": 360.25,
+      "y1": 362.84375,
+      "x2": 395.9453125,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "and"
+    },
+    {
+      "x": 22151.6640625,
+      "y": 966.84375,
+      "width": 88.6484375,
+      "height": 26,
+      "x1": 401.6640625,
+      "y1": 362.84375,
+      "x2": 490.3125,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "palisades"
+    },
+    {
+      "x": 22246.0390625,
+      "y": 966.84375,
+      "width": 19.3671875,
+      "height": 26,
+      "x1": 496.0390625,
+      "y1": 362.84375,
+      "x2": 515.40625,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "at"
+    },
+    {
+      "x": 22271.1328125,
+      "y": 966.84375,
+      "width": 67.71875,
+      "height": 26,
+      "x1": 521.1328125,
+      "y1": 362.84375,
+      "x2": 588.8515625,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "Vr\u00e1ble,"
+    },
+    {
+      "x": 22344.578125,
+      "y": 966.84375,
+      "width": 20.7109375,
+      "height": 26,
+      "x1": 594.578125,
+      "y1": 362.84375,
+      "x2": 615.2890625,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "as"
+    },
+    {
+      "x": 22371.0078125,
+      "y": 966.84375,
+      "width": 39.65625,
+      "height": 26,
+      "x1": 621.0078125,
+      "y1": 362.84375,
+      "x2": 660.6640625,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "well"
+    },
+    {
+      "x": 22416.390625,
+      "y": 966.84375,
+      "width": 20.703125,
+      "height": 26,
+      "x1": 666.390625,
+      "y1": 362.84375,
+      "x2": 687.09375,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "as"
+    },
+    {
+      "x": 22442.8203125,
+      "y": 966.84375,
+      "width": 28.5234375,
+      "height": 26,
+      "x1": 692.8203125,
+      "y1": 362.84375,
+      "x2": 721.34375,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "for"
+    },
+    {
+      "x": 22477.0625,
+      "y": 966.84375,
+      "width": 89.9921875,
+      "height": 26,
+      "x1": 727.0625,
+      "y1": 362.84375,
+      "x2": 817.0546875,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "assessing"
+    },
+    {
+      "x": 22572.78125,
+      "y": 966.84375,
+      "width": 31.96875,
+      "height": 26,
+      "x1": 822.78125,
+      "y1": 362.84375,
+      "x2": 854.75,
+      "y2": 388.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 21750,
+      "y": 1006.4375,
+      "width": 123.203125,
+      "height": 26,
+      "x1": 0,
+      "y1": 402.4375,
+      "x2": 123.203125,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "preservation"
+    },
+    {
+      "x": 21879.9296875,
+      "y": 1006.4375,
+      "width": 19.65625,
+      "height": 26,
+      "x1": 129.9296875,
+      "y1": 402.4375,
+      "x2": 149.5859375,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "of"
+    },
+    {
+      "x": 21906.3203125,
+      "y": 1006.4375,
+      "width": 139.2421875,
+      "height": 26,
+      "x1": 156.3203125,
+      "y1": 402.4375,
+      "x2": 295.5625,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "archaeological"
+    },
+    {
+      "x": 22052.2890625,
+      "y": 1006.4375,
+      "width": 85.8125,
+      "height": 26,
+      "x1": 302.2890625,
+      "y1": 402.4375,
+      "x2": 388.1015625,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "deposits,"
+    },
+    {
+      "x": 22144.828125,
+      "y": 1006.4375,
+      "width": 87.4140625,
+      "height": 26,
+      "x1": 394.828125,
+      "y1": 402.4375,
+      "x2": 482.2421875,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "including"
+    },
+    {
+      "x": 22238.96875,
+      "y": 1006.4375,
+      "width": 31.9765625,
+      "height": 26,
+      "x1": 488.96875,
+      "y1": 402.4375,
+      "x2": 520.9453125,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "the"
+    },
+    {
+      "x": 22277.6796875,
+      "y": 1006.4375,
+      "width": 66.15625,
+      "height": 26,
+      "x1": 527.6796875,
+      "y1": 402.4375,
+      "x2": 593.8359375,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "unique"
+    },
+    {
+      "x": 22350.5703125,
+      "y": 1006.4375,
+      "width": 83.46875,
+      "height": 26,
+      "x1": 600.5703125,
+      "y1": 402.4375,
+      "x2": 684.0390625,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "headless"
+    },
+    {
+      "x": 22440.7734375,
+      "y": 1006.4375,
+      "width": 65.921875,
+      "height": 26,
+      "x1": 690.7734375,
+      "y1": 402.4375,
+      "x2": 756.6953125,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "human"
+    },
+    {
+      "x": 22513.421875,
+      "y": 1006.4375,
+      "width": 91.328125,
+      "height": 26,
+      "x1": 763.421875,
+      "y1": 402.4375,
+      "x2": 854.75,
+      "y2": 428.4375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "skeletons"
+    },
+    {
+      "x": 21750,
+      "y": 1046.03125,
+      "width": 57.03125,
+      "height": 26,
+      "x1": 0,
+      "y1": 442.03125,
+      "x2": 57.03125,
+      "y2": 468.03125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Lato",
+      "text": "there."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

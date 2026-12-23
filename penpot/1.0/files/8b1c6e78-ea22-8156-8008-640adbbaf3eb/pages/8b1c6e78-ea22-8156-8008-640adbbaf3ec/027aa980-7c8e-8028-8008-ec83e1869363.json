@@ -1,0 +1,267 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec83e1869363",
+  "name": "Wieviel fehlt? Das Absch\u00e4tzen von \nErosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im Oberen \u017ditavatal \/ S\u00fcdwestslowakei",
+  "type": "text",
+  "x": 19518,
+  "y": 124,
+  "width": 860,
+  "height": 192,
+  "rotation": 0,
+  "selrect": {
+    "x": 19518,
+    "y": 124,
+    "width": 860,
+    "height": 192,
+    "x1": 19518,
+    "y1": 124,
+    "x2": 20378,
+    "y2": 316
+  },
+  "points": [
+    {
+      "x": 19518,
+      "y": 124
+    },
+    {
+      "x": 20378,
+      "y": 124
+    },
+    {
+      "x": 20378,
+      "y": 316
+    },
+    {
+      "x": 19518,
+      "y": 316
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "frameId": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-playfair-display",
+                "fontSize": "42",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Playfair Display",
+                "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-playfair-display",
+            "key": "5glj",
+            "fontSize": "42",
+            "fontWeight": "600",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Playfair Display"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-playfair-display",
+                "fontSize": "42",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Playfair Display",
+                "text": "Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im Oberen \u017ditavatal \/ S\u00fcdwestslowakei"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-playfair-display",
+            "key": "vhg0",
+            "fontSize": "42",
+            "fontWeight": "600",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Playfair Display"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 19518,
+      "y": 181,
+      "width": 657.640625,
+      "height": 56,
+      "x1": 0,
+      "y1": 1,
+      "x2": 657.640625,
+      "y2": 57,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Playfair Display\"",
+      "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+    },
+    {
+      "x": 19518,
+      "y": 239.796875,
+      "width": 823.328125,
+      "height": 56,
+      "x1": 0,
+      "y1": 59.796875,
+      "x2": 823.328125,
+      "y2": 115.796875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Playfair Display\"",
+      "text": "Erosion am Beispiel von bandkeramischen "
+    },
+    {
+      "x": 19518,
+      "y": 298.59375,
+      "width": 665.0234375,
+      "height": 56,
+      "x1": 0,
+      "y1": 118.59375,
+      "x2": 665.0234375,
+      "y2": 174.59375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Playfair Display\"",
+      "text": "Fundpl\u00e4tzen im Oberen \u017ditavatal \/ "
+    },
+    {
+      "x": 19518,
+      "y": 357.390625,
+      "width": 326.921875,
+      "height": 56,
+      "x1": 0,
+      "y1": 177.390625,
+      "x2": 326.921875,
+      "y2": 233.390625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Playfair Display\"",
+      "text": "S\u00fcdwestslowakei"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

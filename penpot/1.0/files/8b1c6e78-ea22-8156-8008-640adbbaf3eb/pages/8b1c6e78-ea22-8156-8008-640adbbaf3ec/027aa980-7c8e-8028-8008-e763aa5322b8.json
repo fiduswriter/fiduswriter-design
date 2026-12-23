@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e763aa5322b8",
+  "name": "Verf\u00fcgbare Zitierstile",
+  "type": "text",
+  "x": 9390.375574214007,
+  "y": 6270.212869743349,
+  "width": 203.9967097476292,
+  "height": 20.02149877872307,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 9390.375574214007,
+    "y": 6270.212869743349,
+    "width": 203.9967097476292,
+    "height": 20.02149877872307,
+    "x1": 9390.375574214007,
+    "y1": 6270.212869743349,
+    "x2": 9594.372283961637,
+    "y2": 6290.234368522072
+  },
+  "points": [
+    {
+      "x": 9390.373929087822,
+      "y": 6270.223619132712
+    },
+    {
+      "x": 9594.370637702625,
+      "y": 6270.202120624527
+    },
+    {
+      "x": 9594.373929087822,
+      "y": 6290.223619132712
+    },
+    {
+      "x": 9390.377220473016,
+      "y": 6290.245117640896
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e763aa5322b5",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Verf\u00fcgbare Zitierstile"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9390.375574214007,
+      "y": 6289.712869743349,
+      "width": 161.3125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 161.3125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Verf\u00fcgbare Zitierstile"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

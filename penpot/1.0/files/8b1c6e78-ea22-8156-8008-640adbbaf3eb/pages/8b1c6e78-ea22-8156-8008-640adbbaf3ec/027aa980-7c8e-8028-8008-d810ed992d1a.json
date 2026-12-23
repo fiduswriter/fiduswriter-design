@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d810ed992d1a",
+  "name": "Best\u00e4tigen",
+  "type": "text",
+  "x": 7886,
+  "y": -9519,
+  "width": 94,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": 7886,
+    "y": -9519,
+    "width": 94,
+    "height": 19,
+    "x1": 7886,
+    "y1": -9519,
+    "x2": 7980,
+    "y2": -9500
+  },
+  "points": [
+    {
+      "x": 7886,
+      "y": -9519
+    },
+    {
+      "x": 7980,
+      "y": -9519
+    },
+    {
+      "x": 7980,
+      "y": -9500
+    },
+    {
+      "x": 7886,
+      "y": -9500
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d810ed992d17",
+  "frameId": "027aa980-7c8e-8028-8008-d8100862a837",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#fcfcfc",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Best\u00e4tigen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#fcfcfc",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 7886,
+      "y": -9499.5,
+      "width": 83.1171875,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 83.1171875,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#fcfcfc",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Best\u00e4tigen"
+    }
+  ],
+  "strokes": []
+}

@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e6063861e124",
+  "name": "Mein erstes Dokument",
+  "type": "text",
+  "x": 3171.0627806066905,
+  "y": 5192.1075263573075,
+  "width": 177.00000000000045,
+  "height": 13.99999999999909,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 3171.0627806066905,
+    "y": 5192.1075263573075,
+    "width": 177.00000000000045,
+    "height": 13.99999999999909,
+    "x1": 3171.0627806066905,
+    "y1": 5192.1075263573075,
+    "x2": 3348.062780606691,
+    "y2": 5206.107526357307
+  },
+  "points": [
+    {
+      "x": 3171.0618600083667,
+      "y": 5192.119175103316
+    },
+    {
+      "x": 3348.0618584751255,
+      "y": 5192.095877732574
+    },
+    {
+      "x": 3348.0637012050147,
+      "y": 5206.0958776113
+    },
+    {
+      "x": 3171.063702738256,
+      "y": 5206.119174982042
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e6063861e11e",
+  "frameId": "027aa980-7c8e-8028-8008-e6063861e11e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Mein erstes Dokument"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3171.0627806066905,
+      "y": 5210.1075263573075,
+      "width": 157.0390625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 157.0390625,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Mein erstes Dokument"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

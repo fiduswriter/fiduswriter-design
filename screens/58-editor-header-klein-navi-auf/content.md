@@ -1,0 +1,293 @@
+# Editor HEADER klein Navi Auf
+
+- Board ID: `027aa980-7c8e-8028-8008-d6a636f3bc23`
+- Size: 1920×1482 px
+- Position on canvas: x=4931, y=1720
+
+## Visible text (reading order, top-to-bottom)
+
+- Änderungen nachverfolgend
+- Datei
+- Exportieren
+- Einstellungen
+- Werkzeuge
+- DocBook
+- Commonmark
+- HTML
+- Abstract
+- Einfacher Text
+- IndesignICML
+- Epub
+- GitHub-Flavored Markdown
+- Markua
+- LaTex
+- Markdown
+- JATS
+- Richtext
+- MultiMarkdown
+- BITS
+- Textile
+- Pandoc Markdown
+- Pandoc JSON
+- TEI Simple
+- PHP Markdown Extra
+- Schlanke FIDUS Datei
+- Typst
+- Lorem Ipusm
+- Lorem Ipusm
+- Other formats
+
+## Element tree (names)
+
+  - [group] icon
+  - [group] book-bookmark-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Abstract
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einfacher Text
+          - [group] sort-down-solid-full
+            - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] bold-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] italic-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] underline-solid-full
+        - [path] svg-path
+      - [group] list-ol-solid-full
+        - [path] svg-path
+      - [group] list-solid-full
+        - [path] svg-path
+      - [group] quote-right-solid-full
+        - [path] svg-path
+      - [group] link-solid-full
+        - [path] svg-path
+      - [group] asterisk-solid-full
+        - [path] svg-path
+      - [group] book-solid-full
+        - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+      - [group] percent-solid-full
+        - [path] svg-path
+      - [group] image-solid-full
+        - [path] svg-path
+      - [group] table-solid-full
+        - [path] svg-path
+      - [group] rotate-right-solid-full
+        - [path] svg-path
+      - [group] arrow-rotate-left-solid-full
+        - [path] svg-path
+  - [rect] Dokument
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+        - [group] book-bookmark-solid-full
+          - [path] svg-path
+        - [group] info-solid-full
+          - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] comment-regular-full
+                - [path] svg-path
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] triangle-exclamation-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] grip-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Exportieren
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einstellungen
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Werkzeuge
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Datei
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Änderungen nachverfolgend
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] HTML
+          - [text] Commonmark
+          - [text] GitHub-Flavored Markdown
+          - [text] Markua
+          - [text] MultiMarkdown
+          - [text] Pandoc Markdown
+          - [text] PHP Markdown Extra
+          - [text] Epub
+          - [text] LaTex
+          - [text] JATS
+          - [text] BITS
+          - [text] Pandoc JSON
+          - [text] Schlanke FIDUS Datei
+          - [text] Lorem Ipusm
+          - [text] DocBook
+          - [text] IndesignICML
+          - [text] Markdown
+          - [text] Richtext
+          - [text] Textile
+          - [text] TEI Simple
+          - [text] Typst
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [text] Lorem Ipusm
+        - [path] Rectangle
+        - [text] Other formats
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle
+        - [path] Rectangle

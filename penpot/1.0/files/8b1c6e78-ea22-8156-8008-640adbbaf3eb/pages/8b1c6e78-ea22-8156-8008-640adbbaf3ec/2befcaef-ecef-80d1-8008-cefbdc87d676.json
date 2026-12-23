@@ -1,0 +1,149 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d676",
+  "name": "Preise",
+  "type": "text",
+  "x": 5878,
+  "y": -14835,
+  "width": 124,
+  "height": 50,
+  "rotation": 0,
+  "selrect": {
+    "x": 5878,
+    "y": -14835,
+    "width": 124,
+    "height": 50,
+    "x1": 5878,
+    "y1": -14835,
+    "x2": 6002,
+    "y2": -14785
+  },
+  "points": [
+    {
+      "x": 5878,
+      "y": -14835
+    },
+    {
+      "x": 6002,
+      "y": -14835
+    },
+    {
+      "x": 6002,
+      "y": -14785
+    },
+    {
+      "x": 5878,
+      "y": -14785
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2befcaef-ecef-80d1-8008-cefbdc87d656",
+  "frameId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "40",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.1",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Preise"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "40",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.1",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5878,
+      "y": -14783,
+      "width": 119,
+      "height": 56,
+      "x1": 0,
+      "y1": -4,
+      "x2": 119,
+      "y2": 52,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Preise"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

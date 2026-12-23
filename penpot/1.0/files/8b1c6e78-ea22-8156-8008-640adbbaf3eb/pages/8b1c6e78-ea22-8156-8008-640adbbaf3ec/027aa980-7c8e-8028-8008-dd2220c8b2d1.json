@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd2220c8b2d1",
+  "name": "Titel der Publikation",
+  "type": "text",
+  "x": 17646,
+  "y": -8899,
+  "width": 141,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": 17646,
+    "y": -8899,
+    "width": 141,
+    "height": 15,
+    "x1": 17646,
+    "y1": -8899,
+    "x2": 17787,
+    "y2": -8884
+  },
+  "points": [
+    {
+      "x": 17646,
+      "y": -8899
+    },
+    {
+      "x": 17787,
+      "y": -8899
+    },
+    {
+      "x": 17787,
+      "y": -8884
+    },
+    {
+      "x": 17646,
+      "y": -8884
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd2220c8b2ce",
+  "frameId": "027aa980-7c8e-8028-8008-dd21f9cda9c0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#3269fd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Titel der Publikation"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#3269fd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 17646,
+      "y": -8885,
+      "width": 106.5703125,
+      "height": 15.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 106.5703125,
+      "y2": 14,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#3269fd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Titel der Publikation"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e37716fc4b33",
+  "name": "Lorem Ipsum \/ Lorem Ipsum \/ Lorem Ipsum",
+  "type": "text",
+  "x": -181,
+  "y": -11670.888818824731,
+  "width": 269,
+  "height": 6.575310100413844,
+  "rotation": 0,
+  "selrect": {
+    "x": -181,
+    "y": -11670.888818824731,
+    "width": 269,
+    "height": 6.575310100413844,
+    "x1": -181,
+    "y1": -11670.888818824731,
+    "x2": 88,
+    "y2": -11664.313508724317
+  },
+  "points": [
+    {
+      "x": -181,
+      "y": -11670.888818824731
+    },
+    {
+      "x": 88,
+      "y": -11670.888818824731
+    },
+    {
+      "x": 88,
+      "y": -11664.313508724317
+    },
+    {
+      "x": -181,
+      "y": -11664.313508724317
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e37716fc4b30",
+  "frameId": "027aa980-7c8e-8028-8008-e37716fc4b30",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.1",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Lorem Ipsum \/ Lorem Ipsum \/ Lorem Ipsum"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "12",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.1",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -175.734375,
+      "y": -11654.388818824731,
+      "width": 258.46875,
+      "height": 16.5,
+      "x1": 5.265625,
+      "y1": 0,
+      "x2": 263.734375,
+      "y2": 16.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Lorem Ipsum \/ Lorem Ipsum \/ Lorem Ipsum"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

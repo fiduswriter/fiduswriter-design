@@ -1,0 +1,206 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6fddcaacf75",
+  "name": "Anne Malou\nWittorf-Kojima",
+  "type": "text",
+  "x": 13609,
+  "y": -11156.5,
+  "width": 189,
+  "height": 33,
+  "rotation": 0,
+  "selrect": {
+    "x": 13609,
+    "y": -11156.5,
+    "width": 189,
+    "height": 33,
+    "x1": 13609,
+    "y1": -11156.5,
+    "x2": 13798,
+    "y2": -11123.5
+  },
+  "points": [
+    {
+      "x": 13609,
+      "y": -11156.5
+    },
+    {
+      "x": 13798,
+      "y": -11156.5
+    },
+    {
+      "x": 13798,
+      "y": -11123.5
+    },
+    {
+      "x": 13609,
+      "y": -11123.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6fddcaacf4f",
+  "frameId": "027aa980-7c8e-8028-8008-d6fddcaacf4f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Anne Malou"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "key": "2h6nv",
+            "type": "paragraph",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wittorf-Kojima"
+              }
+            ],
+            "fontId": "gfont-poppins",
+            "fontFamily": "Poppins",
+            "fontVariantId": "regular",
+            "fontWeight": "400",
+            "fontStyle": "normal"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 13609,
+      "y": -11137,
+      "width": 84.65625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 0,
+      "x2": 84.65625,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Anne Malou"
+    },
+    {
+      "x": 13609,
+      "y": -11118.90625,
+      "width": 104.75,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 18.09375,
+      "x2": 104.75,
+      "y2": 37.59375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wittorf-Kojima"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

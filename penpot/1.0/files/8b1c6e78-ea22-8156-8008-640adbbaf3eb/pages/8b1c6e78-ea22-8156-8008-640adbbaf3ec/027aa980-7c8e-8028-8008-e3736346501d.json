@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e3736346501d",
+  "name": "Bilder durchsuchen",
+  "type": "text",
+  "x": 5584.000000000001,
+  "y": -7766,
+  "width": 195,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 5584.000000000001,
+    "y": -7766,
+    "width": 195,
+    "height": 14,
+    "x1": 5584.000000000001,
+    "y1": -7766,
+    "x2": 5779.000000000001,
+    "y2": -7752
+  },
+  "points": [
+    {
+      "x": 5584.000000000001,
+      "y": -7766
+    },
+    {
+      "x": 5779.000000000001,
+      "y": -7766
+    },
+    {
+      "x": 5779.000000000001,
+      "y": -7752
+    },
+    {
+      "x": 5584.000000000001,
+      "y": -7752
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e3736346500f",
+  "frameId": "027aa980-7c8e-8028-8008-e37363464ff9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#848383",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Bilder durchsuchen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#848383",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5584.000000000001,
+      "y": -7746.5,
+      "width": 144.6953125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 144.6953125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#848383",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Bilder durchsuchen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

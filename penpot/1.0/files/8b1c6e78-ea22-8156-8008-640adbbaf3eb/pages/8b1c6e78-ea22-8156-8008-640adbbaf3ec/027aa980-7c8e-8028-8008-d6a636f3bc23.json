@@ -1,0 +1,85 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6a636f3bc23",
+  "name": "Editor HEADER klein Navi Auf",
+  "type": "frame",
+  "x": 4931,
+  "y": 1720,
+  "width": 1920,
+  "height": 1482,
+  "rotation": 0,
+  "selrect": {
+    "x": 4931,
+    "y": 1720,
+    "width": 1920,
+    "height": 1482,
+    "x1": 4931,
+    "y1": 1720,
+    "x2": 6851,
+    "y2": 3202
+  },
+  "points": [
+    {
+      "x": 4931,
+      "y": 1720
+    },
+    {
+      "x": 6851,
+      "y": 1720
+    },
+    {
+      "x": 6851,
+      "y": 3202
+    },
+    {
+      "x": 4931,
+      "y": 3202
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": false,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#ffffff",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-d6a636f3bc26",
+    "027aa980-7c8e-8028-8008-d6a636f3bc29",
+    "027aa980-7c8e-8028-8008-d6a636f3bc2b",
+    "027aa980-7c8e-8028-8008-d6a636f3bc2c",
+    "027aa980-7c8e-8028-8008-d6a636f3bc2d",
+    "027aa980-7c8e-8028-8008-da7f9a76fa91",
+    "027aa980-7c8e-8028-8008-da7f9f7d7339"
+  ]
+}

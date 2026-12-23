@@ -1,0 +1,382 @@
+# Citation Box Neue Quelle registrieren Basisangaben
+
+- Board ID: `027aa980-7c8e-8028-8008-dd0dd5d61e8f`
+- Size: 1920×2750.999999999999 px
+- Position on canvas: x=12839, y=-10167.999999999996
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BIBLIOGRAFIE
+- Bibliografie durchsuchen
+- Neue Quelle registrieren
+- Neue Quelle registrieren
+- Bibliografie importieren
+- Kategorie bearbeiten
+- Alle Kategorien
+- Dokumententyp wählen
+- Zitierschlüssel
+- Basisangaben
+- Kategorien
+- Optionale Angaben
+- Dokumententyp
+- Veröffentlicht
+- Titel
+- Shortcode
+- Autor
+- Zusammenfassung
+- A University of Arizona Web Exhibit
+- The Bisbee Deportation of 1917 ---
+- 1997
+- Bonnard, Sheila
+- Anderes
+- bonnand97
+- Artikel
+- The Hispanic Challenge
+- huntington04
+- Frank, Andre Gunder
+- 1975
+- Nachtrag
+- 1975
+- Huntington, Samuel P.
+- frank75
+- Verfasser der Annotation
+- Vorname
+- Nachname
+- Präfix verwendet
+- Präfix
+- Suffix
+- Kojima
+- Anne
+- Autor/en eines Kommentars
+- Organisation
+- Name der Organisation
+- Development and
+- Underdevelopment in the New World: Smith and Marx vs. the Weberians
+- DOI
+- Artikel
+- Editor/en
+- Präfix verwendet
+- Präfix
+- Suffix
+- Vorname
+- Nachname
+- Sekundärer Editor
+- Präfix verwendet
+- Präfix
+- Suffix
+- Vorname
+- Nachname
+- Sekundärer Editor 2
+- Präfix verwendet
+- Präfix
+- Suffix
+- Vorname
+- Nachname
+- Sekundärer Editor 3
+- Präfix verwendet
+- Präfix
+- Suffix
+- Vorname
+- Nachname
+- Elektronische Identifier eines Artikels
+- Elektronische Identifikation einer Online Publikation
+- Zusätzliche Informationen zu einer Online Publikation
+- Typ des Online Publikations Identifiers
+- ISSN
+- Abbrechen
+- Bestätigen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] The Bisbee Deportation of 1917 --- 
+A University of Arizona Web Exhibit
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Bibliografie durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anderes
+  - [text] Dokumententyp
+  - [text] 1997
+  - [text] 1975
+  - [text] Veröffentlicht
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] 1975
+  - [path] Rectangle
+  - [text] Artikel
+  - [rect] Rectangle
+  - [text] The Hispanic Challenge
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Artikel
+  - [text] Shortcode
+  - [text] bonnand97
+  - [text] huntington04
+  - [text] frank75
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Kategorie bearbeiten
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Neue Quelle registrieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Bibliografie importieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] BIBLIOGRAFIE
+  - [group] Group
+    - [text] Autor
+  - [group] Group
+    - [text] Bonnard, Sheila
+  - [group] Group
+    - [text] Frank, Andre Gunder
+  - [group] Group
+    - [text] Huntington, Samuel P.
+  - [text] Development and
+Underdevelopment in the New World: Smith and Marx vs. the Weberians
+
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Neue Quelle registrieren
+        - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Elektronische Identifikation einer Online Publikation
+          - [rect] Rectangle
+          - [text] Zusätzliche Informationen zu einer Online Publikation
+          - [rect] Rectangle
+          - [text] Typ des Online Publikations Identifiers
+          - [rect] Rectangle
+          - [text] ISSN
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Elektronische Identifier eines Artikels
+        - [path] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Zusammenfassung
+          - [rect] Rectangle
+          - [text] Nachtrag
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] DOI
+        - [text] Basisangaben
+        - [text] Optionale Angaben
+        - [text] Kategorien
+        - [group] Group
+          - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [circle] Ellipse
+            - [group] user-regular-full
+              - [path] svg-path
+            - [rect] Rectangle
+            - [text] Vorname
+            - [rect] Rectangle
+            - [text] Präfix
+            - [rect] Rectangle
+            - [text] Suffix
+            - [text] Editor/en
+            - [text] Präfix verwendet
+            - [rect] Rectangle
+            - [text] Nachname
+            - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [circle] Ellipse
+            - [group] user-regular-full
+              - [path] svg-path
+            - [rect] Rectangle
+            - [text] Vorname
+            - [rect] Rectangle
+            - [text] Präfix
+            - [rect] Rectangle
+            - [text] Suffix
+            - [text] Sekundärer Editor 
+            - [text] Präfix verwendet
+            - [rect] Rectangle
+            - [text] Nachname
+            - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [circle] Ellipse
+            - [group] user-regular-full
+              - [path] svg-path
+            - [rect] Rectangle
+            - [text] Vorname
+            - [rect] Rectangle
+            - [text] Präfix
+            - [rect] Rectangle
+            - [text] Suffix
+            - [text] Sekundärer Editor 2
+            - [text] Präfix verwendet
+            - [rect] Rectangle
+            - [text] Nachname
+            - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [circle] Ellipse
+            - [group] user-regular-full
+              - [path] svg-path
+            - [rect] Rectangle
+            - [text] Vorname
+            - [rect] Rectangle
+            - [text] Präfix
+            - [rect] Rectangle
+            - [text] Suffix
+            - [text] Sekundärer Editor 3
+            - [text] Präfix verwendet
+            - [rect] Rectangle
+            - [text] Nachname
+            - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [circle] Ellipse
+        - [text] Name der Organisation
+        - [text] Autor/en eines Kommentars
+        - [group] Group
+          - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [circle] Ellipse
+            - [group] user-regular-full
+              - [path] svg-path
+            - [rect] Rectangle
+            - [text] Anne
+            - [rect] Rectangle
+            - [text] Präfix
+            - [rect] Rectangle
+            - [text] Suffix
+            - [text] Verfasser der Annotation
+            - [text] Präfix verwendet
+            - [rect] Rectangle
+            - [rect] Rectangle
+            - [rect] Rectangle
+          - [group] check-solid-full
+            - [path] svg-path
+      - [group] building-regular-full
+        - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Organisation
+        - [path] Path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [group] Group
+      - [text] Bestätigen
+    - [text] Abbrechen
+  - [text] Kojima
+  - [text] Vorname
+  - [text] Nachname
+  - [group] circle-plus-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Dokumententyp wählen
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Zitierschlüssel
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle

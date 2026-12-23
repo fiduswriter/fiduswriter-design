@@ -1,0 +1,69 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ef1410cd650e",
+  "name": "italic-solid-full",
+  "type": "group",
+  "x": -3720,
+  "y": -21074,
+  "width": 20,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": -3720,
+    "y": -21074,
+    "width": 20,
+    "height": 20,
+    "x1": -3720,
+    "y1": -21074,
+    "x2": -3700,
+    "y2": -21054
+  },
+  "points": [
+    {
+      "x": -3720,
+      "y": -21074
+    },
+    {
+      "x": -3700,
+      "y": -21074
+    },
+    {
+      "x": -3700,
+      "y": -21054
+    },
+    {
+      "x": -3720,
+      "y": -21054
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ef1410cd64ec",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": false,
+  "flipY": false,
+  "svgAttrs": {},
+  "proportionLock": true,
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-ef1410cd6511",
+    "027aa980-7c8e-8028-8008-ef1410cd6512"
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

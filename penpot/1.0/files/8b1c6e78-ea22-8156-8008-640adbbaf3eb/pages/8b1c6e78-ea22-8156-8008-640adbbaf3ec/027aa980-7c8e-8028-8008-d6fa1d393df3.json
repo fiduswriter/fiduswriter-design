@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6fa1d393df3",
+  "name": "JNA Article",
+  "type": "text",
+  "x": 9463,
+  "y": -11110.5,
+  "width": 86,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 9463,
+    "y": -11110.5,
+    "width": 86,
+    "height": 14,
+    "x1": 9463,
+    "y1": -11110.5,
+    "x2": 9549,
+    "y2": -11096.5
+  },
+  "points": [
+    {
+      "x": 9463,
+      "y": -11110.5
+    },
+    {
+      "x": 9549,
+      "y": -11110.5
+    },
+    {
+      "x": 9549,
+      "y": -11096.5
+    },
+    {
+      "x": 9463,
+      "y": -11096.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6fa1d393dcc",
+  "frameId": "027aa980-7c8e-8028-8008-d6fa1d393dcc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "JNA Article"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9463,
+      "y": -11092.5,
+      "width": 74.2578125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 74.2578125,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "JNA Article"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

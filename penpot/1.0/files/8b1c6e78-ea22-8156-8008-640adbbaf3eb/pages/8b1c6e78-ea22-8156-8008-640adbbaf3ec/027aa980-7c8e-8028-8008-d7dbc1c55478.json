@@ -1,0 +1,306 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d7dbc1c55478",
+  "name": "Development and\nUnderdevelopment in the New World: Smith and Marx vs. the Weberians\n",
+  "type": "text",
+  "x": 1186,
+  "y": -9654,
+  "width": 268,
+  "height": 68,
+  "rotation": 0,
+  "selrect": {
+    "x": 1186,
+    "y": -9654,
+    "width": 268,
+    "height": 68,
+    "x1": 1186,
+    "y1": -9654,
+    "x2": 1454,
+    "y2": -9586
+  },
+  "points": [
+    {
+      "x": 1186,
+      "y": -9654
+    },
+    {
+      "x": 1454,
+      "y": -9654
+    },
+    {
+      "x": 1454,
+      "y": -9586
+    },
+    {
+      "x": 1186,
+      "y": -9586
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d7dbc1c55447",
+  "frameId": "027aa980-7c8e-8028-8008-d7dbc1c55447",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Development and"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Underdevelopment in the New World: Smith and Marx vs. the Weberians"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "129ib",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": ""
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "eo3v4",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 1186,
+      "y": -9633.5,
+      "width": 126.578125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 126.578125,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Development and"
+    },
+    {
+      "x": 1186,
+      "y": -9611.1015625,
+      "width": 265.796875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 23.3984375,
+      "x2": 265.796875,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Underdevelopment in the New World: "
+    },
+    {
+      "x": 1186,
+      "y": -9588.703125,
+      "width": 239.1953125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 45.796875,
+      "x2": 239.1953125,
+      "y2": 65.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Smith and Marx vs. the Weberians"
+    },
+    {
+      "x": 1186,
+      "y": -9566.3046875,
+      "width": 3.640625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 68.1953125,
+      "x2": 3.640625,
+      "y2": 87.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "\u00a0"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

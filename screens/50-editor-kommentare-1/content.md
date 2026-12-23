@@ -1,0 +1,289 @@
+# Editor Kommentare 1
+
+- Board ID: `027aa980-7c8e-8028-8008-d2fdf17cb796`
+- Size: 1920×1478 px
+- Position on canvas: x=9133, y=-236
+
+## Visible text (reading order, top-to-bottom)
+
+- Änderungen nachverfolgend
+- Datei
+- Exportieren
+- Einstellungen
+- Werkzeuge
+- Abstract
+- Einfacher Text
+- Kommentare
+- Autor
+- Beauftragter
+- Irgendein
+- Kommentare aufgelöst
+- Johannes Wilm
+- Nur wichtige Kommentare
+- Anne Wittorf-Kojima
+- Takuto Kojima
+
+## Element tree (names)
+
+  - [group] book-bookmark-solid-full
+    - [path] svg-path
+  - [rect] Dokument
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+    - [text] Kommentare
+    - [text] Autor
+    - [text] Beauftragter
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] comment-regular-full
+            - [path] svg-path
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+    - [group] anchor-solid-full
+      - [path] svg-path
+  - [group] icon
+  - [text] Nur wichtige Kommentare
+  - [text] Kommentare aufgelöst
+  - [group] Group
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Exportieren
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einstellungen
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Werkzeuge
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Datei
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Änderungen nachverfolgend
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+          - [group] book-bookmark-solid-full
+            - [path] svg-path
+          - [group] info-solid-full
+            - [path] svg-path
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] comment-regular-full
+                  - [path] svg-path
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+                - [rect] Rectangle
+          - [group] triangle-exclamation-solid-full
+            - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] grip-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [path] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+    - [text] Irgendein
+    - [text] Johannes Wilm
+    - [text] Anne Wittorf-Kojima
+    - [text] Takuto Kojima
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Abstract
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] bold-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] italic-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Einfacher Text
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] underline-solid-full
+        - [path] svg-path
+      - [group] list-ol-solid-full
+        - [path] svg-path
+      - [group] list-solid-full
+        - [path] svg-path
+      - [group] quote-right-solid-full
+        - [path] svg-path
+      - [group] link-solid-full
+        - [path] svg-path
+      - [group] asterisk-solid-full
+        - [path] svg-path
+      - [group] book-solid-full
+        - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+      - [group] percent-solid-full
+        - [path] svg-path
+      - [group] image-solid-full
+        - [path] svg-path
+      - [group] table-solid-full
+        - [path] svg-path
+      - [group] rotate-right-solid-full
+        - [path] svg-path
+      - [group] arrow-rotate-left-solid-full
+        - [path] svg-path

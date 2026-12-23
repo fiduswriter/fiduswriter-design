@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d7d8d947605e",
+  "name": "Bibliografie importieren",
+  "type": "text",
+  "x": 4054.5,
+  "y": -9958,
+  "width": 197,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": 4054.5,
+    "y": -9958,
+    "width": 197,
+    "height": 19,
+    "x1": 4054.5,
+    "y1": -9958,
+    "x2": 4251.5,
+    "y2": -9939
+  },
+  "points": [
+    {
+      "x": 4054.5,
+      "y": -9958
+    },
+    {
+      "x": 4251.5,
+      "y": -9958
+    },
+    {
+      "x": 4251.5,
+      "y": -9939
+    },
+    {
+      "x": 4054.5,
+      "y": -9939
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d7d8d9476056",
+  "frameId": "027aa980-7c8e-8028-8008-d7d8d9473f77",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Bibliografie importieren"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 4054.5,
+      "y": -9938.5,
+      "width": 175.234375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 175.234375,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Bibliografie importieren"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,293 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec83e186db0e",
+  "name": "For reviewers: You can add comments by selecting text and then clicking the black bubble on the right.",
+  "type": "text",
+  "x": 20906,
+  "y": 1407.9999999999986,
+  "width": 186,
+  "height": 110,
+  "rotation": 0,
+  "selrect": {
+    "x": 20906,
+    "y": 1407.9999999999986,
+    "width": 186,
+    "height": 110,
+    "x1": 20906,
+    "y1": 1407.9999999999986,
+    "x2": 21092,
+    "y2": 1517.9999999999986
+  },
+  "points": [
+    {
+      "x": 20906,
+      "y": 1407.9999999999986
+    },
+    {
+      "x": 21092,
+      "y": 1407.9999999999986
+    },
+    {
+      "x": 21092,
+      "y": 1517.9999999999986
+    },
+    {
+      "x": 20906,
+      "y": 1517.9999999999986
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec83e186db0c",
+  "frameId": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.5",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "For reviewers: "
+              },
+              {
+                "lineHeight": "1.5",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "You can add comments by selecting text and then clicking the black bubble on the right."
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 20906,
+      "y": 1427.9999999999986,
+      "width": 99.6875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 0.5,
+      "x2": 99.6875,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "For reviewers: "
+    },
+    {
+      "x": 21005.6875,
+      "y": 1427.9999999999986,
+      "width": 60.5,
+      "height": 19.5,
+      "x1": 99.6875,
+      "y1": 0.5,
+      "x2": 160.1875,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "You can "
+    },
+    {
+      "x": 20906,
+      "y": 1448.9999999999986,
+      "width": 133.296875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 21.5,
+      "x2": 133.296875,
+      "y2": 41,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "add comments by "
+    },
+    {
+      "x": 20906,
+      "y": 1469.9999999999986,
+      "width": 163.6953125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 42.5,
+      "x2": 163.6953125,
+      "y2": 62,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "selecting text and then "
+    },
+    {
+      "x": 20906,
+      "y": 1490.9999999999986,
+      "width": 178.2109375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 63.5,
+      "x2": 178.2109375,
+      "y2": 83,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "clicking the black bubble "
+    },
+    {
+      "x": 20906,
+      "y": 1511.9999999999986,
+      "width": 83.265625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 84.5,
+      "x2": 83.265625,
+      "y2": 104,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "on the right."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "name": "Preise",
+  "type": "frame",
+  "x": 4980,
+  "y": -14972,
+  "width": 1920,
+  "height": 1346,
+  "rotation": 0,
+  "selrect": {
+    "x": 4980,
+    "y": -14972,
+    "width": 1920,
+    "height": 1346,
+    "x1": 4980,
+    "y1": -14972,
+    "x2": 6900,
+    "y2": -13626
+  },
+  "points": [
+    {
+      "x": 4980,
+      "y": -14972
+    },
+    {
+      "x": 6900,
+      "y": -14972
+    },
+    {
+      "x": 6900,
+      "y": -13626
+    },
+    {
+      "x": 4980,
+      "y": -13626
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": false,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#ffffff",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "2befcaef-ecef-80d1-8008-cefbdc87d64f",
+    "2befcaef-ecef-80d1-8008-cefbdc87d650",
+    "2befcaef-ecef-80d1-8008-cefbdc87d651",
+    "2befcaef-ecef-80d1-8008-cefbdc87d654",
+    "2befcaef-ecef-80d1-8008-cefbdc87d656",
+    "2befcaef-ecef-80d1-8008-cefbdc87d657",
+    "2befcaef-ecef-80d1-8008-cefbdc87d658",
+    "2befcaef-ecef-80d1-8008-cefbdc87d659",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65a",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65b",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65c",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65d",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65e",
+    "2befcaef-ecef-80d1-8008-cefbdc87d65f",
+    "2befcaef-ecef-80d1-8008-cefbdc87d660",
+    "2befcaef-ecef-80d1-8008-cefbdc87d661",
+    "2befcaef-ecef-80d1-8008-cefbdc87d662",
+    "2befcaef-ecef-80d1-8008-cefbdc87d663",
+    "2befcaef-ecef-80d1-8008-cefbdc87d664",
+    "2befcaef-ecef-80d1-8008-cefbdc87d665",
+    "2befcaef-ecef-80d1-8008-cefbdc87d666",
+    "027aa980-7c8e-8028-8008-d6ec6eec5aea",
+    "027aa980-7c8e-8028-8008-d6ec86b3a9a9",
+    "027aa980-7c8e-8028-8008-d6ec86b3a9ad"
+  ]
+}

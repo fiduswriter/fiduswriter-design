@@ -1,0 +1,151 @@
+# Bücher
+
+- Board ID: `ec83fd9f-8273-8018-8008-c0f9b26421b6`
+- Size: 1920×1080 px
+- Position on canvas: x=903, y=-5961
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- Buch aus Fidusbook File importieren
+- BÜCHER
+- Neues Buch erstellen
+- Neuen Ordner erstellen
+- Bücher durchsuchen
+- Letzte Änderungen
+- Besitzer
+- Titel
+- Erstellt
+- 27.04.2026
+- 27.04.2026
+- Anne Wittorf-Kojima
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Anne Malou
+- Wittorf-Kojima
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- Johannes Wilm
+- 08:48
+- 08:48
+
+## Element tree (names)
+
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+    - [group] icon
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [rect] 3d_polygon_fuchs_freundlich
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [text] BÜCHER
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neuen Ordner erstellen
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Buch erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Buch aus Fidusbook File importieren
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Mein erstes Dokument
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [text] Anne Wittorf-Kojima
+      - [text] Besitzer
+      - [text] Anne Malou
+Wittorf-Kojima
+      - [text] Johannes Wilm
+    - [path] Rectangle
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [text] Erstellt
+    - [text] Titel
+    - [group] Group
+      - [text] Letzte Änderungen
+    - [rect] Rectangle
+    - [text] Mein erstes Dokument
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+      - [rect] Rectangle
+      - [path] Rectangle
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] pencil-solid-full
+    - [path] svg-path
+  - [group] comment-solid-full
+    - [path] svg-path
+  - [group] eye-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-up-wide-short-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [text] Bücher durchsuchen

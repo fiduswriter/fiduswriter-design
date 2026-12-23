@@ -1,0 +1,255 @@
+# Vorlage editieren Dokumentenstruktur
+
+- Board ID: `027aa980-7c8e-8028-8008-e61ceb2c1751`
+- Size: 1919.7437751135876×1653.214604261032 px
+- Position on canvas: x=4787.128112443206, y=4722.10728227304
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- VORLAGEN
+- FIDUS Template Datei hochladen
+- Neues Dokument erstellen
+- Vorlage editieren
+- Abbrechen
+- Speichern
+- Basisangaben
+- Dokumentenstruktur
+- Rahmen / Wert
+- Letzte Änderungen
+- Erstellt
+- Titel
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Überschrift
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- ID
+- Titel
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- 08:48
+- 08:48
+- Namensliste
+- ID
+- Titel
+- Seperator
+- ID
+- Überschrift
+- Namensliste
+- Richtext
+- Stichworte
+- Table
+- Inhaltsverzeichnis
+- Seperator
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Dokument erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] FIDUS Template Datei hochladen
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [text] VORLAGEN
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+                    - [text] Vorlage editieren
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+            - [group] Group
+              - [text] Speichern
+            - [text] Abbrechen
+      - [path] Rectangle
+      - [rect] Rectangle
+      - [text] Basisangaben
+      - [text] Rahmen / Wert
+      - [text] Dokumentenstruktur
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] download-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [text] ID
+              - [text] Überschrift
+              - [rect] Rectangle
+              - [text] Titel
+          - [group] Group
+            - [group] trash-solid-full
+              - [path] svg-path
+        - [group] grip-solid-full
+          - [path] svg-path
+      - [group] circle-plus-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [text] ID
+              - [text] Namensliste
+              - [rect] Rectangle
+              - [text] Titel
+          - [group] Group
+            - [group] trash-solid-full
+              - [path] svg-path
+        - [group] grip-solid-full
+          - [path] svg-path
+      - [group] circle-plus-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [text] ID
+              - [text] Seperator
+          - [group] Group
+            - [group] trash-solid-full
+              - [path] svg-path
+        - [group] grip-solid-full
+          - [path] svg-path
+      - [group] circle-plus-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [frame] Board
+          - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Überschrift
+    - [text] Richtext
+    - [text] Stichworte
+    - [text] Table
+    - [text] Inhaltsverzeichnis
+    - [text] Seperator
+    - [text] Namensliste
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse

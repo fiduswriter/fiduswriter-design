@@ -1,0 +1,90 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd4bf217fecf",
+  "name": "Group",
+  "type": "group",
+  "x": 7054,
+  "y": -5602,
+  "width": 1438,
+  "height": 398,
+  "rotation": 0,
+  "selrect": {
+    "x": 7054,
+    "y": -5602,
+    "width": 1438,
+    "height": 398,
+    "x1": 7054,
+    "y1": -5602,
+    "x2": 8492,
+    "y2": -5204
+  },
+  "points": [
+    {
+      "x": 7054,
+      "y": -5602
+    },
+    {
+      "x": 8492,
+      "y": -5602
+    },
+    {
+      "x": 8492,
+      "y": -5204
+    },
+    {
+      "x": 7054,
+      "y": -5204
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd4bf217fecc",
+  "frameId": "027aa980-7c8e-8028-8008-dd4bf217fecc",
+  "flipX": false,
+  "flipY": false,
+  "index": 50,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-dd4bf217fefa",
+    "027aa980-7c8e-8028-8008-dd4bf217fefb",
+    "027aa980-7c8e-8028-8008-dd4bf217fefc",
+    "027aa980-7c8e-8028-8008-dd4bf217fefd",
+    "027aa980-7c8e-8028-8008-dd4bf217fefe",
+    "027aa980-7c8e-8028-8008-dd4bf217feff",
+    "027aa980-7c8e-8028-8008-dd4bf217ff00",
+    "027aa980-7c8e-8028-8008-dd4bf217ff01",
+    "027aa980-7c8e-8028-8008-dd4bf217ff02",
+    "027aa980-7c8e-8028-8008-dd4bf217ff03",
+    "027aa980-7c8e-8028-8008-dd4bf217ff04",
+    "027aa980-7c8e-8028-8008-dd4bf217ff05",
+    "027aa980-7c8e-8028-8008-dd4bf217ff06",
+    "027aa980-7c8e-8028-8008-dd4bf217ff07",
+    "027aa980-7c8e-8028-8008-dd4bf217ff08",
+    "027aa980-7c8e-8028-8008-dd4bf217ff09",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0a",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0b",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0c",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0d",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0e",
+    "027aa980-7c8e-8028-8008-dd4bf217ff0f"
+  ]
+}

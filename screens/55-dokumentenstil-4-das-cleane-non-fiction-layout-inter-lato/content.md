@@ -1,0 +1,332 @@
+# Dokumentenstil 4: DAS CLEANE NON FICTION LAYOUT: Inter / Lato
+
+- Board ID: `027aa980-7c8e-8028-8008-ec8705f90349`
+- Size: 1920×1941 px
+- Position on canvas: x=21500, y=-242
+
+## Visible text (reading order, top-to-bottom)
+
+- Änderungen nachverfolgend
+- Datei
+- Exportieren
+- Einstellungen
+- Werkzeuge
+- Abstract
+- Einfacher Text
+- Erosion am Beispiel von bandkeramischen Fundplätzen im Oberen Žitavatal / Südwestslowakei
+- Wieviel fehlt? Das Abschätzen von
+- Stefan Dreibrodt, Stefan.Dreibrodt@rps.bwl.de, Landesamt Berlin
+- Autor hinzufügen
+- How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper Žitava Valley (south-west Slovakia): Vráble, Vlkas and Uľany nad Žitavou. In all three sites, postholes are generally preserved only about 0.8 m below the present surface. Whether this reflects the original construction depth or substantial post-depositional surface loss depends largely on the assumed depth of the house posts. Two competing models are therefore evaluated, based on post depths of c. 0.8 m and 1.5 m, respectively. The resulting estimates of surface loss (from negligible to 0.3–0.7 m) have major implications for reconstructing the enclosure ditches and palisades at Vráble, as well as for assessing the preservation of archaeological deposits, including the unique headless human skeletons there.
+- Anne Wittorf-Kojima
+- A
+- 21.10.2026, 08:48
+- Hohe Priorität
+- Abbrechen
+- Bestätigen
+- Anne Wittorf-Kojima
+- A
+- 21.10.2026, 08:48
+- Auflösen
+- Bearbeiten
+- Löschen
+- Zuweisen
+- Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+- Einleitung
+- Die Jubliarin hatte das Privileg, im Rahmen ihrer Dissertation einen der wenigen bekannten bandkeramischen Fundplätzen zu bearbeiten, bei denen die neolithische Oberfläche noch erhalten ist . Als Besonderheit der jünger- und jüngstbandkeramische Siedlung von Hanau-Klein-Auheim ist die Existenz eines Laufhorizontes inklusive von Feuerstellen und Schlagplätzen herauszustellen. Anhand der Keramik arbeitete die Jubiliarin fundreiche und fundarme Areale innerhalb Häuser heraus, musste aber konstatieren, dass die Ergebnisse hinsichtlich der Erhaltung der Scherben widersprüchlich bleiben (ebd. 82). Leider liegt die zugehörige Dissertation von Ulrike Sommer bisher nur in Auszügen vor , so dass eine abschließende Bewertung des Fundplatzes noch nicht möglich ist. In jedem Fall ist eine ähnliche Erhaltung nur von wenigen anderen bandkeramischen Siedlungen bekannt.
+- 1
+- 1
+- (Wolfram 2008, 7 Anm. 42);
+- (Wolfram 2013, 80)
+- – Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbezüglich spannende Ergebnisse: .
+- For reviewers: You can add comments by selecting text and then clicking the black bubble on the right.
+
+## Element tree (names)
+
+  - [rect] Dokument
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+            - [group] Group
+              - [group] Group
+                - [circle] Ellipse
+                - [text] A
+            - [group] Group
+              - [text] Anne Wittorf-Kojima
+              - [text] 21.10.2026, 08:48
+          - [path] Path
+          - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+          - [group] Group
+            - [text] Bestätigen
+          - [text] Abbrechen
+        - [text] Hohe Priorität
+      - [rect] Rectangle
+    - [group] check-solid-full (1)
+      - [path] svg-path
+  - [group] icon
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] book-bookmark-solid-full
+          - [path] svg-path
+        - [group] info-solid-full
+          - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] comment-regular-full
+                - [path] svg-path
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] triangle-exclamation-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] grip-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+      - [text] Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. 
+      - [group] Group
+        - [group] Group
+          - [circle] Ellipse
+          - [text] A
+      - [group] Group
+        - [text] Anne Wittorf-Kojima
+        - [text] 21.10.2026, 08:48
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [circle] Ellipse
+          - [circle] Ellipse
+          - [circle] Ellipse
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+      - [text] For reviewers: You can add comments by selecting text and then clicking the black bubble on the right.
+  - [group] Group
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Exportieren
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einstellungen
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Werkzeuge
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Datei
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Änderungen nachverfolgend
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [path] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Bearbeiten
+Zuweisen
+Auflösen
+Löschen
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] Wieviel fehlt? Das Abschätzen von 
+Erosion am Beispiel von bandkeramischen Fundplätzen im Oberen Žitavatal / Südwestslowakei
+  - [text] How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper Žitava Valley (south-west Slovakia): V
+  - [text] Die Jubliarin hatte das Privileg, im Rahmen ihrer Dissertation einen der wenigen bekannten bandkeramischen Fundplätzen zu bearbeiten, bei denen die neolithische Oberfläche noch erhalten ist . Als Besonderheit der jünger- und jüngstbandkeramische Siedlung von Hanau-Klein-Auheim is
+  - [text] (Wolfram 2008, 7 Anm. 42); 
+(Wolfram 2013, 80)
+– Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbezüglich spannende Ergebnisse: .
+  - [text] Einleitung
+  - [text] 1
+  - [text] 1
+  - [text] Stefan Dreibrodt, Stefan.Dreibrodt@rps.bwl.de, Landesamt Berlin
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Autor hinzufügen
+  - [group] user-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Abstract
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] bold-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] italic-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Einfacher Text
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] underline-solid-full
+        - [path] svg-path
+      - [group] list-ol-solid-full
+        - [path] svg-path
+      - [group] list-solid-full
+        - [path] svg-path
+      - [group] quote-right-solid-full
+        - [path] svg-path
+      - [group] link-solid-full
+        - [path] svg-path
+      - [group] asterisk-solid-full
+        - [path] svg-path
+      - [group] book-solid-full
+        - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+      - [group] percent-solid-full
+        - [path] svg-path
+      - [group] image-solid-full
+        - [path] svg-path
+      - [group] table-solid-full
+        - [path] svg-path
+      - [group] rotate-right-solid-full
+        - [path] svg-path
+      - [group] arrow-rotate-left-solid-full
+        - [path] svg-path

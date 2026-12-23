@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e6063861e147",
+  "name": "FIDUS Template Datei hochladen",
+  "type": "text",
+  "x": 3792.006505842105,
+  "y": 4762.02105337925,
+  "width": 249.00000000000045,
+  "height": 19,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 3792.006505842105,
+    "y": 4762.02105337925,
+    "width": 249.00000000000045,
+    "height": 19,
+    "x1": 3792.006505842105,
+    "y1": 4762.02105337925,
+    "x2": 4041.0065058421055,
+    "y2": 4781.02105337925
+  },
+  "points": [
+    {
+      "x": 3792.005256496718,
+      "y": 4762.037440595199
+    },
+    {
+      "x": 4041.0052543397856,
+      "y": 4762.004666327885
+    },
+    {
+      "x": 4041.0077551874924,
+      "y": 4781.0046661633005
+    },
+    {
+      "x": 3792.007757344425,
+      "y": 4781.037440430614
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e6063861e143",
+  "frameId": "027aa980-7c8e-8028-8008-e6063861e11e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "FIDUS Template Datei hochladen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3792.006505842105,
+      "y": 4781.52105337925,
+      "width": 244.3671875,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 244.3671875,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "FIDUS Template Datei hochladen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

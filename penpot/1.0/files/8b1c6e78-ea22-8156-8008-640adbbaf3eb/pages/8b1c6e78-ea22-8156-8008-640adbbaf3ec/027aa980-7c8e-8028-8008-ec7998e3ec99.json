@@ -1,0 +1,3723 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec7998e3ec99",
+  "name": "How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper \u017ditava Valley (south-west Slovakia): V",
+  "type": "text",
+  "x": 15246,
+  "y": 498.00000000000006,
+  "width": 859,
+  "height": 383.99999999999994,
+  "rotation": 0,
+  "selrect": {
+    "x": 15246,
+    "y": 498.00000000000006,
+    "width": 859,
+    "height": 383.99999999999994,
+    "x1": 15246,
+    "y1": 498.00000000000006,
+    "x2": 16105,
+    "y2": 882
+  },
+  "points": [
+    {
+      "x": 15246,
+      "y": 498.0000000000001
+    },
+    {
+      "x": 16105,
+      "y": 498.0000000000001
+    },
+    {
+      "x": 16105,
+      "y": 882
+    },
+    {
+      "x": 15246,
+      "y": 882
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "frameId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-eb-garamond",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "EB Garamond",
+                "text": "How much of the original Neolithic ground surface has been lost since the Linear Pottery Culture (LBK)? This paper addresses this question by comparing the preservation of postholes from three partially excavated LBK settlements in the Upper \u017ditava Valley (south-west Slovakia): Vr\u00e1ble, Vlkas and U\u013eany nad \u017ditavou. In all three sites, postholes are generally preserved only about 0.8 m below the present surface. Whether this reflects the original construction depth or substantial post-depositional surface loss depends largely on the assumed depth of the house posts. Two competing models are therefore evaluated, based on post depths of c. 0.8 m and 1.5 m, respectively. The resulting estimates of surface loss (from negligible to 0.3\u20130.7 m) have major implications for reconstructing the enclosure ditches and palisades at Vr\u00e1ble, as well as for assessing the preservation of archaeological deposits, including the unique headless human skeletons there."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-eb-garamond",
+            "key": "5glj",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "EB Garamond"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 15246,
+      "y": 532.5,
+      "width": 47.40625,
+      "height": 31,
+      "x1": 0,
+      "y1": 3.5,
+      "x2": 47.40625,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "How"
+    },
+    {
+      "x": 15301.2109375,
+      "y": 532.5,
+      "width": 53.4609375,
+      "height": 31,
+      "x1": 55.2109375,
+      "y1": 3.5,
+      "x2": 108.671875,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "much"
+    },
+    {
+      "x": 15362.4765625,
+      "y": 532.5,
+      "width": 19.5234375,
+      "height": 31,
+      "x1": 116.4765625,
+      "y1": 3.5,
+      "x2": 136,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15389.8046875,
+      "y": 532.5,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 143.8046875,
+      "y1": 3.5,
+      "x2": 173.0703125,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15426.875,
+      "y": 532.5,
+      "width": 70.1171875,
+      "height": 31,
+      "x1": 180.875,
+      "y1": 3.5,
+      "x2": 250.9921875,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "original"
+    },
+    {
+      "x": 15504.796875,
+      "y": 532.5,
+      "width": 86.8359375,
+      "height": 31,
+      "x1": 258.796875,
+      "y1": 3.5,
+      "x2": 345.6328125,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Neolithic"
+    },
+    {
+      "x": 15599.4453125,
+      "y": 532.5,
+      "width": 67.8046875,
+      "height": 31,
+      "x1": 353.4453125,
+      "y1": 3.5,
+      "x2": 421.25,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "ground"
+    },
+    {
+      "x": 15675.0625,
+      "y": 532.5,
+      "width": 63.6796875,
+      "height": 31,
+      "x1": 429.0625,
+      "y1": 3.5,
+      "x2": 492.7421875,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "surface"
+    },
+    {
+      "x": 15746.546875,
+      "y": 532.5,
+      "width": 29.6953125,
+      "height": 31,
+      "x1": 500.546875,
+      "y1": 3.5,
+      "x2": 530.2421875,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "has"
+    },
+    {
+      "x": 15784.0546875,
+      "y": 532.5,
+      "width": 43.515625,
+      "height": 31,
+      "x1": 538.0546875,
+      "y1": 3.5,
+      "x2": 581.5703125,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "been"
+    },
+    {
+      "x": 15835.3828125,
+      "y": 532.5,
+      "width": 32.9375,
+      "height": 31,
+      "x1": 589.3828125,
+      "y1": 3.5,
+      "x2": 622.3203125,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "lost"
+    },
+    {
+      "x": 15876.125,
+      "y": 532.5,
+      "width": 44.9609375,
+      "height": 31,
+      "x1": 630.125,
+      "y1": 3.5,
+      "x2": 675.0859375,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "since"
+    },
+    {
+      "x": 15928.890625,
+      "y": 532.5,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 682.890625,
+      "y1": 3.5,
+      "x2": 712.15625,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15965.96875,
+      "y": 532.5,
+      "width": 59.5234375,
+      "height": 31,
+      "x1": 719.96875,
+      "y1": 3.5,
+      "x2": 779.4921875,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Linear"
+    },
+    {
+      "x": 16033.3046875,
+      "y": 532.5,
+      "width": 66.890625,
+      "height": 31,
+      "x1": 787.3046875,
+      "y1": 3.5,
+      "x2": 854.1953125,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Pottery"
+    },
+    {
+      "x": 15246,
+      "y": 570.8984375,
+      "width": 73.015625,
+      "height": 31,
+      "x1": 0,
+      "y1": 41.8984375,
+      "x2": 73.015625,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Culture"
+    },
+    {
+      "x": 15331.6796875,
+      "y": 570.8984375,
+      "width": 68.59375,
+      "height": 31,
+      "x1": 85.6796875,
+      "y1": 41.8984375,
+      "x2": 154.2734375,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "(LBK)?"
+    },
+    {
+      "x": 15412.9453125,
+      "y": 570.8984375,
+      "width": 42.078125,
+      "height": 31,
+      "x1": 166.9453125,
+      "y1": 41.8984375,
+      "x2": 209.0234375,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "This"
+    },
+    {
+      "x": 15467.6875,
+      "y": 570.8984375,
+      "width": 51.390625,
+      "height": 31,
+      "x1": 221.6875,
+      "y1": 41.8984375,
+      "x2": 273.078125,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "paper"
+    },
+    {
+      "x": 15531.7421875,
+      "y": 570.8984375,
+      "width": 83.8671875,
+      "height": 31,
+      "x1": 285.7421875,
+      "y1": 41.8984375,
+      "x2": 369.609375,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "addresses"
+    },
+    {
+      "x": 15628.2734375,
+      "y": 570.8984375,
+      "width": 33.53125,
+      "height": 31,
+      "x1": 382.2734375,
+      "y1": 41.8984375,
+      "x2": 415.8046875,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "this"
+    },
+    {
+      "x": 15674.4765625,
+      "y": 570.8984375,
+      "width": 80.2578125,
+      "height": 31,
+      "x1": 428.4765625,
+      "y1": 41.8984375,
+      "x2": 508.734375,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "question"
+    },
+    {
+      "x": 15767.3984375,
+      "y": 570.8984375,
+      "width": 22.28125,
+      "height": 31,
+      "x1": 521.3984375,
+      "y1": 41.8984375,
+      "x2": 543.6796875,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "by"
+    },
+    {
+      "x": 15802.34375,
+      "y": 570.8984375,
+      "width": 98.4140625,
+      "height": 31,
+      "x1": 556.34375,
+      "y1": 41.8984375,
+      "x2": 654.7578125,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "comparing"
+    },
+    {
+      "x": 15913.421875,
+      "y": 570.8984375,
+      "width": 29.2578125,
+      "height": 31,
+      "x1": 667.421875,
+      "y1": 41.8984375,
+      "x2": 696.6796875,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15955.3515625,
+      "y": 570.8984375,
+      "width": 112.6640625,
+      "height": 31,
+      "x1": 709.3515625,
+      "y1": 41.8984375,
+      "x2": 822.015625,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "preservation"
+    },
+    {
+      "x": 16080.6796875,
+      "y": 570.8984375,
+      "width": 19.515625,
+      "height": 31,
+      "x1": 834.6796875,
+      "y1": 41.8984375,
+      "x2": 854.1953125,
+      "y2": 72.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15246,
+      "y": 609.296875,
+      "width": 86.3828125,
+      "height": 31,
+      "x1": 0,
+      "y1": 80.296875,
+      "x2": 86.3828125,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "postholes"
+    },
+    {
+      "x": 15339.5703125,
+      "y": 609.296875,
+      "width": 46.2109375,
+      "height": 31,
+      "x1": 93.5703125,
+      "y1": 80.296875,
+      "x2": 139.78125,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "from"
+    },
+    {
+      "x": 15392.9765625,
+      "y": 609.296875,
+      "width": 46.3984375,
+      "height": 31,
+      "x1": 146.9765625,
+      "y1": 80.296875,
+      "x2": 193.375,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "three"
+    },
+    {
+      "x": 15446.5703125,
+      "y": 609.296875,
+      "width": 74.59375,
+      "height": 31,
+      "x1": 200.5703125,
+      "y1": 80.296875,
+      "x2": 275.1640625,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "partially"
+    },
+    {
+      "x": 15528.359375,
+      "y": 609.296875,
+      "width": 85.7578125,
+      "height": 31,
+      "x1": 282.359375,
+      "y1": 80.296875,
+      "x2": 368.1171875,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "excavated"
+    },
+    {
+      "x": 15621.3125,
+      "y": 609.296875,
+      "width": 44.453125,
+      "height": 31,
+      "x1": 375.3125,
+      "y1": 80.296875,
+      "x2": 419.765625,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "LBK"
+    },
+    {
+      "x": 15672.9609375,
+      "y": 609.296875,
+      "width": 103.3046875,
+      "height": 31,
+      "x1": 426.9609375,
+      "y1": 80.296875,
+      "x2": 530.265625,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "settlements"
+    },
+    {
+      "x": 15783.4609375,
+      "y": 609.296875,
+      "width": 18.5546875,
+      "height": 31,
+      "x1": 537.4609375,
+      "y1": 80.296875,
+      "x2": 556.015625,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "in"
+    },
+    {
+      "x": 15809.2109375,
+      "y": 609.296875,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 563.2109375,
+      "y1": 80.296875,
+      "x2": 592.4765625,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15845.671875,
+      "y": 609.296875,
+      "width": 60.0078125,
+      "height": 31,
+      "x1": 599.671875,
+      "y1": 80.296875,
+      "x2": 659.6796875,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Upper"
+    },
+    {
+      "x": 15912.8671875,
+      "y": 609.296875,
+      "width": 56.7265625,
+      "height": 31,
+      "x1": 666.8671875,
+      "y1": 80.296875,
+      "x2": 723.59375,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "\u017ditava"
+    },
+    {
+      "x": 15976.78125,
+      "y": 609.296875,
+      "width": 54.703125,
+      "height": 31,
+      "x1": 730.78125,
+      "y1": 80.296875,
+      "x2": 785.484375,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Valley"
+    },
+    {
+      "x": 16038.6796875,
+      "y": 609.296875,
+      "width": 66.3203125,
+      "height": 31,
+      "x1": 792.6796875,
+      "y1": 80.296875,
+      "x2": 859,
+      "y2": 111.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "(south-"
+    },
+    {
+      "x": 15246,
+      "y": 647.6953125,
+      "width": 40.4921875,
+      "height": 31,
+      "x1": 0,
+      "y1": 118.6953125,
+      "x2": 40.4921875,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "west"
+    },
+    {
+      "x": 15292.3671875,
+      "y": 647.6953125,
+      "width": 88.40625,
+      "height": 31,
+      "x1": 46.3671875,
+      "y1": 118.6953125,
+      "x2": 134.7734375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Slovakia):"
+    },
+    {
+      "x": 15386.6484375,
+      "y": 647.6953125,
+      "width": 64.2109375,
+      "height": 31,
+      "x1": 140.6484375,
+      "y1": 118.6953125,
+      "x2": 204.859375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Vr\u00e1ble,"
+    },
+    {
+      "x": 15456.734375,
+      "y": 647.6953125,
+      "width": 50.4765625,
+      "height": 31,
+      "x1": 210.734375,
+      "y1": 118.6953125,
+      "x2": 261.2109375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Vlkas"
+    },
+    {
+      "x": 15513.09375,
+      "y": 647.6953125,
+      "width": 34.3984375,
+      "height": 31,
+      "x1": 267.09375,
+      "y1": 118.6953125,
+      "x2": 301.4921875,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "and"
+    },
+    {
+      "x": 15553.3671875,
+      "y": 647.6953125,
+      "width": 55.6171875,
+      "height": 31,
+      "x1": 307.3671875,
+      "y1": 118.6953125,
+      "x2": 362.984375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "U\u013eany"
+    },
+    {
+      "x": 15614.8671875,
+      "y": 647.6953125,
+      "width": 34.3984375,
+      "height": 31,
+      "x1": 368.8671875,
+      "y1": 118.6953125,
+      "x2": 403.265625,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "nad"
+    },
+    {
+      "x": 15655.140625,
+      "y": 647.6953125,
+      "width": 76.953125,
+      "height": 31,
+      "x1": 409.140625,
+      "y1": 118.6953125,
+      "x2": 486.09375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "\u017ditavou."
+    },
+    {
+      "x": 15737.96875,
+      "y": 647.6953125,
+      "width": 20.84375,
+      "height": 31,
+      "x1": 491.96875,
+      "y1": 118.6953125,
+      "x2": 512.8125,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "In"
+    },
+    {
+      "x": 15764.6875,
+      "y": 647.6953125,
+      "width": 21.109375,
+      "height": 31,
+      "x1": 518.6875,
+      "y1": 118.6953125,
+      "x2": 539.796875,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "all"
+    },
+    {
+      "x": 15791.671875,
+      "y": 647.6953125,
+      "width": 46.3984375,
+      "height": 31,
+      "x1": 545.671875,
+      "y1": 118.6953125,
+      "x2": 592.0703125,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "three"
+    },
+    {
+      "x": 15843.9453125,
+      "y": 647.6953125,
+      "width": 43.8125,
+      "height": 31,
+      "x1": 597.9453125,
+      "y1": 118.6953125,
+      "x2": 641.7578125,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "sites,"
+    },
+    {
+      "x": 15893.6328125,
+      "y": 647.6953125,
+      "width": 86.3828125,
+      "height": 31,
+      "x1": 647.6328125,
+      "y1": 118.6953125,
+      "x2": 734.015625,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "postholes"
+    },
+    {
+      "x": 15985.8984375,
+      "y": 647.6953125,
+      "width": 26.9609375,
+      "height": 31,
+      "x1": 739.8984375,
+      "y1": 118.6953125,
+      "x2": 766.859375,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "are"
+    },
+    {
+      "x": 16018.734375,
+      "y": 647.6953125,
+      "width": 81.4609375,
+      "height": 31,
+      "x1": 772.734375,
+      "y1": 118.6953125,
+      "x2": 854.1953125,
+      "y2": 149.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "generally"
+    },
+    {
+      "x": 15246,
+      "y": 686.09375,
+      "width": 86.140625,
+      "height": 31,
+      "x1": 0,
+      "y1": 157.09375,
+      "x2": 86.140625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "preserved"
+    },
+    {
+      "x": 15341.9296875,
+      "y": 686.09375,
+      "width": 40.8359375,
+      "height": 31,
+      "x1": 95.9296875,
+      "y1": 157.09375,
+      "x2": 136.765625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "only"
+    },
+    {
+      "x": 15392.5546875,
+      "y": 686.09375,
+      "width": 54.0078125,
+      "height": 31,
+      "x1": 146.5546875,
+      "y1": 157.09375,
+      "x2": 200.5625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "about"
+    },
+    {
+      "x": 15456.359375,
+      "y": 686.09375,
+      "width": 28.5625,
+      "height": 31,
+      "x1": 210.359375,
+      "y1": 157.09375,
+      "x2": 238.921875,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "0.8"
+    },
+    {
+      "x": 15494.71875,
+      "y": 686.09375,
+      "width": 18.6796875,
+      "height": 31,
+      "x1": 248.71875,
+      "y1": 157.09375,
+      "x2": 267.3984375,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "m"
+    },
+    {
+      "x": 15523.1875,
+      "y": 686.09375,
+      "width": 55.453125,
+      "height": 31,
+      "x1": 277.1875,
+      "y1": 157.09375,
+      "x2": 332.640625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "below"
+    },
+    {
+      "x": 15588.4296875,
+      "y": 686.09375,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 342.4296875,
+      "y1": 157.09375,
+      "x2": 371.6953125,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15627.484375,
+      "y": 686.09375,
+      "width": 67.1640625,
+      "height": 31,
+      "x1": 381.484375,
+      "y1": 157.09375,
+      "x2": 448.6484375,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "present"
+    },
+    {
+      "x": 15704.4375,
+      "y": 686.09375,
+      "width": 69.203125,
+      "height": 31,
+      "x1": 458.4375,
+      "y1": 157.09375,
+      "x2": 527.640625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "surface."
+    },
+    {
+      "x": 15783.4296875,
+      "y": 686.09375,
+      "width": 80.984375,
+      "height": 31,
+      "x1": 537.4296875,
+      "y1": 157.09375,
+      "x2": 618.4140625,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Whether"
+    },
+    {
+      "x": 15874.2109375,
+      "y": 686.09375,
+      "width": 33.53125,
+      "height": 31,
+      "x1": 628.2109375,
+      "y1": 157.09375,
+      "x2": 661.7421875,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "this"
+    },
+    {
+      "x": 15917.5390625,
+      "y": 686.09375,
+      "width": 63.703125,
+      "height": 31,
+      "x1": 671.5390625,
+      "y1": 157.09375,
+      "x2": 735.2421875,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "reflects"
+    },
+    {
+      "x": 15991.03125,
+      "y": 686.09375,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 745.03125,
+      "y1": 157.09375,
+      "x2": 774.296875,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 16030.09375,
+      "y": 686.09375,
+      "width": 70.109375,
+      "height": 31,
+      "x1": 784.09375,
+      "y1": 157.09375,
+      "x2": 854.203125,
+      "y2": 188.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "original"
+    },
+    {
+      "x": 15246,
+      "y": 724.4921875,
+      "width": 117.53125,
+      "height": 31,
+      "x1": 0,
+      "y1": 195.4921875,
+      "x2": 117.53125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "construction"
+    },
+    {
+      "x": 15375.421875,
+      "y": 724.4921875,
+      "width": 53.859375,
+      "height": 31,
+      "x1": 129.421875,
+      "y1": 195.4921875,
+      "x2": 183.28125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "depth"
+    },
+    {
+      "x": 15441.171875,
+      "y": 724.4921875,
+      "width": 19.90625,
+      "height": 31,
+      "x1": 195.171875,
+      "y1": 195.4921875,
+      "x2": 215.078125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "or"
+    },
+    {
+      "x": 15472.9609375,
+      "y": 724.4921875,
+      "width": 99.0546875,
+      "height": 31,
+      "x1": 226.9609375,
+      "y1": 195.4921875,
+      "x2": 326.015625,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "substantial"
+    },
+    {
+      "x": 15583.90625,
+      "y": 724.4921875,
+      "width": 158.984375,
+      "height": 31,
+      "x1": 337.90625,
+      "y1": 195.4921875,
+      "x2": 496.890625,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "post-depositional"
+    },
+    {
+      "x": 15754.7734375,
+      "y": 724.4921875,
+      "width": 63.6796875,
+      "height": 31,
+      "x1": 508.7734375,
+      "y1": 195.4921875,
+      "x2": 572.453125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "surface"
+    },
+    {
+      "x": 15830.34375,
+      "y": 724.4921875,
+      "width": 33.1484375,
+      "height": 31,
+      "x1": 584.34375,
+      "y1": 195.4921875,
+      "x2": 617.4921875,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "loss"
+    },
+    {
+      "x": 15875.3828125,
+      "y": 724.4921875,
+      "width": 75.8984375,
+      "height": 31,
+      "x1": 629.3828125,
+      "y1": 195.4921875,
+      "x2": 705.28125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "depends"
+    },
+    {
+      "x": 15963.1640625,
+      "y": 724.4921875,
+      "width": 59.4375,
+      "height": 31,
+      "x1": 717.1640625,
+      "y1": 195.4921875,
+      "x2": 776.6015625,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "largely"
+    },
+    {
+      "x": 16034.484375,
+      "y": 724.4921875,
+      "width": 24.5625,
+      "height": 31,
+      "x1": 788.484375,
+      "y1": 195.4921875,
+      "x2": 813.046875,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "on"
+    },
+    {
+      "x": 16070.9296875,
+      "y": 724.4921875,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 824.9296875,
+      "y1": 195.4921875,
+      "x2": 854.1953125,
+      "y2": 226.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15246,
+      "y": 762.890625,
+      "width": 77.6640625,
+      "height": 31,
+      "x1": 0,
+      "y1": 233.890625,
+      "x2": 77.6640625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "assumed"
+    },
+    {
+      "x": 15330.2421875,
+      "y": 762.890625,
+      "width": 53.8671875,
+      "height": 31,
+      "x1": 84.2421875,
+      "y1": 233.890625,
+      "x2": 138.109375,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "depth"
+    },
+    {
+      "x": 15390.6796875,
+      "y": 762.890625,
+      "width": 19.5234375,
+      "height": 31,
+      "x1": 144.6796875,
+      "y1": 233.890625,
+      "x2": 164.203125,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15416.7734375,
+      "y": 762.890625,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 170.7734375,
+      "y1": 233.890625,
+      "x2": 200.0390625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15452.6171875,
+      "y": 762.890625,
+      "width": 54.0078125,
+      "height": 31,
+      "x1": 206.6171875,
+      "y1": 233.890625,
+      "x2": 260.625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "house"
+    },
+    {
+      "x": 15513.1953125,
+      "y": 762.890625,
+      "width": 52.90625,
+      "height": 31,
+      "x1": 267.1953125,
+      "y1": 233.890625,
+      "x2": 320.1015625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "posts."
+    },
+    {
+      "x": 15572.671875,
+      "y": 762.890625,
+      "width": 41.4140625,
+      "height": 31,
+      "x1": 326.671875,
+      "y1": 233.890625,
+      "x2": 368.0859375,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Two"
+    },
+    {
+      "x": 15620.65625,
+      "y": 762.890625,
+      "width": 98.1953125,
+      "height": 31,
+      "x1": 374.65625,
+      "y1": 233.890625,
+      "x2": 472.8515625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "competing"
+    },
+    {
+      "x": 15725.421875,
+      "y": 762.890625,
+      "width": 65.578125,
+      "height": 31,
+      "x1": 479.421875,
+      "y1": 233.890625,
+      "x2": 545,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "models"
+    },
+    {
+      "x": 15797.5703125,
+      "y": 762.890625,
+      "width": 26.9609375,
+      "height": 31,
+      "x1": 551.5703125,
+      "y1": 233.890625,
+      "x2": 578.53125,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "are"
+    },
+    {
+      "x": 15831.109375,
+      "y": 762.890625,
+      "width": 82.9296875,
+      "height": 31,
+      "x1": 585.109375,
+      "y1": 233.890625,
+      "x2": 668.0390625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "therefore"
+    },
+    {
+      "x": 15920.609375,
+      "y": 762.890625,
+      "width": 91.3984375,
+      "height": 31,
+      "x1": 674.609375,
+      "y1": 233.890625,
+      "x2": 766.0078125,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "evaluated,"
+    },
+    {
+      "x": 16018.5859375,
+      "y": 762.890625,
+      "width": 50.4765625,
+      "height": 31,
+      "x1": 772.5859375,
+      "y1": 233.890625,
+      "x2": 823.0625,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "based"
+    },
+    {
+      "x": 16075.640625,
+      "y": 762.890625,
+      "width": 24.5625,
+      "height": 31,
+      "x1": 829.640625,
+      "y1": 233.890625,
+      "x2": 854.203125,
+      "y2": 264.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "on"
+    },
+    {
+      "x": 15246,
+      "y": 801.2890625,
+      "width": 39.625,
+      "height": 31,
+      "x1": 0,
+      "y1": 272.2890625,
+      "x2": 39.625,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "post"
+    },
+    {
+      "x": 15292.0703125,
+      "y": 801.2890625,
+      "width": 61.609375,
+      "height": 31,
+      "x1": 46.0703125,
+      "y1": 272.2890625,
+      "x2": 107.6796875,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "depths"
+    },
+    {
+      "x": 15360.1171875,
+      "y": 801.2890625,
+      "width": 19.5234375,
+      "height": 31,
+      "x1": 114.1171875,
+      "y1": 272.2890625,
+      "x2": 133.640625,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15386.078125,
+      "y": 801.2890625,
+      "width": 15.296875,
+      "height": 31,
+      "x1": 140.078125,
+      "y1": 272.2890625,
+      "x2": 155.375,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "c."
+    },
+    {
+      "x": 15407.8125,
+      "y": 801.2890625,
+      "width": 28.5703125,
+      "height": 31,
+      "x1": 161.8125,
+      "y1": 272.2890625,
+      "x2": 190.3828125,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "0.8"
+    },
+    {
+      "x": 15442.8203125,
+      "y": 801.2890625,
+      "width": 18.6796875,
+      "height": 31,
+      "x1": 196.8203125,
+      "y1": 272.2890625,
+      "x2": 215.5,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "m"
+    },
+    {
+      "x": 15467.9375,
+      "y": 801.2890625,
+      "width": 34.3984375,
+      "height": 31,
+      "x1": 221.9375,
+      "y1": 272.2890625,
+      "x2": 256.3359375,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "and"
+    },
+    {
+      "x": 15508.78125,
+      "y": 801.2890625,
+      "width": 28.5625,
+      "height": 31,
+      "x1": 262.78125,
+      "y1": 272.2890625,
+      "x2": 291.34375,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "1.5"
+    },
+    {
+      "x": 15543.78125,
+      "y": 801.2890625,
+      "width": 24.203125,
+      "height": 31,
+      "x1": 297.78125,
+      "y1": 272.2890625,
+      "x2": 321.984375,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "m,"
+    },
+    {
+      "x": 15574.421875,
+      "y": 801.2890625,
+      "width": 109.28125,
+      "height": 31,
+      "x1": 328.421875,
+      "y1": 272.2890625,
+      "x2": 437.703125,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "respectively."
+    },
+    {
+      "x": 15690.140625,
+      "y": 801.2890625,
+      "width": 37.8046875,
+      "height": 31,
+      "x1": 444.140625,
+      "y1": 272.2890625,
+      "x2": 481.9453125,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "The"
+    },
+    {
+      "x": 15734.390625,
+      "y": 801.2890625,
+      "width": 80.0703125,
+      "height": 31,
+      "x1": 488.390625,
+      "y1": 272.2890625,
+      "x2": 568.4609375,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "resulting"
+    },
+    {
+      "x": 15820.8984375,
+      "y": 801.2890625,
+      "width": 83.4296875,
+      "height": 31,
+      "x1": 574.8984375,
+      "y1": 272.2890625,
+      "x2": 658.328125,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "estimates"
+    },
+    {
+      "x": 15910.765625,
+      "y": 801.2890625,
+      "width": 19.5234375,
+      "height": 31,
+      "x1": 664.765625,
+      "y1": 272.2890625,
+      "x2": 684.2890625,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15936.7265625,
+      "y": 801.2890625,
+      "width": 63.6796875,
+      "height": 31,
+      "x1": 690.7265625,
+      "y1": 272.2890625,
+      "x2": 754.40625,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "surface"
+    },
+    {
+      "x": 16006.84375,
+      "y": 801.2890625,
+      "width": 33.15625,
+      "height": 31,
+      "x1": 760.84375,
+      "y1": 272.2890625,
+      "x2": 794,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "loss"
+    },
+    {
+      "x": 16046.4375,
+      "y": 801.2890625,
+      "width": 53.765625,
+      "height": 31,
+      "x1": 800.4375,
+      "y1": 272.2890625,
+      "x2": 854.203125,
+      "y2": 303.2890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "(from"
+    },
+    {
+      "x": 15246,
+      "y": 839.6875,
+      "width": 87.5546875,
+      "height": 31,
+      "x1": 0,
+      "y1": 310.6875,
+      "x2": 87.5546875,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "negligible"
+    },
+    {
+      "x": 15339.1953125,
+      "y": 839.6875,
+      "width": 19.4296875,
+      "height": 31,
+      "x1": 93.1953125,
+      "y1": 310.6875,
+      "x2": 112.625,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "to"
+    },
+    {
+      "x": 15364.265625,
+      "y": 839.6875,
+      "width": 70.328125,
+      "height": 31,
+      "x1": 118.265625,
+      "y1": 310.6875,
+      "x2": 188.59375,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "0.3\u20130.7"
+    },
+    {
+      "x": 15440.234375,
+      "y": 839.6875,
+      "width": 26.2421875,
+      "height": 31,
+      "x1": 194.234375,
+      "y1": 310.6875,
+      "x2": 220.4765625,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "m)"
+    },
+    {
+      "x": 15472.1171875,
+      "y": 839.6875,
+      "width": 40.734375,
+      "height": 31,
+      "x1": 226.1171875,
+      "y1": 310.6875,
+      "x2": 266.8515625,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "have"
+    },
+    {
+      "x": 15518.5,
+      "y": 839.6875,
+      "width": 53.3359375,
+      "height": 31,
+      "x1": 272.5,
+      "y1": 310.6875,
+      "x2": 325.8359375,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "major"
+    },
+    {
+      "x": 15577.4765625,
+      "y": 839.6875,
+      "width": 113,
+      "height": 31,
+      "x1": 331.4765625,
+      "y1": 310.6875,
+      "x2": 444.4765625,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "implications"
+    },
+    {
+      "x": 15696.1171875,
+      "y": 839.6875,
+      "width": 26.9375,
+      "height": 31,
+      "x1": 450.1171875,
+      "y1": 310.6875,
+      "x2": 477.0546875,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "for"
+    },
+    {
+      "x": 15728.6953125,
+      "y": 839.6875,
+      "width": 133.234375,
+      "height": 31,
+      "x1": 482.6953125,
+      "y1": 310.6875,
+      "x2": 615.9296875,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "reconstructing"
+    },
+    {
+      "x": 15867.5703125,
+      "y": 839.6875,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 621.5703125,
+      "y1": 310.6875,
+      "x2": 650.8359375,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15902.484375,
+      "y": 839.6875,
+      "width": 87.21875,
+      "height": 31,
+      "x1": 656.484375,
+      "y1": 310.6875,
+      "x2": 743.703125,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "enclosure"
+    },
+    {
+      "x": 15995.3515625,
+      "y": 839.6875,
+      "width": 64.8046875,
+      "height": 31,
+      "x1": 749.3515625,
+      "y1": 310.6875,
+      "x2": 814.15625,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "ditches"
+    },
+    {
+      "x": 16065.796875,
+      "y": 839.6875,
+      "width": 34.3984375,
+      "height": 31,
+      "x1": 819.796875,
+      "y1": 310.6875,
+      "x2": 854.1953125,
+      "y2": 341.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "and"
+    },
+    {
+      "x": 15246,
+      "y": 878.0859375,
+      "width": 79.78125,
+      "height": 31,
+      "x1": 0,
+      "y1": 349.0859375,
+      "x2": 79.78125,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "palisades"
+    },
+    {
+      "x": 15337.8984375,
+      "y": 878.0859375,
+      "width": 17.1171875,
+      "height": 31,
+      "x1": 91.8984375,
+      "y1": 349.0859375,
+      "x2": 109.015625,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "at"
+    },
+    {
+      "x": 15367.140625,
+      "y": 878.0859375,
+      "width": 64.203125,
+      "height": 31,
+      "x1": 121.140625,
+      "y1": 349.0859375,
+      "x2": 185.34375,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "Vr\u00e1ble,"
+    },
+    {
+      "x": 15443.4609375,
+      "y": 878.0859375,
+      "width": 17.3359375,
+      "height": 31,
+      "x1": 197.4609375,
+      "y1": 349.0859375,
+      "x2": 214.796875,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "as"
+    },
+    {
+      "x": 15472.921875,
+      "y": 878.0859375,
+      "width": 36.7265625,
+      "height": 31,
+      "x1": 226.921875,
+      "y1": 349.0859375,
+      "x2": 263.6484375,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "well"
+    },
+    {
+      "x": 15521.765625,
+      "y": 878.0859375,
+      "width": 17.3359375,
+      "height": 31,
+      "x1": 275.765625,
+      "y1": 349.0859375,
+      "x2": 293.1015625,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "as"
+    },
+    {
+      "x": 15551.21875,
+      "y": 878.0859375,
+      "width": 26.9375,
+      "height": 31,
+      "x1": 305.21875,
+      "y1": 349.0859375,
+      "x2": 332.15625,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "for"
+    },
+    {
+      "x": 15590.2734375,
+      "y": 878.0859375,
+      "width": 78.9453125,
+      "height": 31,
+      "x1": 344.2734375,
+      "y1": 349.0859375,
+      "x2": 423.21875,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "assessing"
+    },
+    {
+      "x": 15681.3359375,
+      "y": 878.0859375,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 435.3359375,
+      "y1": 349.0859375,
+      "x2": 464.6015625,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15722.71875,
+      "y": 878.0859375,
+      "width": 112.6640625,
+      "height": 31,
+      "x1": 476.71875,
+      "y1": 349.0859375,
+      "x2": 589.3828125,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "preservation"
+    },
+    {
+      "x": 15847.5078125,
+      "y": 878.0859375,
+      "width": 19.515625,
+      "height": 31,
+      "x1": 601.5078125,
+      "y1": 349.0859375,
+      "x2": 621.0234375,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "of"
+    },
+    {
+      "x": 15879.140625,
+      "y": 878.0859375,
+      "width": 128.6484375,
+      "height": 31,
+      "x1": 633.140625,
+      "y1": 349.0859375,
+      "x2": 761.7890625,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "archaeological"
+    },
+    {
+      "x": 16019.90625,
+      "y": 878.0859375,
+      "width": 80.2890625,
+      "height": 31,
+      "x1": 773.90625,
+      "y1": 349.0859375,
+      "x2": 854.1953125,
+      "y2": 380.0859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "deposits,"
+    },
+    {
+      "x": 15246,
+      "y": 916.484375,
+      "width": 87.8671875,
+      "height": 31,
+      "x1": 0,
+      "y1": 387.484375,
+      "x2": 87.8671875,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "including"
+    },
+    {
+      "x": 15338.65625,
+      "y": 916.484375,
+      "width": 29.265625,
+      "height": 31,
+      "x1": 92.65625,
+      "y1": 387.484375,
+      "x2": 121.921875,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "the"
+    },
+    {
+      "x": 15372.71875,
+      "y": 916.484375,
+      "width": 65.7421875,
+      "height": 31,
+      "x1": 126.71875,
+      "y1": 387.484375,
+      "x2": 192.4609375,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "unique"
+    },
+    {
+      "x": 15443.25,
+      "y": 916.484375,
+      "width": 74.0703125,
+      "height": 31,
+      "x1": 197.25,
+      "y1": 387.484375,
+      "x2": 271.3203125,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "headless"
+    },
+    {
+      "x": 15522.1171875,
+      "y": 916.484375,
+      "width": 65.9375,
+      "height": 31,
+      "x1": 276.1171875,
+      "y1": 387.484375,
+      "x2": 342.0546875,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "human"
+    },
+    {
+      "x": 15592.84375,
+      "y": 916.484375,
+      "width": 83.3359375,
+      "height": 31,
+      "x1": 346.84375,
+      "y1": 387.484375,
+      "x2": 430.1796875,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "skeletons"
+    },
+    {
+      "x": 15680.96875,
+      "y": 916.484375,
+      "width": 52.1640625,
+      "height": 31,
+      "x1": 434.96875,
+      "y1": 387.484375,
+      "x2": 487.1328125,
+      "y2": 418.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "there."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,389 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e37716fc4b36",
+  "name": "WIEVIEL FEHLT? \nDAS ABSCH\u00c4TZEN VON EROSION AM BEISPIEL VON\nBAND-KERAMISCHEN FUNDPL\u00c4TZEN IM OBEREN ZITAVATAL S\u00dcDWESTSLOWAKEI",
+  "type": "text",
+  "x": -187,
+  "y": -11569,
+  "width": 289,
+  "height": 187,
+  "rotation": 0,
+  "selrect": {
+    "x": -187,
+    "y": -11569,
+    "width": 289,
+    "height": 187,
+    "x1": -187,
+    "y1": -11569,
+    "x2": 102,
+    "y2": -11382
+  },
+  "points": [
+    {
+      "x": -187,
+      "y": -11569
+    },
+    {
+      "x": 102,
+      "y": -11569
+    },
+    {
+      "x": 102,
+      "y": -11382
+    },
+    {
+      "x": -187,
+      "y": -11382
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e37716fc4b30",
+  "frameId": "027aa980-7c8e-8028-8008-e37716fc4b30",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "5",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "WIEVIEL FEHLT? "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "5",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "5",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "DAS ABSCH\u00c4TZEN VON EROSION AM BEISPIEL VON"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "34qus",
+            "fontSize": "14",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "5",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "5",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "BAND-KERAMISCHEN FUNDPL\u00c4TZEN IM OBEREN ZITAVATAL S\u00dcDWESTSLOWAKEI"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "3bjfi",
+            "fontSize": "14",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "5",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -130.2265625,
+      "y": -11548.5,
+      "width": 175.453125,
+      "height": 19.5,
+      "x1": 56.7734375,
+      "y1": 1,
+      "x2": 232.2265625,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "WIEVIEL FEHLT? "
+    },
+    {
+      "x": -167.296875,
+      "y": -11526.1015625,
+      "width": 249.59375,
+      "height": 19.5,
+      "x1": 19.703125,
+      "y1": 23.3984375,
+      "x2": 269.296875,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "DAS ABSCH\u00c4TZEN VON "
+    },
+    {
+      "x": -185.546875,
+      "y": -11503.703125,
+      "width": 286.0859375,
+      "height": 19.5,
+      "x1": 1.453125,
+      "y1": 45.796875,
+      "x2": 287.5390625,
+      "y2": 65.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "EROSION AM BEISPIEL VON"
+    },
+    {
+      "x": -155.1875,
+      "y": -11481.3046875,
+      "width": 225.3671875,
+      "height": 19.5,
+      "x1": 31.8125,
+      "y1": 68.1953125,
+      "x2": 257.1796875,
+      "y2": 87.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "BAND-KERAMISCHEN "
+    },
+    {
+      "x": -181.3203125,
+      "y": -11458.90625,
+      "width": 277.640625,
+      "height": 19.5,
+      "x1": 5.6796875,
+      "y1": 90.59375,
+      "x2": 283.3203125,
+      "y2": 110.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "FUNDPL\u00c4TZEN IM OBEREN "
+    },
+    {
+      "x": -103.234375,
+      "y": -11436.5078125,
+      "width": 121.4609375,
+      "height": 19.5,
+      "x1": 83.765625,
+      "y1": 112.9921875,
+      "x2": 205.2265625,
+      "y2": 132.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "ZITAVATAL "
+    },
+    {
+      "x": -144.2421875,
+      "y": -11414.109375,
+      "width": 203.484375,
+      "height": 19.5,
+      "x1": 42.7578125,
+      "y1": 135.390625,
+      "x2": 246.2421875,
+      "y2": 154.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "S\u00dcDWESTSLOWAKEI"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

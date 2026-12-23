@@ -1,0 +1,69 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6a636f3bc74",
+  "name": "book-solid-full",
+  "type": "group",
+  "x": 6105,
+  "y": 1911,
+  "width": 20,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 6105,
+    "y": 1911,
+    "width": 20,
+    "height": 20,
+    "x1": 6105,
+    "y1": 1911,
+    "x2": 6125,
+    "y2": 1931
+  },
+  "points": [
+    {
+      "x": 6105,
+      "y": 1911
+    },
+    {
+      "x": 6125,
+      "y": 1911
+    },
+    {
+      "x": 6125,
+      "y": 1931
+    },
+    {
+      "x": 6105,
+      "y": 1931
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6a636f3bc5b",
+  "frameId": "027aa980-7c8e-8028-8008-d6a636f3bc23",
+  "flipX": false,
+  "flipY": false,
+  "svgAttrs": {},
+  "proportionLock": true,
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-d6a636f3bcbf",
+    "027aa980-7c8e-8028-8008-d6a636f3bcc0"
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

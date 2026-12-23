@@ -1,0 +1,149 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a4f3311a3d",
+  "name": "DOKUMENTE",
+  "type": "text",
+  "x": -4869,
+  "y": -11706.5,
+  "width": 153,
+  "height": 21,
+  "rotation": 0,
+  "selrect": {
+    "x": -4869,
+    "y": -11706.5,
+    "width": 153,
+    "height": 21,
+    "x1": -4869,
+    "y1": -11706.5,
+    "x2": -4716,
+    "y2": -11685.5
+  },
+  "points": [
+    {
+      "x": -4869,
+      "y": -11706.5
+    },
+    {
+      "x": -4716,
+      "y": -11706.5
+    },
+    {
+      "x": -4716,
+      "y": -11685.5
+    },
+    {
+      "x": -4869,
+      "y": -11685.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "frameId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "19",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "5",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "DOKUMENTE"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "19",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "5",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -4869,
+      "y": -11682,
+      "width": 154.765625,
+      "height": 26.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 154.765625,
+      "y2": 24.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "5px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "DOKUMENTE"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

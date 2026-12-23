@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec7b6ae18e0c",
+  "name": "1",
+  "type": "text",
+  "x": 16020,
+  "y": 1464,
+  "width": 20,
+  "height": 32,
+  "rotation": 0,
+  "selrect": {
+    "x": 16020,
+    "y": 1464,
+    "width": 20,
+    "height": 32,
+    "x1": 16020,
+    "y1": 1464,
+    "x2": 16040,
+    "y2": 1496
+  },
+  "points": [
+    {
+      "x": 16020,
+      "y": 1464
+    },
+    {
+      "x": 16040,
+      "y": 1464
+    },
+    {
+      "x": 16040,
+      "y": 1496
+    },
+    {
+      "x": 16020,
+      "y": 1496
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "frameId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-eb-garamond",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "EB Garamond",
+                "text": "1"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-eb-garamond",
+            "key": "5glj",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "EB Garamond"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 16020,
+      "y": 1490,
+      "width": 8.640625,
+      "height": 23.5,
+      "x1": 0,
+      "y1": 2.5,
+      "x2": 8.640625,
+      "y2": 26,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"EB Garamond\"",
+      "text": "1"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

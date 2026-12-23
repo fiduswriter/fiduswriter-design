@@ -1,0 +1,500 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d677",
+  "name": "R\u00fcckerstattung und Stornierung: Abonnements k\u00f6nnen jederzeit gek\u00fcndigt werden. \nWenn eine Stornierung w\u00e4hrend des Probezeitraums stattgefunden hat, wird keine Geb\u00fchr erhoben. Danach werden die Abonnements im voraus abgerechnet und es werden keine R\u00fcckerstattungen vorgenommen. Les",
+  "type": "text",
+  "x": 5640,
+  "y": -13939,
+  "width": 614,
+  "height": 216,
+  "rotation": 0,
+  "selrect": {
+    "x": 5640,
+    "y": -13939,
+    "width": 614,
+    "height": 216,
+    "x1": 5640,
+    "y1": -13939,
+    "x2": 6254,
+    "y2": -13723
+  },
+  "points": [
+    {
+      "x": 5640,
+      "y": -13939
+    },
+    {
+      "x": 6254,
+      "y": -13939
+    },
+    {
+      "x": 6254,
+      "y": -13723
+    },
+    {
+      "x": 5640,
+      "y": -13723
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2befcaef-ecef-80d1-8008-cefbdc87d656",
+  "frameId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "R\u00fcckerstattung und Stornierung: "
+              },
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Abonnements k\u00f6nnen jederzeit gek\u00fcndigt werden. "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "12",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wenn eine Stornierung w\u00e4hrend des Probezeitraums stattgefunden hat, wird keine Geb\u00fchr erhoben. Danach werden die Abonnements im voraus abgerechnet und es werden keine R\u00fcckerstattungen vorgenommen. Lesen Sie bitte auch die Gesch\u00e4ftsbedingungen."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "etsdc",
+            "fontSize": "12",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "300",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": ""
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "8ubtk",
+            "fontSize": "12",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Unser Bestellvorgang wird von unserem Online-H\u00e4ndler Paddle.com durchgef\u00fchrt. Paddle.com ist der offizielle Verk\u00e4ufer dem Kunden gegen\u00fcber. Paddle.com beantwortet Kundendienstanfragen und behandelt Anfragen auf R\u00fcckerstattung."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "dh0hj",
+            "fontSize": "12",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5684.984375,
+      "y": -13919,
+      "width": 209.1484375,
+      "height": 16.5,
+      "x1": 44.984375,
+      "y1": 3.5,
+      "x2": 254.1328125,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "R\u00fcckerstattung und Stornierung: "
+    },
+    {
+      "x": 5894.1328125,
+      "y": -13919,
+      "width": 314.8828125,
+      "height": 16.5,
+      "x1": 254.1328125,
+      "y1": 3.5,
+      "x2": 569.015625,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Abonnements k\u00f6nnen jederzeit gek\u00fcndigt werden. "
+    },
+    {
+      "x": 5664.6875,
+      "y": -13895,
+      "width": 564.6171875,
+      "height": 16.5,
+      "x1": 24.6875,
+      "y1": 27.5,
+      "x2": 589.3046875,
+      "y2": 44,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wenn eine Stornierung w\u00e4hrend des Probezeitraums stattgefunden hat, wird keine Geb\u00fchr "
+    },
+    {
+      "x": 5668.7734375,
+      "y": -13871,
+      "width": 556.4453125,
+      "height": 16.5,
+      "x1": 28.7734375,
+      "y1": 51.5,
+      "x2": 585.21875,
+      "y2": 68,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "erhoben. Danach werden die Abonnements im voraus abgerechnet und es werden keine "
+    },
+    {
+      "x": 5691.21875,
+      "y": -13847,
+      "width": 511.5625,
+      "height": 16.5,
+      "x1": 51.21875,
+      "y1": 75.5,
+      "x2": 562.78125,
+      "y2": 92,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "R\u00fcckerstattungen vorgenommen. Lesen Sie bitte auch die Gesch\u00e4ftsbedingungen."
+    },
+    {
+      "x": 5945.203125,
+      "y": -13823,
+      "width": 3.59375,
+      "height": 16.5,
+      "x1": 305.203125,
+      "y1": 99.5,
+      "x2": 308.796875,
+      "y2": 116,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "\u00a0"
+    },
+    {
+      "x": 5643.0390625,
+      "y": -13799,
+      "width": 607.9140625,
+      "height": 16.5,
+      "x1": 3.0390625,
+      "y1": 123.5,
+      "x2": 610.953125,
+      "y2": 140,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Unser Bestellvorgang wird von unserem Online-H\u00e4ndler Paddle.com durchgef\u00fchrt. Paddle.com ist "
+    },
+    {
+      "x": 5645.6796875,
+      "y": -13775,
+      "width": 602.6328125,
+      "height": 16.5,
+      "x1": 5.6796875,
+      "y1": 147.5,
+      "x2": 608.3125,
+      "y2": 164,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "der offizielle Verk\u00e4ufer dem Kunden gegen\u00fcber. Paddle.com beantwortet Kundendienstanfragen "
+    },
+    {
+      "x": 5808.453125,
+      "y": -13751,
+      "width": 277.0859375,
+      "height": 16.5,
+      "x1": 168.453125,
+      "y1": 171.5,
+      "x2": 445.5390625,
+      "y2": 188,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "und behandelt Anfragen auf R\u00fcckerstattung."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

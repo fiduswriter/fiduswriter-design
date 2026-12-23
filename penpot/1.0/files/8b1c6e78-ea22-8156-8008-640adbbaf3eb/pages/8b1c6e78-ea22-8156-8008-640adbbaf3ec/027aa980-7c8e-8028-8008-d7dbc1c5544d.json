@@ -1,0 +1,200 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d7dbc1c5544d",
+  "name": "The Bisbee Deportation of 1917 --- \nA University of Arizona Web Exhibit",
+  "type": "text",
+  "x": 1195,
+  "y": -9821,
+  "width": 244,
+  "height": 47,
+  "rotation": 0,
+  "selrect": {
+    "x": 1195,
+    "y": -9821,
+    "width": 244,
+    "height": 47,
+    "x1": 1195,
+    "y1": -9821,
+    "x2": 1439,
+    "y2": -9774
+  },
+  "points": [
+    {
+      "x": 1195,
+      "y": -9821
+    },
+    {
+      "x": 1439,
+      "y": -9821
+    },
+    {
+      "x": 1439,
+      "y": -9774
+    },
+    {
+      "x": 1195,
+      "y": -9774
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d7dbc1c55447",
+  "frameId": "027aa980-7c8e-8028-8008-d7dbc1c55447",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "key": "5glj",
+            "type": "paragraph",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "The Bisbee Deportation of 1917 --- "
+              }
+            ],
+            "lineHeight": "1.6"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "A University of Arizona Web Exhibit"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "15dab",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 1195,
+      "y": -9800.5,
+      "width": 242.890625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 242.890625,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "The Bisbee Deportation of 1917 --- "
+    },
+    {
+      "x": 1195,
+      "y": -9778.1015625,
+      "width": 241.140625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 23.3984375,
+      "x2": 241.140625,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "A University of Arizona Web Exhibit"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

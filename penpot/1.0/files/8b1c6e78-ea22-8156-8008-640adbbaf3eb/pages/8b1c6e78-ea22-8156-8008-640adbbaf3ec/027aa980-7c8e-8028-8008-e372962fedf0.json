@@ -1,0 +1,75 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e372962fedf0",
+  "name": "Wald",
+  "type": "path",
+  "x": null,
+  "y": null,
+  "width": null,
+  "height": null,
+  "rotation": 0,
+  "selrect": {
+    "x": 3432,
+    "y": -7279,
+    "width": 216,
+    "height": 216,
+    "x1": 3432,
+    "y1": -7279,
+    "x2": 3648,
+    "y2": -7063
+  },
+  "points": [
+    {
+      "x": 3432,
+      "y": -7279
+    },
+    {
+      "x": 3648,
+      "y": -7279
+    },
+    {
+      "x": 3648,
+      "y": -7063
+    },
+    {
+      "x": 3432,
+      "y": -7063
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e37216f0c09d",
+  "frameId": "027aa980-7c8e-8028-8008-e37216f0c09d",
+  "flipX": null,
+  "flipY": null,
+  "content": "M3432.0,-7279.0L3648.0,-7279.0L3648.0,-7063.0L3432.0,-7063.0L3432.0,-7279.0",
+  "proportionLock": true,
+  "strokes": [],
+  "proportion": 1,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 300,
+        "height": 300,
+        "mtype": "image\/png",
+        "id": "24d9d841-759d-81bc-8008-b7fa1808c865",
+        "keepAspectRatio": true
+      }
+    }
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

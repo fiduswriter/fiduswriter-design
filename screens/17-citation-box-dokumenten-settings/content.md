@@ -1,0 +1,272 @@
+# Citation Box Dokumenten Settings
+
+- Board ID: `027aa980-7c8e-8028-8008-d701b544be79`
+- Size: 1920×1239 px
+- Position on canvas: x=16705, y=-11696
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- DOKUMENTE
+- Dokumente durchsuchen
+- Dokument importieren
+- Neuen Ordner anlegen
+- Neues Dokument erstellen
+- Settings: Mein erstes Dokument
+- Titel
+- Besitzer
+- Erstellt
+- Letzte Änderungen
+- Dokumententyp
+- Zugriffsrechte
+- Helfer einladen (aus Kontakten)
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- Standard Article
+- Anne Wittorf-Kojima
+- 08:48
+- 08:48
+- Anne (annewittorfkojima@googlemail.com)
+- 27.04.2026
+- 27.04.2026
+- Anne Malou
+- Wittorf-Kojima
+- Standard Article
+- Mein erstes Dokument
+- Basic
+- 08:48
+- 08:48
+- Takuto (mail@takukofu184.com)
+- Schreiben
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- Schreiben mit Spuränderungen
+- Johannes Wilm
+- JNA Article
+- 08:48
+- 08:48
+- Link teilen
+- Kommentar
+- Abbrechen
+- Bestätigen
+- Lesen
+- Rezension
+- Keine Kommentare
+- Rezension
+- Reviewer mit
+- nachverfoglenden Änderungen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [text] DOKUMENTE
+  - [group] icon
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neues Dokument erstellen
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neuen Ordner anlegen
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [text] Dokument importieren
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Dokumente durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anne Wittorf-Kojima
+  - [text] Besitzer
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [text] Titel
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Anne Malou
+Wittorf-Kojima
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Johannes Wilm
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [text] Dokumententyp
+  - [text] Standard Article
+  - [text] Standard Article
+  - [text] JNA Article
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [text] Settings: Mein erstes Dokument
+          - [text] Helfer einladen (aus Kontakten)
+          - [group] Group
+            - [rect] Rectangle
+            - [path] Rectangle
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [text] Zugriffsrechte
+            - [path] Path
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Link teilen
+          - [group] key-solid-full
+            - [path] svg-path
+          - [group] git-alt-brands-solid-full
+            - [path] svg-path
+          - [text] Anne (annewittorfkojima@googlemail.com)
+          - [path] Rectangle
+          - [rect] Rectangle
+          - [text] Takuto (mail@takukofu184.com)
+          - [path] Rectangle
+          - [path] Rectangle
+        - [group] eye-solid-full
+          - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [text] Bestätigen
+      - [text] Abbrechen
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [group] check-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+      - [text] Schreiben
+      - [text] Kommentar
+      - [text] Lesen
+      - [text] Schreiben mit Spuränderungen
+      - [text] Rezension
+      - [text] Reviewer mit 
+nachverfoglenden Änderungen
+      - [text] Keine Kommentare
+    - [text] Basic
+    - [group] pencil-solid-full
+      - [path] svg-path
+    - [group] pencil-solid-full
+      - [path] svg-path
+    - [group] comment-solid-full
+      - [path] svg-path
+    - [group] eye-solid-full
+      - [path] svg-path
+    - [text] Rezension
+    - [group] pencil-solid-full
+      - [path] svg-path
+    - [group] comment-solid-full
+      - [path] svg-path
+    - [group] eye-solid-full
+      - [path] svg-path

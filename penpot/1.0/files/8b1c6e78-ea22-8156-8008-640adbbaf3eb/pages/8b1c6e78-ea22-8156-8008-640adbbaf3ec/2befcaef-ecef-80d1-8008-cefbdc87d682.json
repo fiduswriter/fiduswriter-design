@@ -1,0 +1,83 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d682",
+  "name": "base-background",
+  "type": "rect",
+  "x": 5567,
+  "y": -14382,
+  "width": 20,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 5567,
+    "y": -14382,
+    "width": 20,
+    "height": 20,
+    "x1": 5567,
+    "y1": -14382,
+    "x2": 5587,
+    "y2": -14362
+  },
+  "points": [
+    {
+      "x": 5567,
+      "y": -14382
+    },
+    {
+      "x": 5587,
+      "y": -14382
+    },
+    {
+      "x": 5587,
+      "y": -14362
+    },
+    {
+      "x": 5567,
+      "y": -14362
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2befcaef-ecef-80d1-8008-cefbdc87d65b",
+  "frameId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "flipX": null,
+  "flipY": null,
+  "svgAttrs": {
+    "fill": "none",
+    "id": "base-background"
+  },
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": true,
+  "svgViewbox": {
+    "x": 0,
+    "y": 0,
+    "width": 640,
+    "height": 640,
+    "x1": 0,
+    "y1": 0,
+    "x2": 640,
+    "y2": 640
+  },
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": []
+}

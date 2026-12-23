@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d96db577f076",
+  "name": "Die Siedlungen",
+  "type": "text",
+  "x": -710,
+  "y": 490.00000000000273,
+  "width": 181,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": -710,
+    "y": 490.00000000000273,
+    "width": 181,
+    "height": 19,
+    "x1": -710,
+    "y1": 490.00000000000273,
+    "x2": -529,
+    "y2": 509.00000000000273
+  },
+  "points": [
+    {
+      "x": -710,
+      "y": 490.00000000000273
+    },
+    {
+      "x": -529,
+      "y": 490.00000000000273
+    },
+    {
+      "x": -529,
+      "y": 509.00000000000273
+    },
+    {
+      "x": -710,
+      "y": 509.00000000000273
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d96db577f06e",
+  "frameId": "027aa980-7c8e-8028-8008-d3f9ac6defbd",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Die Siedlungen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -710,
+      "y": 508.00000000000273,
+      "width": 108.234375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 108.234375,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Die Siedlungen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

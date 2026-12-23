@@ -1,0 +1,131 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd49f5295e5b",
+  "name": "Buchkapitel (aus meinen Dokumenten)",
+  "type": "text",
+  "x": 9435.20023074025,
+  "y": -5474,
+  "width": 293,
+  "height": 17,
+  "rotation": 0,
+  "selrect": {
+    "x": 9435.20023074025,
+    "y": -5474,
+    "width": 293,
+    "height": 17,
+    "x1": 9435.20023074025,
+    "y1": -5474,
+    "x2": 9728.20023074025,
+    "y2": -5457
+  },
+  "points": [
+    {
+      "x": 9435.20023074025,
+      "y": -5474
+    },
+    {
+      "x": 9728.20023074025,
+      "y": -5474
+    },
+    {
+      "x": 9728.20023074025,
+      "y": -5457
+    },
+    {
+      "x": 9435.20023074025,
+      "y": -5457
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd49f5295e5a",
+  "frameId": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "key": "5glj",
+            "type": "paragraph",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Buchkapitel (aus meinen Dokumenten)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9435.20023074025,
+      "y": -5456,
+      "width": 278.71875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 278.71875,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Buchkapitel (aus meinen Dokumenten)"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

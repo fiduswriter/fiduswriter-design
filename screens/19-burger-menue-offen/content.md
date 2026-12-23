@@ -1,0 +1,190 @@
+# Burger Menü offen
+
+- Board ID: `027aa980-7c8e-8028-8008-d7d8d9473f77`
+- Size: 1920×1080 px
+- Position on canvas: x=2828, y=-10168
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BIBLIOGRAFIE
+- Bibliografie durchsuchen
+- DOKUMENTE
+- Neue Quelle registrieren
+- Bibliografie importieren
+- Kategorie bearbeiten
+- BIBLIOGRAFIE
+- Alle Kategorien
+- BILDER
+- VORLAGEN
+- Dokumententyp
+- Veröffentlicht
+- Titel
+- Shortcode
+- Autor
+- BÜCHER
+- A University of Arizona Web Exhibit
+- The Bisbee Deportation of 1917 ---
+- 1997
+- Bonnard, Sheila
+- Anderes
+- bonnand97
+- ABONNEMENT
+- Artikel
+- The Hispanic Challenge
+- huntington04
+- Frank, Andre Gunder
+- 1975
+- Development and
+- Underdevelopment in the New World: Smith and Marx vs. the Weberians
+- 1975
+- Huntington, Samuel P.
+- Artikel
+- frank75
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] The Bisbee Deportation of 1917 --- 
+A University of Arizona Web Exhibit
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Bibliografie durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anderes
+  - [text] Dokumententyp
+  - [text] 1997
+  - [text] 1975
+  - [text] Veröffentlicht
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] 1975
+  - [path] Rectangle
+  - [text] Artikel
+  - [rect] Rectangle
+  - [text] The Hispanic Challenge
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Artikel
+  - [text] Shortcode
+  - [text] bonnand97
+  - [text] huntington04
+  - [text] frank75
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Kategorie bearbeiten
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Neue Quelle registrieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Bibliografie importieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] BIBLIOGRAFIE
+  - [group] Group
+    - [text] Autor
+  - [group] Group
+    - [text] Bonnard, Sheila
+  - [group] Group
+    - [text] Frank, Andre Gunder
+  - [group] Group
+    - [text] Huntington, Samuel P.
+  - [text] Development and
+Underdevelopment in the New World: Smith and Marx vs. the Weberians
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [rect] Rectangle
+    - [text] BIBLIOGRAFIE
+    - [text] DOKUMENTE
+    - [text] BILDER
+    - [text] VORLAGEN
+    - [text] BÜCHER
+    - [text] ABONNEMENT
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle

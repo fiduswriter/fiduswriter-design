@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6fddcaacf6e",
+  "name": "Titel",
+  "type": "text",
+  "x": 13120,
+  "y": -11314,
+  "width": 32,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": 13120,
+    "y": -11314,
+    "width": 32,
+    "height": 15,
+    "x1": 13120,
+    "y1": -11314,
+    "x2": 13152,
+    "y2": -11299
+  },
+  "points": [
+    {
+      "x": 13120,
+      "y": -11314
+    },
+    {
+      "x": 13152,
+      "y": -11314
+    },
+    {
+      "x": 13152,
+      "y": -11299
+    },
+    {
+      "x": 13120,
+      "y": -11299
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6fddcaacf4f",
+  "frameId": "027aa980-7c8e-8028-8008-d6fddcaacf4f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-google-sans-flex",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Google Sans Flex",
+                "text": "Titel"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-google-sans-flex",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Google Sans Flex"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 13120,
+      "y": -11297,
+      "width": 28.1484375,
+      "height": 17.5,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 28.1484375,
+      "y2": 17,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Google Sans Flex\"",
+      "text": "Titel"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

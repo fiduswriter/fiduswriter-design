@@ -1,0 +1,87 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d2edaa745013",
+  "name": "Editor Dokumentennavigator Ebene 1",
+  "type": "frame",
+  "x": 6999,
+  "y": -233,
+  "width": 1920,
+  "height": 1478,
+  "rotation": 0,
+  "selrect": {
+    "x": 6999,
+    "y": -233,
+    "width": 1920,
+    "height": 1478,
+    "x1": 6999,
+    "y1": -233,
+    "x2": 8919,
+    "y2": 1245
+  },
+  "points": [
+    {
+      "x": 6999,
+      "y": -233
+    },
+    {
+      "x": 8919,
+      "y": -233
+    },
+    {
+      "x": 8919,
+      "y": 1245
+    },
+    {
+      "x": 6999,
+      "y": 1245
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": false,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#ffffff",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-d2edaa745018",
+    "027aa980-7c8e-8028-8008-d2f9fd7e87b0",
+    "027aa980-7c8e-8028-8008-d6a9a69f941c",
+    "027aa980-7c8e-8028-8008-d6a9a69f9428",
+    "027aa980-7c8e-8028-8008-d6a9a69f94bc",
+    "027aa980-7c8e-8028-8008-d6a9b38188b4",
+    "027aa980-7c8e-8028-8008-d819ff422f44",
+    "027aa980-7c8e-8028-8008-d96073af1153",
+    "027aa980-7c8e-8028-8008-ef31fe40687d"
+  ]
+}

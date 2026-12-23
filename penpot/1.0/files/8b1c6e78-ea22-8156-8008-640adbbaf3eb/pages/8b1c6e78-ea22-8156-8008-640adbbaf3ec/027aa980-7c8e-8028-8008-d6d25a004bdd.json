@@ -1,0 +1,83 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6d25a004bdd",
+  "name": "base-background",
+  "type": "rect",
+  "x": 4037,
+  "y": -11315,
+  "width": 15,
+  "height": 15,
+  "rotation": 180,
+  "selrect": {
+    "x": 4037,
+    "y": -11315,
+    "width": 15,
+    "height": 15,
+    "x1": 4037,
+    "y1": -11315,
+    "x2": 4052,
+    "y2": -11300
+  },
+  "points": [
+    {
+      "x": 4052,
+      "y": -11300
+    },
+    {
+      "x": 4037,
+      "y": -11300
+    },
+    {
+      "x": 4037,
+      "y": -11315
+    },
+    {
+      "x": 4052,
+      "y": -11315
+    }
+  ],
+  "transform": {
+    "a": -1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": -1.0,
+    "e": 2.3283064365386963E-10,
+    "f": -1.862645149230957E-9
+  },
+  "transformInverse": {
+    "a": -1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": -1.0,
+    "e": 2.3283064365386963E-10,
+    "f": -1.862645149230957E-9
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6d25a000e9c",
+  "frameId": "027aa980-7c8e-8028-8008-d6d25a000e84",
+  "flipX": true,
+  "flipY": true,
+  "svgAttrs": {
+    "fill": "none",
+    "id": "base-background"
+  },
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": true,
+  "svgViewbox": {
+    "x": 0,
+    "y": 0,
+    "width": 640,
+    "height": 640,
+    "x1": 0,
+    "y1": 0,
+    "x2": 640,
+    "y2": 640
+  },
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": []
+}

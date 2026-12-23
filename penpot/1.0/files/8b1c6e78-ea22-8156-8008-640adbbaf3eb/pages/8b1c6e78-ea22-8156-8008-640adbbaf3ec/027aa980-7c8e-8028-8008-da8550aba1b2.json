@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-da8550aba1b2",
+  "name": "Lorem Ipsum \/ Dolores",
+  "type": "text",
+  "x": -635.625,
+  "y": -112.69360351562545,
+  "width": 171,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": -635.625,
+    "y": -112.69360351562545,
+    "width": 171,
+    "height": 19,
+    "x1": -635.625,
+    "y1": -112.69360351562545,
+    "x2": -464.625,
+    "y2": -93.69360351562545
+  },
+  "points": [
+    {
+      "x": -635.625,
+      "y": -112.69360351562545
+    },
+    {
+      "x": -464.625,
+      "y": -112.69360351562545
+    },
+    {
+      "x": -464.625,
+      "y": -93.69360351562545
+    },
+    {
+      "x": -635.625,
+      "y": -93.69360351562545
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-da8550aba1b1",
+  "frameId": "027aa980-7c8e-8028-8008-d3f9ac6defbd",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.1",
+                "fills": [
+                  {
+                    "fillColor": "#50c95f",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Lorem Ipsum \/ Dolores"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.1",
+            "fills": [
+              {
+                "fillColor": "#50c95f",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -635.625,
+      "y": -93.19360351562545,
+      "width": 161.203125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 0,
+      "x2": 161.203125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#50c95f",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Lorem Ipsum \/ Dolores"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

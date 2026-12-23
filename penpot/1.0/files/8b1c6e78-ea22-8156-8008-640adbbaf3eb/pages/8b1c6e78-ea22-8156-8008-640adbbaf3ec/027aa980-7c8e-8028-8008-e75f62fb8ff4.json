@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e75f62fb8ff4",
+  "name": "Titel",
+  "type": "text",
+  "x": 9685.045815678615,
+  "y": 5994.153220901374,
+  "width": 69.66614795500573,
+  "height": 18.987953724405997,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 9685.045815678615,
+    "y": 5994.153220901374,
+    "width": 69.66614795500573,
+    "height": 18.987953724405997,
+    "x1": 9685.045815678615,
+    "y1": 5994.153220901374,
+    "x2": 9754.711963633621,
+    "y2": 6013.14117462578
+  },
+  "points": [
+    {
+      "x": 9685.044553478392,
+      "y": 5994.157759119189
+    },
+    {
+      "x": 9754.710700842159,
+      "y": 5994.148682851445
+    },
+    {
+      "x": 9754.713225833846,
+      "y": 6013.136636407968
+    },
+    {
+      "x": 9685.04707847008,
+      "y": 6013.1457126757105
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e75f62fb8fef",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Titel"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9685.045815678615,
+      "y": 6013.653220901374,
+      "width": 30.2578125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 30.2578125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Titel"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

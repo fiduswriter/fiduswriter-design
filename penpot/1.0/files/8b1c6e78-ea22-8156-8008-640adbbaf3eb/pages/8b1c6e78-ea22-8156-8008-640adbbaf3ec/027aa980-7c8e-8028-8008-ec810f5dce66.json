@@ -1,0 +1,361 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec810f5dce66",
+  "name": "(Wolfram 2008, 7 Anm. 42); \n(Wolfram 2013, 80)\n\u2013\u00a0Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbez\u00fcglich spannende Ergebnisse: .",
+  "type": "text",
+  "x": 18283.999999999996,
+  "y": 1523,
+  "width": 312,
+  "height": 217,
+  "rotation": 0,
+  "selrect": {
+    "x": 18283.999999999996,
+    "y": 1523,
+    "width": 312,
+    "height": 217,
+    "x1": 18283.999999999996,
+    "y1": 1523,
+    "x2": 18595.999999999996,
+    "y2": 1740
+  },
+  "points": [
+    {
+      "x": 18283.999999999996,
+      "y": 1523
+    },
+    {
+      "x": 18595.999999999996,
+      "y": 1523
+    },
+    {
+      "x": 18595.999999999996,
+      "y": 1740
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1740
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "frameId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "(Wolfram 2008, 7 Anm. 42); "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-montserrat",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "(Wolfram 2013, 80)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-montserrat",
+            "key": "433v8",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          },
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "\u2013\u00a0Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbez\u00fcglich spannende Ergebnisse: ."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-montserrat",
+            "key": "c2dt6",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 18283.999999999996,
+      "y": 1544,
+      "width": 205.7578125,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 2.5,
+      "x2": 205.7578125,
+      "y2": 21,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "(Wolfram 2008, 7 Anm. 42); "
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1568,
+      "width": 137.2578125,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 26.5,
+      "x2": 137.2578125,
+      "y2": 45,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "(Wolfram 2013, 80)"
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1592,
+      "width": 283.21875,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 50.5,
+      "x2": 283.21875,
+      "y2": 69,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "\u2013\u00a0Neuerdings versprechen die wieder "
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1616,
+      "width": 298.0703125,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 74.5,
+      "x2": 298.0703125,
+      "y2": 93,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "aufgenommenen Untersuchungen am "
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1640,
+      "width": 238.390625,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 98.5,
+      "x2": 238.390625,
+      "y2": 117,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "bekannten Fundplatz Eilsleben "
+    },
+    {
+      "x": 18283.999999999996,
+      "y": 1664,
+      "width": 290.8359375,
+      "height": 18.5,
+      "x1": 0,
+      "y1": 122.5,
+      "x2": 290.8359375,
+      "y2": 141,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "diesbez\u00fcglich spannende Ergebnisse: ."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

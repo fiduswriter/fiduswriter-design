@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec810f5dce67",
+  "name": "Einleitung",
+  "type": "text",
+  "x": 17358,
+  "y": 1133,
+  "width": 198,
+  "height": 52,
+  "rotation": 0,
+  "selrect": {
+    "x": 17358,
+    "y": 1133,
+    "width": 198,
+    "height": 52,
+    "x1": 17358,
+    "y1": 1133,
+    "x2": 17556,
+    "y2": 1185
+  },
+  "points": [
+    {
+      "x": 17358,
+      "y": 1133
+    },
+    {
+      "x": 17556,
+      "y": 1133
+    },
+    {
+      "x": 17556,
+      "y": 1185
+    },
+    {
+      "x": 17358,
+      "y": 1185
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "frameId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "30",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "Einleitung"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "justify",
+            "fontId": "gfont-montserrat",
+            "key": "5glj",
+            "fontSize": "30",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 17358,
+      "y": 1175,
+      "width": 155.671875,
+      "height": 36.5,
+      "x1": 0,
+      "y1": 5.5,
+      "x2": 155.671875,
+      "y2": 42,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "Einleitung"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

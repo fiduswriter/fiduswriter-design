@@ -1,0 +1,78 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d3f8c6a94098",
+  "name": "Bildschirmfoto-2026-10-22-um-10.54.27",
+  "type": "rect",
+  "x": 11571,
+  "y": 560,
+  "width": 824,
+  "height": 100,
+  "rotation": 0,
+  "selrect": {
+    "x": 11571,
+    "y": 560,
+    "width": 824,
+    "height": 100,
+    "x1": 11571,
+    "y1": 560,
+    "x2": 12395,
+    "y2": 660
+  },
+  "points": [
+    {
+      "x": 11571,
+      "y": 560
+    },
+    {
+      "x": 12395,
+      "y": 560
+    },
+    {
+      "x": 12395,
+      "y": 660
+    },
+    {
+      "x": 11571,
+      "y": 660
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d305e2a80a0f",
+  "frameId": "027aa980-7c8e-8028-8008-d305e2a80a0f",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 8.24,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 1442,
+        "height": 175,
+        "mtype": "image\/jpeg",
+        "id": "eaccfa4c-8a01-81ad-8008-d3f8c62c57a8",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

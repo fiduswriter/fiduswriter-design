@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e3d7e3ad4967",
+  "name": "A",
+  "type": "text",
+  "x": 5769,
+  "y": -2853,
+  "width": 64,
+  "height": 102,
+  "rotation": 0,
+  "selrect": {
+    "x": 5769,
+    "y": -2853,
+    "width": 64,
+    "height": 102,
+    "x1": 5769,
+    "y1": -2853,
+    "x2": 5833,
+    "y2": -2751
+  },
+  "points": [
+    {
+      "x": 5769,
+      "y": -2853
+    },
+    {
+      "x": 5833,
+      "y": -2853
+    },
+    {
+      "x": 5833,
+      "y": -2751
+    },
+    {
+      "x": 5769,
+      "y": -2751
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e3d80d7ec568",
+  "frameId": "027aa980-7c8e-8028-8008-e3d7408c0dcc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "100",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "A"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "100",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5769,
+      "y": -2723,
+      "width": 65.203125,
+      "height": 140,
+      "x1": 0,
+      "y1": -10,
+      "x2": 65.203125,
+      "y2": 130,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "100px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "A"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

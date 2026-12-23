@@ -1,0 +1,149 @@
+{
+  "id": "b8aaa3ac-b6e7-8089-8008-694dc04a2d65",
+  "name": "Zitate mit Citation Style Language",
+  "type": "text",
+  "x": 2050,
+  "y": -14241,
+  "width": 206,
+  "height": 16,
+  "rotation": 0,
+  "selrect": {
+    "x": 2050,
+    "y": -14241,
+    "width": 206,
+    "height": 16,
+    "x1": 2050,
+    "y1": -14241,
+    "x2": 2256,
+    "y2": -14225
+  },
+  "points": [
+    {
+      "x": 2050,
+      "y": -14241
+    },
+    {
+      "x": 2256,
+      "y": -14241
+    },
+    {
+      "x": 2256,
+      "y": -14225
+    },
+    {
+      "x": 2050,
+      "y": -14225
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b8aaa3ac-b6e7-8089-8008-69351bed1bae",
+  "frameId": "b8aaa3ac-b6e7-8089-8008-69351bed1bae",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "12",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Zitate mit Citation Style Language"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "12",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 2050,
+      "y": -14226,
+      "width": 202.6015625,
+      "height": 16.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 202.6015625,
+      "y2": 15,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Zitate mit Citation Style Language"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

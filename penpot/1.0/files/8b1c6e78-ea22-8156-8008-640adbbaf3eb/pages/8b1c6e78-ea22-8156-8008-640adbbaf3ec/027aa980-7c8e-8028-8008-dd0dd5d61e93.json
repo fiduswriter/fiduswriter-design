@@ -1,0 +1,76 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd0dd5d61e93",
+  "name": "Rectangle",
+  "type": "rect",
+  "x": 13076,
+  "y": -9809,
+  "width": 90,
+  "height": 60,
+  "rotation": 0,
+  "selrect": {
+    "x": 13076,
+    "y": -9809,
+    "width": 90,
+    "height": 60,
+    "x1": 13076,
+    "y1": -9809,
+    "x2": 13166,
+    "y2": -9749
+  },
+  "points": [
+    {
+      "x": 13076,
+      "y": -9809
+    },
+    {
+      "x": 13166,
+      "y": -9809
+    },
+    {
+      "x": 13166,
+      "y": -9749
+    },
+    {
+      "x": 13076,
+      "y": -9749
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd0dd5d61e8f",
+  "frameId": "027aa980-7c8e-8028-8008-dd0dd5d61e8f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 30,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 30,
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "r1": 30,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 30,
+  "fills": [
+    {
+      "fillColor": "#50c95f",
+      "fillOpacity": 0.1
+    }
+  ]
+}

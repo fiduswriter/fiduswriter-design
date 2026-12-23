@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd49f5295e4e",
+  "name": "Neues Buch erstellen",
+  "type": "text",
+  "x": 9437.125692220747,
+  "y": -5638.8972357755565,
+  "width": 296.4375,
+  "height": 26.894845360823638,
+  "rotation": 0,
+  "selrect": {
+    "x": 9437.125692220747,
+    "y": -5638.8972357755565,
+    "width": 296.4375,
+    "height": 26.894845360823638,
+    "x1": 9437.125692220747,
+    "y1": -5638.8972357755565,
+    "x2": 9733.563192220747,
+    "y2": -5612.002390414733
+  },
+  "points": [
+    {
+      "x": 9437.125692220747,
+      "y": -5638.8972357755565
+    },
+    {
+      "x": 9733.563192220747,
+      "y": -5638.8972357755565
+    },
+    {
+      "x": 9733.563192220747,
+      "y": -5612.002390414733
+    },
+    {
+      "x": 9437.125692220747,
+      "y": -5612.002390414733
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd49f5295e41",
+  "frameId": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Neues Buch erstellen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9437.125692220747,
+      "y": -5610.8972357755565,
+      "width": 234.5859375,
+      "height": 30.5,
+      "x1": 0,
+      "y1": -2.5,
+      "x2": 234.5859375,
+      "y2": 28,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Neues Buch erstellen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e6063861e145",
+  "name": "Neues Dokument erstellen",
+  "type": "text",
+  "x": 3521.0065742092897,
+  "y": 4763.059882326154,
+  "width": 201,
+  "height": 18,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 3521.0065742092897,
+    "y": 4763.059882326154,
+    "width": 201,
+    "height": 18,
+    "x1": 3521.0065742092897,
+    "y1": 4763.059882326154,
+    "x2": 3722.0065742092897,
+    "y2": 4781.059882326154
+  },
+  "points": [
+    {
+      "x": 3521.0053904677875,
+      "y": 4763.073110572249
+    },
+    {
+      "x": 3722.005388726649,
+      "y": 4763.046654235983
+    },
+    {
+      "x": 3722.007757950792,
+      "y": 4781.04665408006
+    },
+    {
+      "x": 3521.0077596919305,
+      "y": 4781.073110416326
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e6063861e142",
+  "frameId": "027aa980-7c8e-8028-8008-e6063861e11e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Neues Dokument erstellen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3521.0065742092897,
+      "y": 4782.559882326154,
+      "width": 195.6953125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 195.6953125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Neues Dokument erstellen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,131 @@
+# Bilder Raster Layout
+
+- Board ID: `027aa980-7c8e-8028-8008-e37216f0c09d`
+- Size: 1920×1080 px
+- Position on canvas: x=2871, y=-7806
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BILDER
+- Alle Kategorien
+- Kategorie bearbeiten
+- Neues Bild hochladen
+- Bilder durchsuchen
+- Rasterlayout
+- 1488 x 1984 px
+- Fiduskopf (JPG)
+- 1488 x 1984 px
+- Wald (PNG)
+- Umbenennen
+- Löschen
+
+## Element tree (names)
+
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+    - [group] icon
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [rect] 3d_polygon_fuchs_freundlich
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [text] BILDER
+  - [group] Group
+    - [rect] Rectangle
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [path] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Rasterlayout
+      - [path] Path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Fiduskopf (JPG)
+1488 x 1984 px
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] 3d_polygon_fuchs_freundlich
+          - [group] Group
+            - [circle] Ellipse
+            - [circle] Ellipse
+            - [circle] Ellipse
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Wald (PNG) 
+1488 x 1984 px
+          - [group] Group
+            - [circle] Ellipse
+            - [circle] Ellipse
+            - [circle] Ellipse
+        - [rect] Rectangle
+  - [path] Wald
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [frame] Board
+          - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Umbenennen
+    - [text] Löschen
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Kategorie bearbeiten
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [text] Neues Bild hochladen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [text] Bilder durchsuchen

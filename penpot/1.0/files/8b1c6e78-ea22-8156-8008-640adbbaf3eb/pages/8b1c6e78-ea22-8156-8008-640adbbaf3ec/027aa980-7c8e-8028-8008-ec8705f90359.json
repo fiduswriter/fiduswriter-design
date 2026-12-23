@@ -1,0 +1,361 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec8705f90359",
+  "name": "(Wolfram 2008, 7 Anm. 42); \n(Wolfram 2013, 80)\n\u2013\u00a0Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbez\u00fcglich spannende Ergebnisse: .",
+  "type": "text",
+  "x": 22656,
+  "y": 1378,
+  "width": 299,
+  "height": 217,
+  "rotation": 0,
+  "selrect": {
+    "x": 22656,
+    "y": 1378,
+    "width": 299,
+    "height": 217,
+    "x1": 22656,
+    "y1": 1378,
+    "x2": 22955,
+    "y2": 1595
+  },
+  "points": [
+    {
+      "x": 22656,
+      "y": 1378
+    },
+    {
+      "x": 22955,
+      "y": 1378
+    },
+    {
+      "x": 22955,
+      "y": 1595
+    },
+    {
+      "x": 22656,
+      "y": 1595
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "frameId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "(Wolfram 2008, 7 Anm. 42); "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "(Wolfram 2013, 80)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter",
+            "key": "433v8",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "\u2013\u00a0Neuerdings versprechen die wieder aufgenommenen Untersuchungen am bekannten Fundplatz Eilsleben diesbez\u00fcglich spannende Ergebnisse: ."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter",
+            "key": "c2dt6",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 22656,
+      "y": 1399,
+      "width": 189.765625,
+      "height": 17,
+      "x1": 0,
+      "y1": 4,
+      "x2": 189.765625,
+      "y2": 21,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "(Wolfram 2008, 7 Anm. 42); "
+    },
+    {
+      "x": 22656,
+      "y": 1424.1953125,
+      "width": 128.046875,
+      "height": 17,
+      "x1": 0,
+      "y1": 29.1953125,
+      "x2": 128.046875,
+      "y2": 46.1953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "(Wolfram 2013, 80)"
+    },
+    {
+      "x": 22656,
+      "y": 1449.390625,
+      "width": 253.2421875,
+      "height": 17,
+      "x1": 0,
+      "y1": 54.390625,
+      "x2": 253.2421875,
+      "y2": 71.390625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "\u2013\u00a0Neuerdings versprechen die wieder "
+    },
+    {
+      "x": 22656,
+      "y": 1474.5859375,
+      "width": 256.4765625,
+      "height": 17,
+      "x1": 0,
+      "y1": 79.5859375,
+      "x2": 256.4765625,
+      "y2": 96.5859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "aufgenommenen Untersuchungen am "
+    },
+    {
+      "x": 22656,
+      "y": 1499.78125,
+      "width": 208.03125,
+      "height": 17,
+      "x1": 0,
+      "y1": 104.78125,
+      "x2": 208.03125,
+      "y2": 121.78125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "bekannten Fundplatz Eilsleben "
+    },
+    {
+      "x": 22656,
+      "y": 1524.9765625,
+      "width": 261.7890625,
+      "height": 17,
+      "x1": 0,
+      "y1": 129.9765625,
+      "x2": 261.7890625,
+      "y2": 146.9765625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "diesbez\u00fcglich spannende Ergebnisse: ."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

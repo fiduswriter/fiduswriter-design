@@ -1,0 +1,174 @@
+{
+  "id": "027aa980-7c8e-8028-8008-da84c581c0b5",
+  "name": "Open_Office _JNA_etejui (ODT)",
+  "type": "text",
+  "x": -1288,
+  "y": 1306,
+  "width": 262,
+  "height": 75,
+  "rotation": 0,
+  "selrect": {
+    "x": -1288,
+    "y": 1306,
+    "width": 262,
+    "height": 75,
+    "x1": -1288,
+    "y1": 1306,
+    "x2": -1026,
+    "y2": 1381
+  },
+  "points": [
+    {
+      "x": -1288,
+      "y": 1306
+    },
+    {
+      "x": -1026,
+      "y": 1306
+    },
+    {
+      "x": -1026,
+      "y": 1381
+    },
+    {
+      "x": -1288,
+      "y": 1381
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-da83d7c973ce",
+  "frameId": "027aa980-7c8e-8028-8008-da83d7c973ce",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "26",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Open_Office _JNA_etejui (ODT)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "26",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -1288,
+      "y": 1342,
+      "width": 175.015625,
+      "height": 36.5,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 175.015625,
+      "y2": 36,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Open_Office "
+    },
+    {
+      "x": -1288,
+      "y": 1378.3984375,
+      "width": 245.7265625,
+      "height": 36.5,
+      "x1": 0,
+      "y1": 35.8984375,
+      "x2": 245.7265625,
+      "y2": 72.3984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "_JNA_etejui (ODT)"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

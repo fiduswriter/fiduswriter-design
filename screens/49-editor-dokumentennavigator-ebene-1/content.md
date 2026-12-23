@@ -1,0 +1,260 @@
+# Editor Dokumentennavigator Ebene 1
+
+- Board ID: `027aa980-7c8e-8028-8008-d2edaa745013`
+- Size: 1920×1478 px
+- Position on canvas: x=6999, y=-233
+
+## Visible text (reading order, top-to-bottom)
+
+- Änderungen nachverfolgend
+- Datei
+- Exportieren
+- Einstellungen
+- Werkzeuge
+- Abstract
+- Einfacher Text
+- Dokumentennavigator
+- BAND-KERAMISCHEN FUNDPLÄTZEN IM OBEREN ZITAVATAL SÜDWESTSLOWAKEI
+- WIEVIEL FEHLT? DAS ABSCHÄTZEN VON EROSION AM BEISPIEL VON
+- Einleitung
+- Die Siedlungen
+- Vrablé
+- Schnitte 11 - 14
+- Weitere Schnitte
+- Diskussion
+- Schluss
+- Literaturverzeichnis
+
+## Element tree (names)
+
+  - [group] book-bookmark-solid-full
+    - [path] svg-path
+  - [group] check-solid-full (1)
+    - [path] svg-path
+  - [group] icon
+  - [group] book-bookmark-solid-full
+    - [path] svg-path
+  - [rect] Dokument
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+    - [rect] Rectangle
+    - [text] WIEVIEL FEHLT? DAS ABSCHÄTZEN VON EROSION AM BEISPIEL VON
+BAND-KERAMISCHEN FUNDPLÄTZEN IM OBEREN ZITAVATAL SÜDWESTSLOWAKEI
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [circle] Ellipse
+          - [circle] Ellipse
+          - [circle] Ellipse
+    - [text] Dokumentennavigator
+    - [text] Einleitung
+    - [text] Die Siedlungen
+    - [text] Diskussion
+    - [text] Schluss
+    - [text] Literaturverzeichnis
+    - [text] Vrablé
+    - [text] Schnitte 11 - 14
+    - [text] Weitere Schnitte
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+          - [group] book-bookmark-solid-full
+            - [path] svg-path
+          - [group] info-solid-full
+            - [path] svg-path
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] comment-regular-full
+                  - [path] svg-path
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+                - [rect] Rectangle
+          - [group] triangle-exclamation-solid-full
+            - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] grip-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Exportieren
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einstellungen
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Werkzeuge
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Datei
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Änderungen nachverfolgend
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Abstract
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] bold-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] italic-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Einfacher Text
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] underline-solid-full
+        - [path] svg-path
+      - [group] list-ol-solid-full
+        - [path] svg-path
+      - [group] list-solid-full
+        - [path] svg-path
+      - [group] quote-right-solid-full
+        - [path] svg-path
+      - [group] link-solid-full
+        - [path] svg-path
+      - [group] asterisk-solid-full
+        - [path] svg-path
+      - [group] book-solid-full
+        - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+      - [group] percent-solid-full
+        - [path] svg-path
+      - [group] image-solid-full
+        - [path] svg-path
+      - [group] table-solid-full
+        - [path] svg-path
+      - [group] rotate-right-solid-full
+        - [path] svg-path
+      - [group] arrow-rotate-left-solid-full
+        - [path] svg-path

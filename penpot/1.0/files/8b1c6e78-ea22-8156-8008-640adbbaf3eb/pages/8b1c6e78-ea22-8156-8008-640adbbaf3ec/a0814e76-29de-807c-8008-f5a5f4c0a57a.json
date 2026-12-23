@@ -1,0 +1,149 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a5f4c0a57a",
+  "name": "Buch aus Fidusbook File importieren",
+  "type": "text",
+  "x": 1975.5,
+  "y": -5920.968000050281,
+  "width": 295,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 1975.5,
+    "y": -5920.968000050281,
+    "width": 295,
+    "height": 20,
+    "x1": 1975.5,
+    "y1": -5920.968000050281,
+    "x2": 2270.5,
+    "y2": -5900.968000050281
+  },
+  "points": [
+    {
+      "x": 1975.5,
+      "y": -5920.968000050281
+    },
+    {
+      "x": 2270.5,
+      "y": -5920.968000050281
+    },
+    {
+      "x": 2270.5,
+      "y": -5900.968000050281
+    },
+    {
+      "x": 1975.5,
+      "y": -5900.968000050281
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a5f4c0a574",
+  "frameId": "ec83fd9f-8273-8018-8008-c0f9b26421b6",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-google-sans-flex",
+                "fontSize": "16",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Google Sans Flex",
+                "text": "Buch aus Fidusbook File importieren"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-google-sans-flex",
+            "key": "5glj",
+            "fontSize": "16",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Google Sans Flex"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 1975.5,
+      "y": -5901.468000050281,
+      "width": 270.6640625,
+      "height": 20,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 270.6640625,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Google Sans Flex\"",
+      "text": "Buch aus Fidusbook File importieren"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

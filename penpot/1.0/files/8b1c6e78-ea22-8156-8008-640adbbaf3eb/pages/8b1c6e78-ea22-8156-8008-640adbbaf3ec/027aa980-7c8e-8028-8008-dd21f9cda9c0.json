@@ -1,0 +1,132 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd21f9cda9c0",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "type": "frame",
+  "x": 17025,
+  "y": -9630,
+  "width": 1920,
+  "height": 1375,
+  "rotation": 0,
+  "selrect": {
+    "x": 17025,
+    "y": -9630,
+    "width": 1920,
+    "height": 1375,
+    "x1": 17025,
+    "y1": -9630,
+    "x2": 18945,
+    "y2": -8255
+  },
+  "points": [
+    {
+      "x": 17025,
+      "y": -9630
+    },
+    {
+      "x": 18945,
+      "y": -9630
+    },
+    {
+      "x": 18945,
+      "y": -8255
+    },
+    {
+      "x": 17025,
+      "y": -8255
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": false,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#ffffff",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-dd21f9cda9c1",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c2",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c3",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c4",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c5",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c6",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c7",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c8",
+    "027aa980-7c8e-8028-8008-dd21f9cda9c9",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ca",
+    "027aa980-7c8e-8028-8008-dd21f9cda9cb",
+    "027aa980-7c8e-8028-8008-dd21f9cda9cc",
+    "027aa980-7c8e-8028-8008-dd21f9cda9cd",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ce",
+    "027aa980-7c8e-8028-8008-dd21f9cda9cf",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d0",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d1",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d2",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d3",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d4",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d5",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d6",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d7",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d8",
+    "027aa980-7c8e-8028-8008-dd21f9cda9d9",
+    "027aa980-7c8e-8028-8008-dd21f9cda9da",
+    "027aa980-7c8e-8028-8008-dd21f9cda9db",
+    "027aa980-7c8e-8028-8008-dd21f9cda9dc",
+    "027aa980-7c8e-8028-8008-dd21f9cda9dd",
+    "027aa980-7c8e-8028-8008-dd21f9cda9de",
+    "027aa980-7c8e-8028-8008-dd21f9cda9df",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e0",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e1",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e2",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e3",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e4",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e5",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e6",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e7",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e8",
+    "027aa980-7c8e-8028-8008-dd21f9cda9e9",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ea",
+    "027aa980-7c8e-8028-8008-dd21f9cda9eb",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ec",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ed",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ee",
+    "027aa980-7c8e-8028-8008-dd21f9cda9ef",
+    "027aa980-7c8e-8028-8008-dd21f9cda9f0",
+    "027aa980-7c8e-8028-8008-dd21f9cda9f1",
+    "027aa980-7c8e-8028-8008-dd21f9cda9f2",
+    "027aa980-7c8e-8028-8008-dd21f9cda9f3",
+    "027aa980-7c8e-8028-8008-dd2220c8b2ce",
+    "027aa980-7c8e-8028-8008-dd226e815114",
+    "6543edaf-64dc-809b-8008-ef68e7623f63"
+  ]
+}

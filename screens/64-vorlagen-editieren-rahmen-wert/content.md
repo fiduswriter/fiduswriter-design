@@ -1,0 +1,476 @@
+# Vorlagen editieren Rahmen / Wert
+
+- Board ID: `027aa980-7c8e-8028-8008-e66e7766e1db`
+- Size: 1919.7437824767349×2100.2726273956214 px
+- Position on canvas: x=8779.128108761632, y=4722.136298067142
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- VORLAGEN
+- FIDUS Template Datei hochladen
+- Neues Dokument erstellen
+- Vorlage editieren
+- Speichern
+- Abbrechen
+- Basisangaben
+- Dokumentenstruktur
+- Rahmen / Wert
+- Fußnotenspezifikation
+- Letzte Änderungen
+- Erstellt
+- Titel
+- Zuverlässige Elemente
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- Überschrift 2
+- Überschrift 3
+- Überschrift 1
+- Absatz
+- 08:48
+- 08:48
+- Überschrift 4
+- Überschrift 5
+- Überschrift 6
+- Abbildung
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Bestellliste
+- Aufzählung
+- Horizontale Regel
+- Gleichung
+- Zitat
+- Querverweis
+- Blockzitat
+- Table
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- 08:48
+- Erlaubte Zeichen
+- 08:48
+- Stark
+- Betonung
+- Unterstreichen
+- Verknüpfung
+- Hochgestellt
+- Index
+- Kode
+- Standard Sprache
+- Verfügbare Sprachen
+- Codeblocksprachen
+- javascipt, cpp, c
+- Zuverlässige Papierformate
+- javascript
+- Verfügbare Codeblockkategorien
+- python
+- Snippet
+- Tutorial
+- Example
+- Listing
+- java
+- Solution
+- Excersise
+- cpp
+- Benutzerdefinierter Bibliografie Header
+- c
+- csharp
+- Sprache
+- Titel
+- Codeblocksprachen
+- php
+- Arten von Mitwirkenden IDs
+- Label
+- Regex
+- Standard Zitierstil
+- Verfügbare Zitierstile
+- Dokumentenstile
+- Serif Font
+- Sans Serif Font
+- Vorlagen exportieren
+- Open Office JNA eTEJU9x
+- MS Word JNA ihN2ZHp
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Dokument erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] FIDUS Template Datei hochladen
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [text] VORLAGEN
+  - [path] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [group] Group
+                      - [group] Group
+                        - [rect] Rectangle
+                        - [text] Vorlage editieren
+              - [group] Group
+                - [group] Group
+                  - [rect] Rectangle
+                - [group] Group
+                  - [text] Speichern
+                - [text] Abbrechen
+          - [path] Rectangle
+          - [rect] Rectangle
+          - [text] Basisangaben
+          - [text] Rahmen / Wert
+          - [text] Dokumentenstruktur
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+          - [group] download-solid-full
+            - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [text] Fußnotenspezifikation
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Verfügbare Zitierstile
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Standard Zitierstil
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [rect] Rectangle
+      - [text] Codeblocksprachen
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [rect] Rectangle
+          - [text] Verfügbare Codeblockkategorien
+        - [rect] Rectangle
+        - [text] Listing
+        - [rect] Rectangle
+        - [text] Excersise
+        - [rect] Rectangle
+        - [text] Example
+        - [rect] Rectangle
+        - [text] Solution
+        - [rect] Rectangle
+        - [text] Snippet
+        - [rect] Rectangle
+        - [text] Tutorial
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+            - [text] Zuverlässige Elemente
+            - [text] Erlaubte Zeichen
+          - [rect] Rectangle
+          - [text] Absatz
+          - [rect] Rectangle
+          - [text] Überschrift 4
+          - [rect] Rectangle
+          - [text] Überschrift 1
+          - [rect] Rectangle
+          - [text] Überschrift 5
+          - [rect] Rectangle
+          - [text] Überschrift 6
+          - [rect] Rectangle
+          - [text] Abbildung
+          - [rect] Rectangle
+          - [text] Bestellliste
+          - [rect] Rectangle
+          - [text] Aufzählung
+          - [rect] Rectangle
+          - [text] Horizontale Regel
+          - [rect] Rectangle
+          - [text] Gleichung
+          - [rect] Rectangle
+          - [text] Zitat
+          - [rect] Rectangle
+          - [text] Querverweis
+          - [rect] Rectangle
+          - [text] Blockzitat
+          - [rect] Rectangle
+          - [text] Table
+          - [rect] Rectangle
+          - [text] Stark
+          - [rect] Rectangle
+          - [text] Betonung
+          - [rect] Rectangle
+          - [text] Unterstreichen
+          - [rect] Rectangle
+          - [text] Verknüpfung
+          - [rect] Rectangle
+          - [text] Hochgestellt
+          - [rect] Rectangle
+          - [text] Index
+          - [rect] Rectangle
+          - [text] Kode
+          - [text] Überschrift 2
+          - [rect] Rectangle
+          - [text] Überschrift 3
+        - [group] square-check-solid-full
+          - [path] svg-path
+        - [group] square-check-solid-full
+          - [path] svg-path
+        - [group] square-check-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Verfügbare Sprachen
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Standard Sprache
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Zuverlässige Papierformate
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [text] javascipt, cpp, c
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] Codeblocksprachen
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [text] Sprache
+              - [text] Benutzerdefinierter Bibliografie Header
+              - [rect] Rectangle
+              - [text] Titel
+          - [group] Group
+            - [group] trash-solid-full
+              - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] circle-plus-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [frame] Board
+              - [rect] Rectangle
+        - [path] Rectangle
+        - [text] javascript
+        - [text] java
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] cpp
+        - [text] c
+        - [text] csharp
+        - [text] php
+        - [text] python
+      - [rect] Rectangle
+      - [rect] Rectangle
+      - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [group] check-solid-full
+          - [path] svg-path
+      - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [group] check-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+        - [group] check-solid-full
+          - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [group] Group
+                - [text] Dokumentenstile
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Serif Font
+            - [rect] Rectangle
+            - [text] Sans Serif Font
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [text] Label
+              - [text] Arten von Mitwirkenden IDs
+              - [rect] Rectangle
+              - [text] Regex
+          - [group] Group
+            - [group] trash-solid-full
+              - [path] svg-path
+      - [group] circle-plus-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [group] Group
+                - [text] Vorlagen exportieren
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Open Office JNA eTEJU9x
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] MS Word JNA ihN2ZHp

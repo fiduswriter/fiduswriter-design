@@ -1,0 +1,228 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd4c0eabada5",
+  "name": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im oberen Zitavatal S\u00fcdwestslowakei",
+  "type": "text",
+  "x": 7251,
+  "y": -5211,
+  "width": 298,
+  "height": 46,
+  "rotation": 0,
+  "selrect": {
+    "x": 7251,
+    "y": -5211,
+    "width": 298,
+    "height": 46,
+    "x1": 7251,
+    "y1": -5211,
+    "x2": 7549,
+    "y2": -5165
+  },
+  "points": [
+    {
+      "x": 7251,
+      "y": -5211
+    },
+    {
+      "x": 7549,
+      "y": -5211
+    },
+    {
+      "x": 7549,
+      "y": -5165
+    },
+    {
+      "x": 7251,
+      "y": -5165
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd4c0eabada0",
+  "frameId": "027aa980-7c8e-8028-8008-dd4bf217fecc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im oberen Zitavatal S\u00fcdwestslowakei"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "r2": 0,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "r1": 0,
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 7251,
+      "y": -5190,
+      "width": 257.8984375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 257.8984375,
+      "y2": 21,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+    },
+    {
+      "x": 7251,
+      "y": -5169,
+      "width": 179.671875,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 20.5,
+      "x2": 179.671875,
+      "y2": 42,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Erosion am Beispiel von "
+    },
+    {
+      "x": 7251,
+      "y": -5148,
+      "width": 260.5703125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 41.5,
+      "x2": 260.5703125,
+      "y2": 63,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "bandkeramischen Fundpl\u00e4tzen im "
+    },
+    {
+      "x": 7251,
+      "y": -5127,
+      "width": 254.5078125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 62.5,
+      "x2": 254.5078125,
+      "y2": 84,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "oberen Zitavatal S\u00fcdwestslowakei"
+    }
+  ],
+  "strokes": [],
+  "r4": 0,
+  "fills": []
+}

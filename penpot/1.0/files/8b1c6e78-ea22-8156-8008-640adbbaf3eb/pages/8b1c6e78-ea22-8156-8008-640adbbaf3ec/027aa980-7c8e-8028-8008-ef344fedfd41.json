@@ -1,0 +1,97 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ef344fedfd41",
+  "name": "Group",
+  "type": "group",
+  "x": 9419,
+  "y": -60,
+  "width": 1348,
+  "height": 61,
+  "rotation": 0,
+  "selrect": {
+    "x": 9419,
+    "y": -60,
+    "width": 1348,
+    "height": 61,
+    "x1": 9419,
+    "y1": -60,
+    "x2": 10767,
+    "y2": 1
+  },
+  "points": [
+    {
+      "x": 9419,
+      "y": -60
+    },
+    {
+      "x": 10767,
+      "y": -60
+    },
+    {
+      "x": 10767,
+      "y": 1
+    },
+    {
+      "x": 9419,
+      "y": 1
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ef344fedfd40",
+  "frameId": "027aa980-7c8e-8028-8008-d2fdf17cb796",
+  "flipX": false,
+  "flipY": false,
+  "index": 39,
+  "proportionLock": false,
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-ef344fedfd42",
+    "027aa980-7c8e-8028-8008-ef344fedfd43",
+    "027aa980-7c8e-8028-8008-ef344fedfd44",
+    "027aa980-7c8e-8028-8008-ef344fedfd45",
+    "027aa980-7c8e-8028-8008-ef344fedfd46",
+    "027aa980-7c8e-8028-8008-ef344fedfd47",
+    "027aa980-7c8e-8028-8008-ef344fedfd48",
+    "027aa980-7c8e-8028-8008-ef344fedfd49",
+    "027aa980-7c8e-8028-8008-ef344fedfd4a",
+    "027aa980-7c8e-8028-8008-ef344fedfd4b",
+    "027aa980-7c8e-8028-8008-ef344fedfd4c",
+    "027aa980-7c8e-8028-8008-ef344fedfd4d",
+    "027aa980-7c8e-8028-8008-ef344fedfd4e",
+    "027aa980-7c8e-8028-8008-ef344fedfd4f",
+    "027aa980-7c8e-8028-8008-ef344fedfd50",
+    "027aa980-7c8e-8028-8008-ef344fedfd51",
+    "027aa980-7c8e-8028-8008-ef344fedfd52",
+    "027aa980-7c8e-8028-8008-ef344fedfd53",
+    "027aa980-7c8e-8028-8008-ef344fedfd54",
+    "027aa980-7c8e-8028-8008-ef344fedfd55",
+    "027aa980-7c8e-8028-8008-ef344fedfd56",
+    "027aa980-7c8e-8028-8008-ef344fedfd57",
+    "027aa980-7c8e-8028-8008-ef344fedfd58",
+    "027aa980-7c8e-8028-8008-ef344fedfd59",
+    "027aa980-7c8e-8028-8008-ef344fedfd5a",
+    "027aa980-7c8e-8028-8008-ef344fedfd5b",
+    "027aa980-7c8e-8028-8008-ef344fedfd5c",
+    "027aa980-7c8e-8028-8008-ef344fedfd5d",
+    "027aa980-7c8e-8028-8008-ef344fedfd5e",
+    "027aa980-7c8e-8028-8008-ef344fedfd5f",
+    "027aa980-7c8e-8028-8008-ef344fedfd60"
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ef37c260ef38",
+  "name": "Beauftragter",
+  "type": "text",
+  "x": -4398.999999999998,
+  "y": -17656,
+  "width": 181,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": -4398.999999999998,
+    "y": -17656,
+    "width": 181,
+    "height": 19,
+    "x1": -4398.999999999998,
+    "y1": -17656,
+    "x2": -4217.999999999998,
+    "y2": -17637
+  },
+  "points": [
+    {
+      "x": -4398.999999999998,
+      "y": -17656
+    },
+    {
+      "x": -4217.999999999998,
+      "y": -17656
+    },
+    {
+      "x": -4217.999999999998,
+      "y": -17637
+    },
+    {
+      "x": -4398.999999999998,
+      "y": -17637
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ef37c260ef2c",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Beauftragter"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -4398.999999999998,
+      "y": -17638,
+      "width": 92.140625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 92.140625,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Beauftragter"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

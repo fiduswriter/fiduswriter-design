@@ -1,0 +1,149 @@
+{
+  "id": "672ea398-b462-80df-8008-b68c46cb85da",
+  "name": "Autor\/en",
+  "type": "text",
+  "x": 9389.999999999998,
+  "y": -9571.999999999998,
+  "width": 174,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": 9389.999999999998,
+    "y": -9571.999999999998,
+    "width": 174,
+    "height": 15,
+    "x1": 9389.999999999998,
+    "y1": -9571.999999999998,
+    "x2": 9563.999999999998,
+    "y2": -9556.999999999998
+  },
+  "points": [
+    {
+      "x": 9389.999999999998,
+      "y": -9571.999999999998
+    },
+    {
+      "x": 9563.999999999998,
+      "y": -9571.999999999998
+    },
+    {
+      "x": 9563.999999999998,
+      "y": -9556.999999999998
+    },
+    {
+      "x": 9389.999999999998,
+      "y": -9556.999999999998
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "672ea398-b462-80df-8008-b68c46cb85d0",
+  "frameId": "027aa980-7c8e-8028-8008-d8114d988cf1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Autor\/en"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9389.999999999998,
+      "y": -9553.999999999998,
+      "width": 63.28125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 63.28125,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Autor\/en"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec906ec815d5",
+  "name": "Keyword hinzuf\u00fcgen",
+  "type": "text",
+  "x": 15511,
+  "y": 943,
+  "width": 127.00000000000364,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": 15511,
+    "y": 943,
+    "width": 127.00000000000364,
+    "height": 15,
+    "x1": 15511,
+    "y1": 943,
+    "x2": 15638.000000000004,
+    "y2": 958
+  },
+  "points": [
+    {
+      "x": 15511,
+      "y": 943
+    },
+    {
+      "x": 15638.000000000004,
+      "y": 943
+    },
+    {
+      "x": 15638.000000000004,
+      "y": 958
+    },
+    {
+      "x": 15511,
+      "y": 958
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec906ec815d2",
+  "frameId": "027aa980-7c8e-8028-8008-ec7379971959",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Keyword hinzuf\u00fcgen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 15511,
+      "y": 957,
+      "width": 116.328125,
+      "height": 15.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 116.328125,
+      "y2": 14,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Keyword hinzuf\u00fcgen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,174 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d3ee3e8ec675",
+  "name": "Anne Wittorf-Kojima",
+  "type": "text",
+  "x": 13009,
+  "y": 1012.9999999999991,
+  "width": 111,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 13009,
+    "y": 1012.9999999999991,
+    "width": 111,
+    "height": 20,
+    "x1": 13009,
+    "y1": 1012.9999999999991,
+    "x2": 13120,
+    "y2": 1032.999999999999
+  },
+  "points": [
+    {
+      "x": 13009,
+      "y": 1012.9999999999991
+    },
+    {
+      "x": 13120,
+      "y": 1012.9999999999991
+    },
+    {
+      "x": 13120,
+      "y": 1032.999999999999
+    },
+    {
+      "x": 13009,
+      "y": 1032.999999999999
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d3ee3e8ec674",
+  "frameId": "027aa980-7c8e-8028-8008-d305e2a80a0f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "13",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Anne Wittorf-Kojima"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "13",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 13009,
+      "y": 1030.999999999999,
+      "width": 91.234375,
+      "height": 18,
+      "x1": 0,
+      "y1": 0,
+      "x2": 91.234375,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Anne Wittorf-"
+    },
+    {
+      "x": 13009,
+      "y": 1049.195312499999,
+      "width": 46.9140625,
+      "height": 18,
+      "x1": 0,
+      "y1": 18.1953125,
+      "x2": 46.9140625,
+      "y2": 36.1953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Kojima"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

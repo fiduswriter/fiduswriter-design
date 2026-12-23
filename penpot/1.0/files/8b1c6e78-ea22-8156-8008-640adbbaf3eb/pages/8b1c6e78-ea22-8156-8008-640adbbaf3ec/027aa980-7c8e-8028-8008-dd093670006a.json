@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd093670006a",
+  "name": "Kategorie hinzuf\u00fcgen",
+  "type": "text",
+  "x": 9389,
+  "y": -9680,
+  "width": 141,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": 9389,
+    "y": -9680,
+    "width": 141,
+    "height": 15,
+    "x1": 9389,
+    "y1": -9680,
+    "x2": 9530,
+    "y2": -9665
+  },
+  "points": [
+    {
+      "x": 9389,
+      "y": -9680
+    },
+    {
+      "x": 9530,
+      "y": -9680
+    },
+    {
+      "x": 9530,
+      "y": -9665
+    },
+    {
+      "x": 9389,
+      "y": -9665
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd0936700067",
+  "frameId": "027aa980-7c8e-8028-8008-d8114d988cf1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Kategorie hinzuf\u00fcgen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9389,
+      "y": -9666,
+      "width": 116.6796875,
+      "height": 15.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 116.6796875,
+      "y2": 14,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Kategorie hinzuf\u00fcgen"
+    }
+  ],
+  "strokes": []
+}

@@ -1,0 +1,215 @@
+# Citation Box Neue Quelle registrieren Basisangaben
+
+- Board ID: `027aa980-7c8e-8028-8008-dd2149c621e0`
+- Size: 1920×1375 px
+- Position on canvas: x=14950, y=-9633
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BIBLIOGRAFIE
+- Bibliografie durchsuchen
+- Neue Quelle registrieren
+- Bibliografie importieren
+- Kategorie bearbeiten
+- Alle Kategorien
+- Dokumententyp
+- Veröffentlicht
+- Titel
+- Shortcode
+- Autor
+- A University of Arizona Web Exhibit
+- The Bisbee Deportation of 1917 ---
+- 1997
+- Bonnard, Sheila
+- Anderes
+- bonnand97
+- Neue Quelle registrieren
+- Artikel
+- The Hispanic Challenge
+- huntington04
+- Frank, Andre Gunder
+- 1975
+- Dokumententyp wählen
+- Zitierschlüssel
+- Development and
+- Underdevelopment in the New World: Smith and Marx vs. the Weberians
+- Artikel
+- 1975
+- Basisangaben
+- Optionale Angaben
+- Kategorien
+- Huntington, Samuel P.
+- frank75
+- Titel der Publikation
+- Abbrechen
+- Bestätigen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] The Bisbee Deportation of 1917 --- 
+A University of Arizona Web Exhibit
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Bibliografie durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anderes
+  - [text] Dokumententyp
+  - [text] 1997
+  - [text] 1975
+  - [text] Veröffentlicht
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] 1975
+  - [path] Rectangle
+  - [text] Artikel
+  - [rect] Rectangle
+  - [text] The Hispanic Challenge
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Artikel
+  - [text] Shortcode
+  - [text] bonnand97
+  - [text] huntington04
+  - [text] frank75
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Kategorie bearbeiten
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Neue Quelle registrieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Bibliografie importieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] BIBLIOGRAFIE
+  - [group] Group
+    - [text] Autor
+  - [group] Group
+    - [text] Bonnard, Sheila
+  - [group] Group
+    - [text] Frank, Andre Gunder
+  - [group] Group
+    - [text] Huntington, Samuel P.
+  - [text] Development and
+Underdevelopment in the New World: Smith and Marx vs. the Weberians
+
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [text] Neue Quelle registrieren
+              - [path] Rectangle
+              - [rect] Rectangle
+              - [text] Titel der Publikation
+              - [text] Basisangaben
+              - [text] Optionale Angaben
+              - [text] Kategorien
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] Group
+          - [text] Bestätigen
+        - [text] Abbrechen
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Dokumententyp wählen
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Zitierschlüssel
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle

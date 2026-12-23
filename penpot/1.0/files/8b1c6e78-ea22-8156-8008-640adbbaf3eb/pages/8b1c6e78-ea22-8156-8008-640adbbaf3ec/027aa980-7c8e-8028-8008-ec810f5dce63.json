@@ -1,0 +1,267 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec810f5dce63",
+  "name": "Wieviel fehlt? Das Absch\u00e4tzen von \nErosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im Oberen \u017ditavatal \/ S\u00fcdwestslowakei",
+  "type": "text",
+  "x": 17358,
+  "y": 124,
+  "width": 860,
+  "height": 192,
+  "rotation": 0,
+  "selrect": {
+    "x": 17358,
+    "y": 124,
+    "width": 860,
+    "height": 192,
+    "x1": 17358,
+    "y1": 124,
+    "x2": 18218,
+    "y2": 316
+  },
+  "points": [
+    {
+      "x": 17358,
+      "y": 124
+    },
+    {
+      "x": 18218,
+      "y": 124
+    },
+    {
+      "x": 18218,
+      "y": 316
+    },
+    {
+      "x": 17358,
+      "y": 316
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "frameId": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "40",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-montserrat",
+            "key": "5glj",
+            "fontSize": "40",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-montserrat",
+                "fontSize": "40",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Montserrat",
+                "text": "Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im Oberen \u017ditavatal \/ S\u00fcdwestslowakei"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-montserrat",
+            "key": "vhg0",
+            "fontSize": "40",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Montserrat"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 17358,
+      "y": 176,
+      "width": 696.34375,
+      "height": 48.5,
+      "x1": 0,
+      "y1": 3.5,
+      "x2": 696.34375,
+      "y2": 52,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+    },
+    {
+      "x": 17358,
+      "y": 232,
+      "width": 488.546875,
+      "height": 48.5,
+      "x1": 0,
+      "y1": 59.5,
+      "x2": 488.546875,
+      "y2": 108,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "Erosion am Beispiel von "
+    },
+    {
+      "x": 17358,
+      "y": 288,
+      "width": 702.65625,
+      "height": 48.5,
+      "x1": 0,
+      "y1": 115.5,
+      "x2": 702.65625,
+      "y2": 164,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "bandkeramischen Fundpl\u00e4tzen im "
+    },
+    {
+      "x": 17358,
+      "y": 344,
+      "width": 709.6875,
+      "height": 48.5,
+      "x1": 0,
+      "y1": 171.5,
+      "x2": 709.6875,
+      "y2": 220,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Montserrat",
+      "text": "Oberen \u017ditavatal \/ S\u00fcdwestslowakei"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

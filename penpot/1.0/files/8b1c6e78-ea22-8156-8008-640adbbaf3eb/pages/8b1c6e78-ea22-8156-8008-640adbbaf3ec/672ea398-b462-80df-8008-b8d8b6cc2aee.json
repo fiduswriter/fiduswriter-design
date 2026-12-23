@@ -1,0 +1,149 @@
+{
+  "id": "672ea398-b462-80df-8008-b8d8b6cc2aee",
+  "name": "Helfer einladen (aus Kontakten)",
+  "type": "text",
+  "x": 15342,
+  "y": -11252,
+  "width": 272,
+  "height": 17,
+  "rotation": 0,
+  "selrect": {
+    "x": 15342,
+    "y": -11252,
+    "width": 272,
+    "height": 17,
+    "x1": 15342,
+    "y1": -11252,
+    "x2": 15614,
+    "y2": -11235
+  },
+  "points": [
+    {
+      "x": 15342,
+      "y": -11252
+    },
+    {
+      "x": 15614,
+      "y": -11252
+    },
+    {
+      "x": 15614,
+      "y": -11235
+    },
+    {
+      "x": 15342,
+      "y": -11235
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "672ea398-b462-80df-8008-bbcc99e0d38f",
+  "frameId": "027aa980-7c8e-8028-8008-d700370c42a1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Helfer einladen (aus Kontakten)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 15342,
+      "y": -11234,
+      "width": 225.7109375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 225.7109375,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Helfer einladen (aus Kontakten)"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

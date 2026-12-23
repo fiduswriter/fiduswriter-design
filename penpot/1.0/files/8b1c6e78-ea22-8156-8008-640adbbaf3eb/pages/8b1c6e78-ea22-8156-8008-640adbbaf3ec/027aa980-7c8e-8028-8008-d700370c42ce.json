@@ -1,0 +1,78 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d700370c42ce",
+  "name": "3d_polygon_fuchs_freundlich",
+  "type": "rect",
+  "x": 14869,
+  "y": -11674,
+  "width": 57,
+  "height": 57,
+  "rotation": 0,
+  "selrect": {
+    "x": 14869,
+    "y": -11674,
+    "width": 57,
+    "height": 57,
+    "x1": 14869,
+    "y1": -11674,
+    "x2": 14926,
+    "y2": -11617
+  },
+  "points": [
+    {
+      "x": 14869,
+      "y": -11674
+    },
+    {
+      "x": 14926,
+      "y": -11674
+    },
+    {
+      "x": 14926,
+      "y": -11617
+    },
+    {
+      "x": 14869,
+      "y": -11617
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d700370c42a1",
+  "frameId": "027aa980-7c8e-8028-8008-d700370c42a1",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 1024,
+        "height": 1024,
+        "mtype": "image\/png",
+        "id": "d8ac01df-6646-81d2-8008-a9ba0d06a70b",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

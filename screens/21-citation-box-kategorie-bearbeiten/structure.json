@@ -1,0 +1,1862 @@
+{
+ "board": {
+  "id": "027aa980-7c8e-8028-8008-d8100862a837",
+  "name": "Citation Box Kategorie bearbeiten",
+  "slug": "21-citation-box-kategorie-bearbeiten",
+  "x": 6768,
+  "y": -10168,
+  "width": 1920,
+  "height": 1080,
+  "shapeCount": 159
+ },
+ "shapes": [
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a838",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 6768,
+   "y": -10168,
+   "w": 1920,
+   "h": 100,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a839",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 6817.9,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a86b",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 2,
+   "x": 6817.9,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a86c",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 6845.9,
+   "y": -10127,
+   "w": 4,
+   "h": 18,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a86d",
+   "name": "Ellipse",
+   "type": "circle",
+   "depth": 3,
+   "x": 6845.9,
+   "y": -10127,
+   "w": 4,
+   "h": 4,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a86e",
+   "name": "Ellipse",
+   "type": "circle",
+   "depth": 3,
+   "x": 6845.9,
+   "y": -10120,
+   "w": 4,
+   "h": 4,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a86f",
+   "name": "Ellipse",
+   "type": "circle",
+   "depth": 3,
+   "x": 6845.9,
+   "y": -10113,
+   "w": 4,
+   "h": 4,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83a",
+   "name": "icon",
+   "type": "group",
+   "depth": 1,
+   "x": 6845.0,
+   "y": -10138,
+   "w": 33.2,
+   "h": 40,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a870",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 2,
+   "x": 6845,
+   "y": -10138,
+   "w": 33.2,
+   "h": 40,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83b",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7005,
+   "y": -9809,
+   "w": 90,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83c",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 8578,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a871",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 8578,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a872",
+   "name": "Ellipse",
+   "type": "circle",
+   "depth": 3,
+   "x": 8578,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a873",
+   "name": "A",
+   "type": "text",
+   "depth": 3,
+   "x": 8601.3,
+   "y": -10131.4,
+   "w": 11.4,
+   "h": 22.7,
+   "hidden": false,
+   "text": [
+    "A"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83d",
+   "name": "The Bisbee Deportation of 1917 --- \nA University of Arizona Web Exhibit",
+   "type": "text",
+   "depth": 1,
+   "x": 7122,
+   "y": -9711,
+   "w": 244,
+   "h": 47,
+   "hidden": false,
+   "text": [
+    "The Bisbee Deportation of 1917 --- ",
+    "A University of Arizona Web Exhibit"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83e",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7028,
+   "y": -9698,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a83f",
+   "name": "Rectangle",
+   "type": "path",
+   "depth": 1,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a840",
+   "name": "Rectangle",
+   "type": "path",
+   "depth": 1,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a841",
+   "name": "trash-solid-full",
+   "type": "group",
+   "depth": 1,
+   "x": 8383,
+   "y": -9700.5,
+   "w": 20,
+   "h": 20,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a874",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 2,
+   "x": 8383,
+   "y": -9700.5,
+   "w": 20,
+   "h": 20,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a875",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 2,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a842",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7028,
+   "y": -9786,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a843",
+   "name": "Board",
+   "type": "frame",
+   "depth": 1,
+   "x": 7066,
+   "y": -9773,
+   "w": 1,
+   "h": 1,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a844",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7427,
+   "y": -10148,
+   "w": 603.0,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a876",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 2,
+   "x": 7427,
+   "y": -10148,
+   "w": 603.0,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a877",
+   "name": "Bibliografie durchsuchen",
+   "type": "text",
+   "depth": 2,
+   "x": 7490.0,
+   "y": -10128,
+   "w": 195,
+   "h": 14,
+   "hidden": false,
+   "text": [
+    "Bibliografie durchsuchen"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a878",
+   "name": "sistrix-brands-solid-full",
+   "type": "group",
+   "depth": 2,
+   "x": 7452,
+   "y": -10131,
+   "w": 26,
+   "h": 26,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a879",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 3,
+   "x": 7452,
+   "y": -10131,
+   "w": 26,
+   "h": 26,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87a",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 3,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a845",
+   "name": "Anderes",
+   "type": "text",
+   "depth": 1,
+   "x": 7662,
+   "y": -9700,
+   "w": 170,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Anderes"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a846",
+   "name": "Dokumententyp",
+   "type": "text",
+   "depth": 1,
+   "x": 7662,
+   "y": -9786,
+   "w": 54,
+   "h": 11,
+   "hidden": false,
+   "text": [
+    "Dokumententyp"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a847",
+   "name": "1997",
+   "type": "text",
+   "depth": 1,
+   "x": 8157,
+   "y": -9703,
+   "w": 83,
+   "h": 16,
+   "hidden": false,
+   "text": [
+    "1997"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a848",
+   "name": "1975",
+   "type": "text",
+   "depth": 1,
+   "x": 8157,
+   "y": -9619,
+   "w": 83,
+   "h": 16,
+   "hidden": false,
+   "text": [
+    "1975"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a849",
+   "name": "Veröffentlicht",
+   "type": "text",
+   "depth": 1,
+   "x": 8157,
+   "y": -9786,
+   "w": 101,
+   "h": 15,
+   "hidden": false,
+   "text": [
+    "Veröffentlicht"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84a",
+   "name": "Titel",
+   "type": "text",
+   "depth": 1,
+   "x": 7123,
+   "y": -9785.5,
+   "w": 32,
+   "h": 15,
+   "hidden": false,
+   "text": [
+    "Titel"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84b",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7156,
+   "y": -9785.5,
+   "w": 17,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87b",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7156,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87d",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7156,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87e",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7156,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87f",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a87c",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7158,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a880",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7158.0,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a881",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7158,
+   "y": -9785.5,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a882",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84c",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7525,
+   "y": -9785.0,
+   "w": 17,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a883",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7525,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a885",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7525,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a886",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7525,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a887",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a884",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7527,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a888",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7527.0,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a889",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7527,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88a",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84d",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7778,
+   "y": -9785,
+   "w": 17,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88b",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7778,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88d",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7778,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88e",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7778,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88f",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a88c",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7780,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a890",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7780.0,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a891",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7780,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a892",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84e",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7932,
+   "y": -9785,
+   "w": 17,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a893",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7932,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a895",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7932,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a896",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7932,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a897",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a894",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7934,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a898",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7934.0,
+   "y": -9785.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a899",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7934,
+   "y": -9785,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89a",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a84f",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 8253,
+   "y": -9787,
+   "w": 17,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89b",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 8253,
+   "y": -9787,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89d",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 8253,
+   "y": -9787,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89e",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 8253,
+   "y": -9787,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89f",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a89c",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 8255,
+   "y": -9787,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a0",
+   "name": "sort-down-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 8255.0,
+   "y": -9787.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a1",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 8255,
+   "y": -9787,
+   "w": 15,
+   "h": 15,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a2",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a850",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7005,
+   "y": -9570,
+   "w": 1438,
+   "h": 120,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a851",
+   "name": "1975",
+   "type": "text",
+   "depth": 1,
+   "x": 8157,
+   "y": -9524,
+   "w": 83,
+   "h": 16,
+   "hidden": false,
+   "text": [
+    "1975"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a852",
+   "name": "Rectangle",
+   "type": "path",
+   "depth": 1,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a853",
+   "name": "Artikel",
+   "type": "text",
+   "depth": 1,
+   "x": 7662,
+   "y": -9520,
+   "w": 117,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Artikel"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a854",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7026.3,
+   "y": -9520.0,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a855",
+   "name": "The Hispanic Challenge",
+   "type": "text",
+   "depth": 1,
+   "x": 7122,
+   "y": -9620,
+   "w": 177,
+   "h": 14,
+   "hidden": false,
+   "text": [
+    "The Hispanic Challenge"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a856",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 7028,
+   "y": -9617,
+   "w": 15,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a857",
+   "name": "Rectangle",
+   "type": "path",
+   "depth": 1,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a858",
+   "name": "Artikel",
+   "type": "text",
+   "depth": 1,
+   "x": 7662,
+   "y": -9622,
+   "w": 51,
+   "h": 14,
+   "hidden": false,
+   "text": [
+    "Artikel"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a859",
+   "name": "Shortcode",
+   "type": "text",
+   "depth": 1,
+   "x": 7450,
+   "y": -9785.0,
+   "w": 73,
+   "h": 15,
+   "hidden": false,
+   "text": [
+    "Shortcode"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85a",
+   "name": "bonnand97",
+   "type": "text",
+   "depth": 1,
+   "x": 7450,
+   "y": -9699,
+   "w": 142,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "bonnand97"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85b",
+   "name": "huntington04",
+   "type": "text",
+   "depth": 1,
+   "x": 7450,
+   "y": -9619,
+   "w": 112,
+   "h": 20,
+   "hidden": false,
+   "text": [
+    "huntington04"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85c",
+   "name": "frank75",
+   "type": "text",
+   "depth": 1,
+   "x": 7450,
+   "y": -9519.5,
+   "w": 86,
+   "h": 14,
+   "hidden": false,
+   "text": [
+    "frank75"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85d",
+   "name": "3d_polygon_fuchs_freundlich",
+   "type": "rect",
+   "depth": 1,
+   "x": 6902,
+   "y": -10146,
+   "w": 57,
+   "h": 57,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85e",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 8509,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a3",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 2,
+   "x": 8509,
+   "y": -10148,
+   "w": 60,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a4",
+   "name": "comment-regular-full",
+   "type": "group",
+   "depth": 2,
+   "x": 8530,
+   "y": -10129,
+   "w": 20,
+   "h": 20,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a5",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 3,
+   "x": 8530,
+   "y": -10129,
+   "w": 20,
+   "h": 20,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a6",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 3,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a85f",
+   "name": "trash-solid-full",
+   "type": "group",
+   "depth": 1,
+   "x": 8382.7,
+   "y": -9618.3,
+   "w": 20,
+   "h": 20,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a7",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 2,
+   "x": 8382.7,
+   "y": -9618.3,
+   "w": 20,
+   "h": 20,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a8",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 2,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a860",
+   "name": "trash-solid-full",
+   "type": "group",
+   "depth": 1,
+   "x": 8380,
+   "y": -9526.5,
+   "w": 20,
+   "h": 20,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8a9",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 2,
+   "x": 8380,
+   "y": -9526.5,
+   "w": 20,
+   "h": 20,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8aa",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 2,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a861",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7251.5,
+   "y": -9977,
+   "w": 953,
+   "h": 61,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8ab",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7464.5,
+   "y": -9977,
+   "w": 221.0,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8af",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 3,
+   "x": 7464.5,
+   "y": -9977,
+   "w": 221.0,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b0",
+   "name": "Kategorie bearbeiten",
+   "type": "text",
+   "depth": 3,
+   "x": 7496.5,
+   "y": -9957,
+   "w": 166,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Kategorie bearbeiten"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8ac",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7704.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b1",
+   "name": "Group",
+   "type": "group",
+   "depth": 3,
+   "x": 7704.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b3",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 4,
+   "x": 7704.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b2",
+   "name": "Neue Quelle registrieren",
+   "type": "text",
+   "depth": 3,
+   "x": 7734.5,
+   "y": -9958,
+   "w": 197,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Neue Quelle registrieren"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8ad",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7964.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b4",
+   "name": "Group",
+   "type": "group",
+   "depth": 3,
+   "x": 7964.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b6",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 4,
+   "x": 7964.5,
+   "y": -9977,
+   "w": 240,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b5",
+   "name": "Bibliografie importieren",
+   "type": "text",
+   "depth": 3,
+   "x": 7994.5,
+   "y": -9958,
+   "w": 197,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Bibliografie importieren"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8ae",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7251.5,
+   "y": -9976,
+   "w": 193,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b7",
+   "name": "Group",
+   "type": "group",
+   "depth": 3,
+   "x": 7251.5,
+   "y": -9976,
+   "w": 193,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b9",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 4,
+   "x": 7251.5,
+   "y": -9976,
+   "w": 193,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8ba",
+   "name": "Alle Kategorien",
+   "type": "text",
+   "depth": 4,
+   "x": 7279.5,
+   "y": -9956,
+   "w": 122,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Alle Kategorien"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8b8",
+   "name": "Group",
+   "type": "group",
+   "depth": 3,
+   "x": 7406.4,
+   "y": -9949.6,
+   "w": 12,
+   "h": 6.8,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8bb",
+   "name": "Group",
+   "type": "group",
+   "depth": 4,
+   "x": 7406.4,
+   "y": -9949.6,
+   "w": 12,
+   "h": 6.8,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8bc",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 5,
+   "x": 7405.7,
+   "y": -9946.9,
+   "w": 8.4,
+   "h": 1.3,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8bd",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 5,
+   "x": 7410.8,
+   "y": -9946.9,
+   "w": 8.4,
+   "h": 1.3,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a862",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7061,
+   "y": -9782.4,
+   "w": 12,
+   "h": 6.8,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8be",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7061,
+   "y": -9782.4,
+   "w": 12,
+   "h": 6.8,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8bf",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 3,
+   "x": 7060.3,
+   "y": -9779.7,
+   "w": 8.4,
+   "h": 1.3,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8c0",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 3,
+   "x": 7065.4,
+   "y": -9779.7,
+   "w": 8.4,
+   "h": 1.3,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a863",
+   "name": "BIBLIOGRAFIE",
+   "type": "text",
+   "depth": 1,
+   "x": 6976,
+   "y": -10128.5,
+   "w": 153,
+   "h": 21,
+   "hidden": false,
+   "text": [
+    "BIBLIOGRAFIE"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a864",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7891,
+   "y": -9785,
+   "w": 52,
+   "h": 15,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8c1",
+   "name": "Autor",
+   "type": "text",
+   "depth": 2,
+   "x": 7891,
+   "y": -9785,
+   "w": 52,
+   "h": 15,
+   "hidden": false,
+   "text": [
+    "Autor"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a865",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7891,
+   "y": -9701,
+   "w": 111,
+   "h": 21,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8c2",
+   "name": "Bonnard, Sheila",
+   "type": "text",
+   "depth": 2,
+   "x": 7891,
+   "y": -9701,
+   "w": 111,
+   "h": 21,
+   "hidden": false,
+   "text": [
+    "Bonnard, Sheila"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a866",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7891,
+   "y": -9619,
+   "w": 161,
+   "h": 23,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8c3",
+   "name": "Frank, Andre Gunder",
+   "type": "text",
+   "depth": 2,
+   "x": 7891,
+   "y": -9619,
+   "w": 161,
+   "h": 23,
+   "hidden": false,
+   "text": [
+    "Frank, Andre Gunder"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a867",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7891,
+   "y": -9522,
+   "w": 161,
+   "h": 23,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a8c4",
+   "name": "Huntington, Samuel P.",
+   "type": "text",
+   "depth": 2,
+   "x": 7891,
+   "y": -9522,
+   "w": 161,
+   "h": 23,
+   "hidden": false,
+   "text": [
+    "Huntington, Samuel P."
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a868",
+   "name": "Development and\nUnderdevelopment in the New World: Smith and Marx vs. the Weberians\n",
+   "type": "text",
+   "depth": 1,
+   "x": 7113,
+   "y": -9544,
+   "w": 268,
+   "h": 68,
+   "hidden": false,
+   "text": [
+    "Development and",
+    "Underdevelopment in the New World: Smith and Marx vs. the Weberians",
+    ""
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d8100862a869",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 1,
+   "x": 6768,
+   "y": -10168,
+   "w": 1920.0,
+   "h": 1080,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-dd09107a0b8f",
+   "name": "Group",
+   "type": "group",
+   "depth": 1,
+   "x": 7430,
+   "y": -9810.5,
+   "w": 596,
+   "h": 365,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810d560a15f",
+   "name": "Group",
+   "type": "group",
+   "depth": 2,
+   "x": 7430,
+   "y": -9810.5,
+   "w": 596,
+   "h": 365,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810002ef057",
+   "name": "Group",
+   "type": "group",
+   "depth": 3,
+   "x": 7430,
+   "y": -9810.5,
+   "w": 596,
+   "h": 365,
+   "hidden": false
+  },
+  {
+   "id": "672ea398-b462-80df-8008-b68b69818246",
+   "name": "Group",
+   "type": "group",
+   "depth": 4,
+   "x": 7430,
+   "y": -9810.5,
+   "w": 596,
+   "h": 365,
+   "hidden": false
+  },
+  {
+   "id": "672ea398-b462-80df-8008-b68b69818247",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 5,
+   "x": 7430,
+   "y": -9810.5,
+   "w": 596,
+   "h": 365,
+   "hidden": false
+  },
+  {
+   "id": "672ea398-b462-80df-8008-b68b69818249",
+   "name": "Lorem Ipsum",
+   "type": "text",
+   "depth": 4,
+   "x": 7488,
+   "y": -9671,
+   "w": 155,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Lorem Ipsum"
+   ]
+  },
+  {
+   "id": "672ea398-b462-80df-8008-b68b69818248",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 4,
+   "x": 7465,
+   "y": -9695,
+   "w": 523,
+   "h": 65,
+   "hidden": false
+  },
+  {
+   "id": "672ea398-b462-80df-8008-b68b6981824a",
+   "name": "Kategorie bearbeiten",
+   "type": "text",
+   "depth": 4,
+   "x": 7465,
+   "y": -9781,
+   "w": 225,
+   "h": 41,
+   "hidden": false,
+   "text": [
+    "Kategorie bearbeiten"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d15",
+   "name": "Group",
+   "type": "group",
+   "depth": 4,
+   "x": 7751,
+   "y": -9540,
+   "w": 242,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d16",
+   "name": "Group",
+   "type": "group",
+   "depth": 5,
+   "x": 7864,
+   "y": -9540,
+   "w": 129,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d19",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 6,
+   "x": 7864,
+   "y": -9540,
+   "w": 129,
+   "h": 60,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d17",
+   "name": "Group",
+   "type": "group",
+   "depth": 5,
+   "x": 7886,
+   "y": -9519,
+   "w": 94,
+   "h": 19,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d1a",
+   "name": "Bestätigen",
+   "type": "text",
+   "depth": 6,
+   "x": 7886,
+   "y": -9519,
+   "w": 94,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Bestätigen"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810ed992d18",
+   "name": "Abbrechen",
+   "type": "text",
+   "depth": 5,
+   "x": 7751,
+   "y": -9519,
+   "w": 92,
+   "h": 19,
+   "hidden": false,
+   "text": [
+    "Abbrechen"
+   ]
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810b88e4088",
+   "name": "circle-plus-solid-full",
+   "type": "group",
+   "depth": 3,
+   "x": 7462.1,
+   "y": -9605.0,
+   "w": 30,
+   "h": 30,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810b88e4089",
+   "name": "base-background",
+   "type": "rect",
+   "depth": 4,
+   "x": 7462.1,
+   "y": -9605.0,
+   "w": 30,
+   "h": 30,
+   "hidden": true
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-d810b88e408a",
+   "name": "svg-path",
+   "type": "path",
+   "depth": 4,
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-dd0663e4bf2b",
+   "name": "Rectangle",
+   "type": "rect",
+   "depth": 2,
+   "x": 7481,
+   "y": -9705,
+   "w": 136,
+   "h": 24,
+   "hidden": false
+  },
+  {
+   "id": "027aa980-7c8e-8028-8008-dd05fa569cff",
+   "name": "Kategorie hinzufügen",
+   "type": "text",
+   "depth": 2,
+   "x": 7488,
+   "y": -9701,
+   "w": 141,
+   "h": 15,
+   "hidden": false,
+   "text": [
+    "Kategorie hinzufügen"
+   ]
+  }
+ ]
+}

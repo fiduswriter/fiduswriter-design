@@ -1,0 +1,69 @@
+{
+  "id": "6543edaf-64dc-809b-8008-f03c3942d652",
+  "name": "git-alt-brands-solid-full",
+  "type": "group",
+  "x": -4304,
+  "y": -20644,
+  "width": 39,
+  "height": 39,
+  "rotation": 0,
+  "selrect": {
+    "x": -4304,
+    "y": -20644,
+    "width": 39,
+    "height": 39,
+    "x1": -4304,
+    "y1": -20644,
+    "x2": -4265,
+    "y2": -20605
+  },
+  "points": [
+    {
+      "x": -4304,
+      "y": -20644
+    },
+    {
+      "x": -4265,
+      "y": -20644
+    },
+    {
+      "x": -4265,
+      "y": -20605
+    },
+    {
+      "x": -4304,
+      "y": -20605
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6543edaf-64dc-809b-8008-f03c3942d64f",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": false,
+  "flipY": false,
+  "svgAttrs": {},
+  "proportionLock": false,
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6543edaf-64dc-809b-8008-f03c3942d657",
+    "6543edaf-64dc-809b-8008-f03c39432002"
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

@@ -1,0 +1,149 @@
+{
+  "id": "672ea398-b462-80df-8008-b8d31f5fb30e",
+  "name": "Zugriffsrechte",
+  "type": "text",
+  "x": 15326.105263157891,
+  "y": -11307,
+  "width": 78.31578947368325,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 15326.105263157891,
+    "y": -11307,
+    "width": 78.31578947368325,
+    "height": 14,
+    "x1": 15326.105263157891,
+    "y1": -11307,
+    "x2": 15404.421052631575,
+    "y2": -11293
+  },
+  "points": [
+    {
+      "x": 15326.105263157891,
+      "y": -11307
+    },
+    {
+      "x": 15404.421052631575,
+      "y": -11307
+    },
+    {
+      "x": 15404.421052631575,
+      "y": -11293
+    },
+    {
+      "x": 15326.105263157891,
+      "y": -11293
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "672ea398-b462-80df-8008-b8d31f5fb30c",
+  "frameId": "027aa980-7c8e-8028-8008-d700370c42a1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.1",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Zugriffsrechte"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "300",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.1",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 15326.105263157891,
+      "y": -11293,
+      "width": 76.1171875,
+      "height": 15.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 76.1171875,
+      "y2": 14,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Zugriffsrechte"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

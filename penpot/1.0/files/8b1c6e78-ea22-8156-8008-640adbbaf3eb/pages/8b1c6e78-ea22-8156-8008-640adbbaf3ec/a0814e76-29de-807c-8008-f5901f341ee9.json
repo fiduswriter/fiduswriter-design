@@ -1,0 +1,149 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5901f341ee9",
+  "name": "FIDUSWRITER",
+  "type": "text",
+  "x": 3447,
+  "y": -14679,
+  "width": 200,
+  "height": 30,
+  "rotation": 0,
+  "selrect": {
+    "x": 3447,
+    "y": -14679,
+    "width": 200,
+    "height": 30,
+    "x1": 3447,
+    "y1": -14679,
+    "x2": 3647,
+    "y2": -14649
+  },
+  "points": [
+    {
+      "x": 3447,
+      "y": -14679
+    },
+    {
+      "x": 3647,
+      "y": -14679
+    },
+    {
+      "x": 3647,
+      "y": -14649
+    },
+    {
+      "x": 3447,
+      "y": -14649
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b8aaa3ac-b6e7-8089-8008-6955a5e02df3",
+  "frameId": "b8aaa3ac-b6e7-8089-8008-6955a5e02df3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "26",
+                "fontWeight": "200",
+                "textDirection": "ltr",
+                "fontVariantId": "200",
+                "textDecoration": "none",
+                "letterSpacing": "4",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "FIDUSWRITER"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "26",
+            "fontWeight": "200",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "200",
+            "textDecoration": "none",
+            "letterSpacing": "4",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3447,
+      "y": -14645.5,
+      "width": 195.8671875,
+      "height": 36.5,
+      "x1": 0,
+      "y1": -3,
+      "x2": 195.8671875,
+      "y2": 33.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "200",
+      "textDecoration": "none",
+      "letterSpacing": "4px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "FIDUSWRITER"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

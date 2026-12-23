@@ -1,0 +1,148 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd6a42059659",
+  "name": "Lorem Ipsum",
+  "type": "text",
+  "x": 2046.003372665541,
+  "y": 2212.611207520974,
+  "width": 102,
+  "height": 22,
+  "rotation": 0,
+  "selrect": {
+    "x": 2046.003372665541,
+    "y": 2212.611207520974,
+    "width": 102,
+    "height": 22,
+    "x1": 2046.003372665541,
+    "y1": 2212.611207520974,
+    "x2": 2148.003372665541,
+    "y2": 2234.611207520974
+  },
+  "points": [
+    {
+      "x": 2046.003372665541,
+      "y": 2212.611207520974
+    },
+    {
+      "x": 2148.003372665541,
+      "y": 2212.611207520974
+    },
+    {
+      "x": 2148.003372665541,
+      "y": 2234.611207520974
+    },
+    {
+      "x": 2046.003372665541,
+      "y": 2234.611207520974
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd6a42056204",
+  "frameId": "027aa980-7c8e-8028-8008-d974d47664a8",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Lorem Ipsum"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 2046.003372665541,
+      "y": 2232.111207520974,
+      "width": 99.34375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 99.34375,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Lorem Ipsum"
+    }
+  ],
+  "strokes": []
+}

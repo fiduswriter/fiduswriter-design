@@ -1,0 +1,69 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d4496df575cb",
+  "name": "triangle-exclamation-solid-full",
+  "type": "group",
+  "x": 2672,
+  "y": 322,
+  "width": 20,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 2672,
+    "y": 322,
+    "width": 20,
+    "height": 20,
+    "x1": 2672,
+    "y1": 322,
+    "x2": 2692,
+    "y2": 342
+  },
+  "points": [
+    {
+      "x": 2672,
+      "y": 322
+    },
+    {
+      "x": 2692,
+      "y": 322
+    },
+    {
+      "x": 2692,
+      "y": 342
+    },
+    {
+      "x": 2672,
+      "y": 342
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d4496df575c3",
+  "frameId": "027aa980-7c8e-8028-8008-d4496df57532",
+  "flipX": false,
+  "flipY": false,
+  "svgAttrs": {},
+  "proportionLock": true,
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-d4496df575dc",
+    "027aa980-7c8e-8028-8008-d4496df575dd"
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

@@ -1,0 +1,109 @@
+# Vorlagen Liste
+
+- Board ID: `027aa980-7c8e-8028-8008-e6041fada39e`
+- Size: 1920×1080 px
+- Position on canvas: x=847, y=4722
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- VORLAGEN
+- FIDUS Template Datei hochladen
+- Neues Dokument erstellen
+- Erstellt
+- Letzte Änderungen
+- Titel
+- 27.04.2026
+- 27.04.2026
+- JNA  Article
+- 08:48
+- 08:48
+- 27.04.2026
+- 27.04.2026
+- Minimal
+- 08:48
+- 08:48
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Dokument erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] FIDUS Template Datei hochladen
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] JNA  Article
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [text] Minimal
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [text] VORLAGEN

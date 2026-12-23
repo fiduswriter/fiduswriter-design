@@ -1,0 +1,7 @@
+# Packed Penpot archives are generated with scripts/rezip-penpot.sh
+# and should not be committed; the unpacked source lives under penpot/.
+*.penpot
+
+# Editor/OS cruft
+.DS_Store
+*~

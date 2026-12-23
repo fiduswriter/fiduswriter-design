@@ -1,0 +1,72 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a4f3311a23",
+  "name": "Group",
+  "type": "group",
+  "x": -3970,
+  "y": -11364,
+  "width": 245,
+  "height": 116,
+  "rotation": 0,
+  "selrect": {
+    "x": -3970,
+    "y": -11364,
+    "width": 245,
+    "height": 116,
+    "x1": -3970,
+    "y1": -11364,
+    "x2": -3725,
+    "y2": -11248
+  },
+  "points": [
+    {
+      "x": -3970,
+      "y": -11364
+    },
+    {
+      "x": -3725,
+      "y": -11364
+    },
+    {
+      "x": -3725,
+      "y": -11248
+    },
+    {
+      "x": -3970,
+      "y": -11248
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "frameId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "flipX": false,
+  "flipY": false,
+  "index": 24,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "a0814e76-29de-807c-8008-f5a4f3311a5b",
+    "a0814e76-29de-807c-8008-f5a4f3311a5c",
+    "a0814e76-29de-807c-8008-f5a4f3311a5d",
+    "a0814e76-29de-807c-8008-f5a4f3311a5e"
+  ]
+}

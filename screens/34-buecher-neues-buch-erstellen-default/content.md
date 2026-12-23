@@ -1,0 +1,282 @@
+# Bücher Neues Buch erstellen Default
+
+- Board ID: `027aa980-7c8e-8028-8008-dd4bf217fecc`
+- Size: 1920×1356 px
+- Position on canvas: x=6813, y=-5961
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BÜCHER
+- Bibliografie durchsuchen
+- Buch aus Fidusbook File importieren
+- Neues Buch erstellen
+- Neuen Ordner erstellen
+- Letzte Änderungen
+- Besitzer
+- Titel
+- Erstellt
+- 27.04.2026
+- 27.04.2026
+- Anne Wittorf-Kojima
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Dokument auswählen
+- Anne Malou
+- Wittorf-Kojima
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Lorem Ipsum
+- Lorem Ipsum
+- Lorem Ipsum
+- Lorem Ipsum
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- Lorem Ipsum
+- Lorem Ipsum
+- 27.04.2026
+- 27.04.2026
+- Johannes Wilm
+- 08:48
+- 08:48
+- Lorem Ipsum
+- Lorem Ipsum
+- Lorem Ipsum
+- Lorem Ipsum
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von bandkeramischen Fundplätzen im oberen Zitavatal Südwestslowakei
+- Lorem Ipsum
+- Abbrechen
+- Bestätigen
+
+## Element tree (names)
+
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neuen Ordner erstellen
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Buch erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Buch aus Fidusbook File importieren
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+    - [group] icon
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Bibliografie durchsuchen
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [rect] 3d_polygon_fuchs_freundlich
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [text] BÜCHER
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Mein erstes Dokument
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [text] Anne Wittorf-Kojima
+      - [text] Besitzer
+      - [group] Group
+        - [group] Group
+          - [group] sort-down-solid-full
+            - [path] svg-path
+        - [group] Group
+          - [group] sort-down-solid-full
+            - [path] svg-path
+      - [text] Anne Malou
+Wittorf-Kojima
+      - [text] Johannes Wilm
+    - [path] Rectangle
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [text] Erstellt
+    - [text] Titel
+    - [group] Group
+      - [group] Group
+        - [group] sort-down-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] sort-down-solid-full
+          - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [group] sort-down-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] sort-down-solid-full
+          - [path] svg-path
+    - [group] Group
+      - [text] Letzte Änderungen
+      - [group] Group
+        - [group] Group
+          - [group] sort-down-solid-full
+            - [path] svg-path
+        - [group] Group
+          - [group] sort-down-solid-full
+            - [path] svg-path
+    - [rect] Rectangle
+    - [text] Mein erstes Dokument
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] Group
+      - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+      - [rect] Rectangle
+      - [path] Rectangle
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+      - [group] Group
+        - [group] Group
+          - [text] 27.04.2026
+          - [text] 08:48
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] pencil-solid-full
+    - [path] svg-path
+  - [group] comment-solid-full
+    - [path] svg-path
+  - [group] eye-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+            - [rect] Rectangle
+            - [text] Lorem Ipsum
+            - [group] Group
+              - [text] Lorem Ipsum
+              - [group] Group
+                - [group] Group
+                  - [rect] Rectangle
+                  - [rect] Rectangle
+              - [group] folder-solid-full
+                - [path] svg-path
+            - [group] Group
+              - [text] Lorem Ipsum
+            - [group] Group
+              - [text] Lorem Ipsum
+              - [group] Group
+                - [group] Group
+                  - [rect] Rectangle
+                  - [rect] Rectangle
+              - [group] folder-solid-full
+                - [path] svg-path
+            - [group] Group
+              - [text] Lorem Ipsum
+              - [group] Group
+                - [group] Group
+                  - [rect] Rectangle
+                  - [rect] Rectangle
+              - [group] folder-solid-full
+                - [path] svg-path
+          - [path] Rectangle
+          - [path] Rectangle
+          - [path] Rectangle
+          - [path] Rectangle
+          - [path] Rectangle
+          - [path] Rectangle
+          - [path] Rectangle
+        - [text] Dokument auswählen
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] folder-solid-full
+        - [path] svg-path
+      - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von bandkeramischen Fundplätzen im oberen Zitavatal Südwestslowakei
+      - [text] Lorem Ipsum
+      - [group] folder-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [text] Bestätigen
+      - [text] Abbrechen
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [group] Group
+      - [text] Lorem Ipsum
+    - [group] Group
+      - [text] Lorem Ipsum
+    - [group] Group
+      - [text] Lorem Ipsum
+    - [path] Rectangle
+    - [path] Rectangle
+    - [path] Rectangle
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [path] Rectangle
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [path] Rectangle
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [group] Group
+      - [text] Lorem Ipsum
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path
+    - [group] Group
+      - [text] Lorem Ipsum
+    - [group] file-lines-solid-full (1)
+      - [path] svg-path

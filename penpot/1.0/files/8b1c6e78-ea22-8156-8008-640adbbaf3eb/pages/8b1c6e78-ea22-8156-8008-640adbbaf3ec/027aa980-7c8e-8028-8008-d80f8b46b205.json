@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d80f8b46b205",
+  "name": "Frank, Andre Gunder",
+  "type": "text",
+  "x": 5921,
+  "y": -9619,
+  "width": 161,
+  "height": 23,
+  "rotation": 0,
+  "selrect": {
+    "x": 5921,
+    "y": -9619,
+    "width": 161,
+    "height": 23,
+    "x1": 5921,
+    "y1": -9619,
+    "x2": 6082,
+    "y2": -9596
+  },
+  "points": [
+    {
+      "x": 5921,
+      "y": -9619
+    },
+    {
+      "x": 6082,
+      "y": -9619
+    },
+    {
+      "x": 6082,
+      "y": -9596
+    },
+    {
+      "x": 5921,
+      "y": -9596
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d80f8b46b1a5",
+  "frameId": "027aa980-7c8e-8028-8008-d80f8b46b176",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Frank, Andre Gunder"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5921,
+      "y": -9601,
+      "width": 142.1015625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 142.1015625,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Frank, Andre Gunder"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

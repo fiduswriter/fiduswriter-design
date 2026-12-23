@@ -1,0 +1,70 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a5132566aa",
+  "name": "sistrix-brands-solid-full",
+  "type": "group",
+  "x": 2305.75,
+  "y": -11533,
+  "width": 26,
+  "height": 26,
+  "rotation": 0,
+  "selrect": {
+    "x": 2305.75,
+    "y": -11533,
+    "width": 26,
+    "height": 26,
+    "x1": 2305.75,
+    "y1": -11533,
+    "x2": 2331.75,
+    "y2": -11507
+  },
+  "points": [
+    {
+      "x": 2305.75,
+      "y": -11533
+    },
+    {
+      "x": 2331.75,
+      "y": -11533
+    },
+    {
+      "x": 2331.75,
+      "y": -11507
+    },
+    {
+      "x": 2305.75,
+      "y": -11507
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a5132566a7",
+  "frameId": "027aa980-7c8e-8028-8008-d6d53feae4b1",
+  "flipX": false,
+  "flipY": false,
+  "svgAttrs": {},
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "hidden": false,
+  "svgDefs": {},
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "a0814e76-29de-807c-8008-f5a5132566ab",
+    "a0814e76-29de-807c-8008-f5a5132566ac"
+  ]
+}

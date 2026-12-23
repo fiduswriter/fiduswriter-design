@@ -1,0 +1,283 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e37a6564e9ea",
+  "name": "Besitzer: Anne Wittorf-Kojima\nErstellt: 27.04.2026, 08:48 Uhr\nLetzte \u00c4nderungen: 27.04.2026, 08:48 Uhr",
+  "type": "text",
+  "x": 322,
+  "y": -10925,
+  "width": 253,
+  "height": 79,
+  "rotation": 0,
+  "selrect": {
+    "x": 322,
+    "y": -10925,
+    "width": 253,
+    "height": 79,
+    "x1": 322,
+    "y1": -10925,
+    "x2": 575,
+    "y2": -10846
+  },
+  "points": [
+    {
+      "x": 322,
+      "y": -10925
+    },
+    {
+      "x": 575,
+      "y": -10925
+    },
+    {
+      "x": 575,
+      "y": -10846
+    },
+    {
+      "x": 322,
+      "y": -10846
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e37a6564e9d9",
+  "frameId": "027aa980-7c8e-8028-8008-e37a6564e9d9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Besitzer: Anne Wittorf-Kojima"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Erstellt: 27.04.2026, 08:48 Uhr"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "8o398",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Letzte \u00c4nderungen: 27.04.2026, 08:48 Uhr"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "88rgk",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 322,
+      "y": -10907.5,
+      "width": 167.28125,
+      "height": 15.5,
+      "x1": 0,
+      "y1": 2,
+      "x2": 167.28125,
+      "y2": 17.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Besitzer: Anne Wittorf-Kojima"
+    },
+    {
+      "x": 322,
+      "y": -10887.703125,
+      "width": 164.3046875,
+      "height": 15.5,
+      "x1": 0,
+      "y1": 21.796875,
+      "x2": 164.3046875,
+      "y2": 37.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Erstellt: 27.04.2026, 08:48 Uhr"
+    },
+    {
+      "x": 322,
+      "y": -10867.90625,
+      "width": 233.8046875,
+      "height": 15.5,
+      "x1": 0,
+      "y1": 41.59375,
+      "x2": 233.8046875,
+      "y2": 57.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Letzte \u00c4nderungen: 27.04.2026, 08:48 Uhr"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a4f3311a8a",
+  "name": "Board",
+  "type": "frame",
+  "x": -4779,
+  "y": -11351,
+  "width": 1,
+  "height": 1,
+  "rotation": 0,
+  "selrect": {
+    "x": -4779,
+    "y": -11351,
+    "width": 1,
+    "height": 1,
+    "x1": -4779,
+    "y1": -11351,
+    "x2": -4778,
+    "y2": -11350
+  },
+  "points": [
+    {
+      "x": -4779,
+      "y": -11351
+    },
+    {
+      "x": -4778,
+      "y": -11351
+    },
+    {
+      "x": -4778,
+      "y": -11350
+    },
+    {
+      "x": -4779,
+      "y": -11350
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a4f3311a3c",
+  "frameId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": true,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#FFFFFF",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": []
+}

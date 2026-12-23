@@ -1,0 +1,123 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6d53feae4b1",
+  "name": "Dokumente",
+  "type": "frame",
+  "x": 884,
+  "y": -11703,
+  "width": 1920,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": 884,
+    "y": -11703,
+    "width": 1920,
+    "height": 1080,
+    "x1": 884,
+    "y1": -11703,
+    "x2": 2804,
+    "y2": -10623
+  },
+  "points": [
+    {
+      "x": 884,
+      "y": -11703
+    },
+    {
+      "x": 2804,
+      "y": -11703
+    },
+    {
+      "x": 2804,
+      "y": -10623
+    },
+    {
+      "x": 884,
+      "y": -10623
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "r3": 0,
+  "r1": 0,
+  "hidden": false,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#ffffff",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "027aa980-7c8e-8028-8008-d6d53feae4b2",
+    "027aa980-7c8e-8028-8008-d6d53feae4b3",
+    "027aa980-7c8e-8028-8008-d6d53feae4b5",
+    "027aa980-7c8e-8028-8008-d6d53feae4bb",
+    "027aa980-7c8e-8028-8008-d6d53feae4bc",
+    "027aa980-7c8e-8028-8008-d6d53feae4bd",
+    "027aa980-7c8e-8028-8008-d6d53feae4be",
+    "027aa980-7c8e-8028-8008-d6d53feae4bf",
+    "027aa980-7c8e-8028-8008-d6d53feae4c0",
+    "027aa980-7c8e-8028-8008-d6d53feae4c1",
+    "027aa980-7c8e-8028-8008-d6d53feae4c5",
+    "027aa980-7c8e-8028-8008-d6d53feae4c6",
+    "027aa980-7c8e-8028-8008-d6d53feae4c7",
+    "027aa980-7c8e-8028-8008-d6d53feae4cc",
+    "027aa980-7c8e-8028-8008-d6d53feae4cd",
+    "027aa980-7c8e-8028-8008-d6d53feae4d0",
+    "027aa980-7c8e-8028-8008-d6db08f60a6a",
+    "027aa980-7c8e-8028-8008-d6d53feae4d4",
+    "027aa980-7c8e-8028-8008-d6d53feae4d5",
+    "027aa980-7c8e-8028-8008-d6d53feae4d6",
+    "027aa980-7c8e-8028-8008-d6d53feae4d7",
+    "027aa980-7c8e-8028-8008-d6d53feae4d8",
+    "027aa980-7c8e-8028-8008-d6d53feae4d9",
+    "027aa980-7c8e-8028-8008-d6d53feae4da",
+    "027aa980-7c8e-8028-8008-d6d53feae4db",
+    "027aa980-7c8e-8028-8008-d6d53feae4dc",
+    "027aa980-7c8e-8028-8008-d6d53feae4dd",
+    "027aa980-7c8e-8028-8008-d6d53feae4de",
+    "027aa980-7c8e-8028-8008-d6d53feae4df",
+    "027aa980-7c8e-8028-8008-d6d53feae4e0",
+    "027aa980-7c8e-8028-8008-d6d53feae4e1",
+    "027aa980-7c8e-8028-8008-d6d53feae4e2",
+    "027aa980-7c8e-8028-8008-d6d53feae4e3",
+    "027aa980-7c8e-8028-8008-d6d53feae4e4",
+    "027aa980-7c8e-8028-8008-d6d53feae4e5",
+    "027aa980-7c8e-8028-8008-d6d53feae4e6",
+    "a0814e76-29de-807c-8008-f5a540a71184",
+    "027aa980-7c8e-8028-8008-e378e9aada46",
+    "027aa980-7c8e-8028-8008-d6f1b8b79788",
+    "6543edaf-64dc-809b-8008-ef6363ddcf19",
+    "6543edaf-64dc-809b-8008-ef6363ddcf1c",
+    "6543edaf-64dc-809b-8008-ef6363ddcf1f",
+    "6543edaf-64dc-809b-8008-ef6363ddcf22",
+    "6543edaf-64dc-809b-8008-ef6363ddcf25",
+    "a0814e76-29de-807c-8008-f5a5132566a6"
+  ]
+}

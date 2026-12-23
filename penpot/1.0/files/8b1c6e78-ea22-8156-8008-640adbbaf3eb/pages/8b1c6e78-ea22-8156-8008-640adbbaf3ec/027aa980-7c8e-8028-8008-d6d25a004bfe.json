@@ -1,0 +1,247 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d6d25a004bfe",
+  "name": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von band-keramischen Fundpl\u00e4tzen im Oberen \u017ditavatal S\u00fcdwestslowakei",
+  "type": "text",
+  "x": 3228.999999999999,
+  "y": -11075,
+  "width": 241,
+  "height": 110,
+  "rotation": 0,
+  "selrect": {
+    "x": 3228.999999999999,
+    "y": -11075,
+    "width": 241,
+    "height": 110,
+    "x1": 3228.999999999999,
+    "y1": -11075,
+    "x2": 3469.999999999999,
+    "y2": -10965
+  },
+  "points": [
+    {
+      "x": 3228.999999999999,
+      "y": -11075
+    },
+    {
+      "x": 3469.999999999999,
+      "y": -11075
+    },
+    {
+      "x": 3469.999999999999,
+      "y": -10965
+    },
+    {
+      "x": 3228.999999999999,
+      "y": -10965
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d6d25a004bab",
+  "frameId": "027aa980-7c8e-8028-8008-d6d25a000e84",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.1",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von band-keramischen Fundpl\u00e4tzen im Oberen \u017ditavatal S\u00fcdwestslowakei"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.1",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3228.999999999999,
+      "y": -11054.5,
+      "width": 216.90625,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 216.90625,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wieviel fehlt? Das Absch\u00e4tzen "
+    },
+    {
+      "x": 3228.999999999999,
+      "y": -11032.1015625,
+      "width": 202.1953125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 23.3984375,
+      "x2": 202.1953125,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "von Erosion am Beispiel von "
+    },
+    {
+      "x": 3228.999999999999,
+      "y": -11009.703125,
+      "width": 235.203125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 45.796875,
+      "x2": 235.203125,
+      "y2": 65.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "band-keramischen Fundpl\u00e4tzen "
+    },
+    {
+      "x": 3228.999999999999,
+      "y": -10987.3046875,
+      "width": 145.53125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 68.1953125,
+      "x2": 145.53125,
+      "y2": 87.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "im Oberen \u017ditavatal "
+    },
+    {
+      "x": 3228.999999999999,
+      "y": -10964.90625,
+      "width": 122.6484375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 90.59375,
+      "x2": 122.6484375,
+      "y2": 110.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.1px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "S\u00fcdwestslowakei"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

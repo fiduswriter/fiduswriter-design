@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e78e45e992fa",
+  "name": "Passwort anzeigen",
+  "type": "text",
+  "x": 3981,
+  "y": -14448,
+  "width": 177,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 3981,
+    "y": -14448,
+    "width": 177,
+    "height": 14,
+    "x1": 3981,
+    "y1": -14448,
+    "x2": 4158,
+    "y2": -14434
+  },
+  "points": [
+    {
+      "x": 3981,
+      "y": -14448
+    },
+    {
+      "x": 4158,
+      "y": -14448
+    },
+    {
+      "x": 4158,
+      "y": -14434
+    },
+    {
+      "x": 3981,
+      "y": -14434
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b8aaa3ac-b6e7-8089-8008-6955a5e02df3",
+  "frameId": "b8aaa3ac-b6e7-8089-8008-6955a5e02df3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "11",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Passwort anzeigen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "11",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3981,
+      "y": -14434,
+      "width": 103.875,
+      "height": 15.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 103.875,
+      "y2": 14,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Passwort anzeigen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,117 @@
+# Profil konfigurieren Basisangaben, 2 Faktor Authenthizifierung Aktiviert
+
+- Board ID: `027aa980-7c8e-8028-8008-e3d59edf9b47`
+- Size: 1920×1351.9999999999995 px
+- Position on canvas: x=2871, y=-3461.0000000000014
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BÜCHER
+- Bücher durchsuchen
+- Mein Profil konfigurieren
+- Konto löschen
+- Bestätigen
+- Basisangaben
+- Profilbild
+- E-Mail Adresse
+- Sprache
+- Editor
+- Social Account Anbieter
+- Nutzername
+- Lorem Ipsum
+- Vorname
+- Lorem Ipsum
+- Nachname
+- Passwort
+- Zwei-Faktor-Authetifizierung
+
+## Element tree (names)
+
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+    - [group] icon
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Bücher durchsuchen
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [rect] 3d_polygon_fuchs_freundlich
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [text] BÜCHER
+  - [rect] Rectangle
+  - [group] pencil-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] sort-down-solid-full
+          - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+                    - [text] Mein Profil konfigurieren
+                  - [path] Rectangle
+                  - [rect] Rectangle
+                  - [text] Nachname
+                  - [rect] Rectangle
+                  - [text] Passwort
+                  - [text] Basisangaben
+                  - [text] Profilbild
+                  - [text] E-Mail Adresse
+                  - [text] Sprache
+                  - [text] Editor
+                  - [text] Social Account Anbieter
+                  - [rect] Rectangle
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+                  - [group] Group
+                    - [text] Bestätigen
+                  - [text] Konto löschen
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [text] Lorem Ipsum
+            - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] Nutzername
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [text] Lorem Ipsum
+            - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] Vorname
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+      - [group] pencil-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+    - [group] check-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [text] Zwei-Faktor-Authetifizierung

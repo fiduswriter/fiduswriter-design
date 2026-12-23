@@ -1,0 +1,308 @@
+# Editor Kommentare und Infobox
+
+- Board ID: `027aa980-7c8e-8028-8008-d305e2a80a0f`
+- Size: 1920×1941 px
+- Position on canvas: x=11325, y=-242
+
+## Visible text (reading order, top-to-bottom)
+
+- Änderungen nachverfolgend
+- Datei
+- Exportieren
+- Einstellungen
+- Werkzeuge
+- Abstract
+- Einfacher Text
+- Anne Wittorf-Kojima
+- A
+- 21.10.2026, 08:48
+- Hohe Priorität
+- Abbrechen
+- Bestätigen
+- Anne Wittorf-Kojima
+- A
+- 21.10.2026, 08:48
+- Bearbeiten
+- Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+- Zuweisen
+- Auflösen
+- Löschen
+- For reviewers: You can add comments by selecting text and then clicking the black bubble on the right.
+
+## Element tree (names)
+
+  - [group] book-bookmark-solid-full
+    - [path] svg-path
+  - [rect] Dokument
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+            - [group] Group
+              - [group] Group
+                - [circle] Ellipse
+                - [text] A
+            - [group] Group
+              - [text] Anne Wittorf-Kojima
+              - [text] 21.10.2026, 08:48
+          - [path] Path
+          - [rect] Rectangle
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+          - [group] Group
+            - [text] Bestätigen
+          - [text] Abbrechen
+        - [text] Hohe Priorität
+      - [rect] Rectangle
+    - [group] check-solid-full (1)
+      - [path] svg-path
+  - [rect] Bildschirmfoto-2026-10-22-um-10.54.27
+  - [group] icon
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] book-bookmark-solid-full
+          - [path] svg-path
+        - [group] info-solid-full
+          - [path] svg-path
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] comment-regular-full
+                - [path] svg-path
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] triangle-exclamation-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] grip-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+      - [text] Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. 
+      - [group] Group
+        - [group] Group
+          - [circle] Ellipse
+          - [text] A
+      - [group] Group
+        - [text] Anne Wittorf-Kojima
+        - [text] 21.10.2026, 08:48
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [circle] Ellipse
+          - [circle] Ellipse
+          - [circle] Ellipse
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+      - [text] For reviewers: You can add comments by selecting text and then clicking the black bubble on the right.
+  - [group] Group
+    - [path] Rectangle
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Exportieren
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Einstellungen
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Werkzeuge
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Datei
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Änderungen nachverfolgend
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [path] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+    - [text] Bearbeiten
+    - [text] Zuweisen
+    - [text] Auflösen
+    - [text] Löschen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Abstract
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] bold-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+        - [group] italic-solid-full
+          - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [text] Einfacher Text
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [rect] Rectangle
+      - [group] underline-solid-full
+        - [path] svg-path
+      - [group] list-ol-solid-full
+        - [path] svg-path
+      - [group] list-solid-full
+        - [path] svg-path
+      - [group] quote-right-solid-full
+        - [path] svg-path
+      - [group] link-solid-full
+        - [path] svg-path
+      - [group] asterisk-solid-full
+        - [path] svg-path
+      - [group] book-solid-full
+        - [path] svg-path
+      - [group] Group
+        - [rect] Rectangle
+      - [group] percent-solid-full
+        - [path] svg-path
+      - [group] image-solid-full
+        - [path] svg-path
+      - [group] table-solid-full
+        - [path] svg-path
+      - [group] rotate-right-solid-full
+        - [path] svg-path
+      - [group] arrow-rotate-left-solid-full
+        - [path] svg-path

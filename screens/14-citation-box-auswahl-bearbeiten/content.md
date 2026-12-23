@@ -1,0 +1,256 @@
+# Citation Box Auswahl bearbeiten
+
+- Board ID: `027aa980-7c8e-8028-8008-d6fc5a5760bc`
+- Size: 1920×1080 px
+- Position on canvas: x=10795, y=-11696
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- DOKUMENTE
+- Dokumente durchsuchen
+- Dokument importieren
+- Neuen Ordner anlegen
+- Neues Dokument erstellen
+- Auswahl bearbeiten
+- Export selected as JATS XML (via Pandoc)
+- Exportiere ausgewäghlte als BITS
+- Ausgewählte Dokumente verschieben
+- Export selected as TEI Simple (via Pandoc)
+- Exportiere ausgewäghlte als FIDUS
+- Auswahl teilen
+- Titel
+- Besitzer
+- Erstellt
+- Letzte Änderungen
+- Dokumententyp
+- Export selected as Emacs Org Mode (via Pandoc)
+- Ausgewählte als schlanke FIDUS Datei exportieren
+- Auswahl kopieren
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- Standard Article
+- Anne Wittorf-Kojima
+- 08:48
+- 08:48
+- Kopiere ausgewählte als ...
+- Export to Git Repository
+- Export selected as Textile (via Pandoc)
+- 27.04.2026
+- 27.04.2026
+- Anne Malou
+- Wittorf-Kojima
+- Auswahl als Epub exportieren
+- Export select as Markdown (via Pandoc)
+- Standard Article
+- Export selected as Typst (via Pandoc)
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Auswahl als HTML exportieren
+- Export selected as Commonmark (via Pandoc)
+- Export selected as Richtext (RTF) (via Pandoc)
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- Export selected as ICML (Indesign) (via Pandoc)
+- Auswahl als LaTex exportieren
+- Export selected as reStructuredText (via Pandoc)
+- Johannes Wilm
+- JNA Article
+- 08:48
+- 08:48
+- Export selected as DocBook (via Pandoc)
+- Export als JATS ausgewählt
+- Auswahl löschen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [text] DOKUMENTE
+  - [group] icon
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neues Dokument erstellen
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neuen Ordner anlegen
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [text] Dokument importieren
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Dokumente durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anne Wittorf-Kojima
+  - [text] Besitzer
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [text] Titel
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Anne Malou
+Wittorf-Kojima
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Johannes Wilm
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [text] Dokumententyp
+  - [text] Standard Article
+  - [text] Standard Article
+  - [text] JNA Article
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [text] Ausgewählte Dokumente verschieben
+        - [text] Export selected as JATS XML (via Pandoc)
+        - [text] Export selected as TEI Simple (via Pandoc)
+        - [text] Export selected as Emacs Org Mode (via Pandoc)
+        - [text] Export selected as Textile (via Pandoc)
+        - [text] Export selected as Typst (via Pandoc)
+        - [text] Export selected as Richtext (RTF) (via Pandoc)
+        - [text] Export selected as ICML (Indesign) (via Pandoc)
+        - [text] Auswahl löschen
+        - [text] Auswahl teilen
+        - [text] Auswahl kopieren
+        - [text] Kopiere ausgewählte als ...
+        - [text] Auswahl als Epub exportieren
+        - [text] Auswahl als HTML exportieren
+        - [text] Auswahl als LaTex exportieren
+        - [text] Export als JATS ausgewählt
+        - [text] Exportiere ausgewäghlte als BITS
+        - [text] Exportiere ausgewäghlte als FIDUS
+        - [text] Ausgewählte als schlanke FIDUS Datei exportieren
+        - [text] Export to Git Repository
+        - [text] Export select as Markdown (via Pandoc)
+        - [text] Export selected as Commonmark (via Pandoc)
+        - [text] Export selected as reStructuredText (via Pandoc)
+        - [text] Export selected as DocBook (via Pandoc)
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+      - [path] Rectangle
+    - [text] Auswahl bearbeiten

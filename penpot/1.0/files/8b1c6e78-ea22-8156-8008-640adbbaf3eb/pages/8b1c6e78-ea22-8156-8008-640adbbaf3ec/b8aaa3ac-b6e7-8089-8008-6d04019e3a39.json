@@ -1,0 +1,148 @@
+{
+  "id": "b8aaa3ac-b6e7-8089-8008-6d04019e3a39",
+  "name": "Ordner erstellen",
+  "type": "text",
+  "x": 3949.6309012875536,
+  "y": -11052,
+  "width": 125.4592274678107,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": 3949.6309012875536,
+    "y": -11052,
+    "width": 125.4592274678107,
+    "height": 19,
+    "x1": 3949.6309012875536,
+    "y1": -11052,
+    "x2": 4075.0901287553643,
+    "y2": -11033
+  },
+  "points": [
+    {
+      "x": 3949.6309012875536,
+      "y": -11052
+    },
+    {
+      "x": 4075.0901287553643,
+      "y": -11052
+    },
+    {
+      "x": 4075.0901287553643,
+      "y": -11033
+    },
+    {
+      "x": 3949.6309012875536,
+      "y": -11033
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b8aaa3ac-b6e7-8089-8008-6d04aa06c1a3",
+  "frameId": "027aa980-7c8e-8028-8008-d6d25a000e84",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.3
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Ordner erstellen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.3
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 3949.6309012875536,
+      "y": -11032.5,
+      "width": 124.59375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 124.59375,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.3
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Ordner erstellen"
+    }
+  ],
+  "strokes": []
+}

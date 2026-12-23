@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec8705f90374",
+  "name": "Anne Wittorf-Kojima",
+  "type": "text",
+  "x": 23094,
+  "y": 592.9999999999986,
+  "width": 152,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": 23094,
+    "y": 592.9999999999986,
+    "width": 152,
+    "height": 19,
+    "x1": 23094,
+    "y1": 592.9999999999986,
+    "x2": 23246,
+    "y2": 611.9999999999986
+  },
+  "points": [
+    {
+      "x": 23094,
+      "y": 592.9999999999986
+    },
+    {
+      "x": 23246,
+      "y": 592.9999999999986
+    },
+    {
+      "x": 23246,
+      "y": 611.9999999999986
+    },
+    {
+      "x": 23094,
+      "y": 611.9999999999986
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec8705f9036c",
+  "frameId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "13",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Anne Wittorf-Kojima"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "13",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 23094,
+      "y": 609.4999999999986,
+      "width": 138.1484375,
+      "height": 18,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 138.1484375,
+      "y2": 16.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Anne Wittorf-Kojima"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

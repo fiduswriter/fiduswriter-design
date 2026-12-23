@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ef368c2b57be",
+  "name": "Kommentare",
+  "type": "text",
+  "x": -4942.999999999998,
+  "y": -17752,
+  "width": 181,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": -4942.999999999998,
+    "y": -17752,
+    "width": 181,
+    "height": 19,
+    "x1": -4942.999999999998,
+    "y1": -17752,
+    "x2": -4761.999999999998,
+    "y2": -17733
+  },
+  "points": [
+    {
+      "x": -4942.999999999998,
+      "y": -17752
+    },
+    {
+      "x": -4761.999999999998,
+      "y": -17752
+    },
+    {
+      "x": -4761.999999999998,
+      "y": -17733
+    },
+    {
+      "x": -4942.999999999998,
+      "y": -17733
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ef368c2b57bc",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Kommentare"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -4942.999999999998,
+      "y": -17732.5,
+      "width": 102.9921875,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 102.9921875,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Kommentare"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

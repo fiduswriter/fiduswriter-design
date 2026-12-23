@@ -1,0 +1,289 @@
+# Citation Box Neue Quelle registrieren Basisangaben
+
+- Board ID: `027aa980-7c8e-8028-8008-dd0b1dd5a78a`
+- Size: 1920×1375 px
+- Position on canvas: x=10741, y=-10168
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BIBLIOGRAFIE
+- Bibliografie durchsuchen
+- Neue Quelle registrieren
+- Neue Quelle registrieren
+- Bibliografie importieren
+- Kategorie bearbeiten
+- Alle Kategorien
+- Dokumententyp wählen
+- Zitierschlüssel
+- bonnand97
+- Basisangaben
+- Optionale Angaben
+- Kategorien
+- Dokumententyp
+- Veröffentlicht
+- Titel
+- Shortcode
+- Autor
+- schwarzenegger04
+- Titel der Publikation
+- A University of Arizona Web Exhibit
+- The Bisbee Deportation of 1917 ---
+- huntington04
+- 1997
+- Bonnard, Sheila
+- Anderes
+- bonnand97
+- Kategorie hinzufügen
+- Lorem Ipsum
+- Artikel
+- The Hispanic Challenge
+- huntington04
+- Frank, Andre Gunder
+- 1975
+- Development and
+- Underdevelopment in the New World: Smith and Marx vs. the Weberians
+- Artikel
+- Autor/en
+- 1975
+- Huntington, Samuel P.
+- frank75
+- Präfix verwendet
+- Präfix
+- Suffix
+- Vorname
+- Nachname
+- 1997
+- Sprache des Literaturverzeichniseintrages
+- Aus der Liste
+- Sprache
+- Abbrechen
+- Bestätigen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] The Bisbee Deportation of 1917 --- 
+A University of Arizona Web Exhibit
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Bibliografie durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anderes
+  - [text] Dokumententyp
+  - [text] 1997
+  - [text] 1975
+  - [text] Veröffentlicht
+  - [text] Titel
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+    - [group] Group
+      - [group] sort-down-solid-full
+        - [path] svg-path
+  - [rect] Rectangle
+  - [text] 1975
+  - [path] Rectangle
+  - [text] Artikel
+  - [rect] Rectangle
+  - [text] The Hispanic Challenge
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Artikel
+  - [text] Shortcode
+  - [text] bonnand97
+  - [text] huntington04
+  - [text] frank75
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Kategorie bearbeiten
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Neue Quelle registrieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [text] Bibliografie importieren
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [rect] Rectangle
+  - [text] BIBLIOGRAFIE
+  - [group] Group
+    - [text] Autor
+  - [group] Group
+    - [text] Bonnard, Sheila
+  - [group] Group
+    - [text] Frank, Andre Gunder
+  - [group] Group
+    - [text] Huntington, Samuel P.
+  - [text] Development and
+Underdevelopment in the New World: Smith and Marx vs. the Weberians
+
+  - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [group] Group
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [text] Neue Quelle registrieren
+              - [path] Rectangle
+              - [rect] Rectangle
+              - [text] Titel der Publikation
+              - [rect] Rectangle
+              - [text] 1997
+              - [text] Basisangaben
+              - [text] Optionale Angaben
+              - [text] Kategorien
+              - [rect] Rectangle
+            - [group] Group
+              - [rect] Rectangle
+              - [group] Group
+                - [rect] Rectangle
+                - [group] Group
+                  - [circle] Ellipse
+                  - [group] user-regular-full
+                    - [path] svg-path
+                - [rect] Rectangle
+                - [text] Vorname
+                - [rect] Rectangle
+                - [text] Präfix
+                - [rect] Rectangle
+                - [text] Suffix
+                - [text] Autor/en
+                - [text] Präfix verwendet
+                - [group] Group
+                  - [rect] Rectangle
+                  - [text] Nachname
+                - [rect] Rectangle
+            - [group] Group
+              - [group] Group
+                - [rect] Rectangle
+                - [group] Group
+                  - [rect] Rectangle
+                  - [circle] Ellipse
+                  - [rect] Rectangle
+                  - [text] Sprache
+                  - [text] Sprache des Literaturverzeichniseintrages
+              - [group] Group
+                - [group] Group
+                  - [group] Group
+                    - [rect] Rectangle
+                    - [text] Aus der Liste
+                - [path] Path
+          - [group] list-solid-full
+            - [path] svg-path
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [group] Group
+          - [text] Bestätigen
+        - [text] Abbrechen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [frame] Board
+          - [rect] Rectangle
+    - [path] Rectangle
+    - [text] bonnand97
+    - [text] huntington04
+    - [text] schwarzenegger04
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [text] Lorem Ipsum
+        - [rect] Rectangle
+    - [rect] Rectangle
+    - [text] Kategorie hinzufügen
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Dokumententyp wählen
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle
+        - [group] Group
+          - [rect] Rectangle
+          - [text] Zitierschlüssel
+          - [group] Group
+            - [group] Group
+              - [rect] Rectangle
+              - [rect] Rectangle

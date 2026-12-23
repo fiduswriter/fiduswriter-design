@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-d701b544f47e",
+  "name": "Dokumente durchsuchen",
+  "type": "text",
+  "x": 17426,
+  "y": -11655,
+  "width": 195,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 17426,
+    "y": -11655,
+    "width": 195,
+    "height": 14,
+    "x1": 17426,
+    "y1": -11655,
+    "x2": 17621,
+    "y2": -11641
+  },
+  "points": [
+    {
+      "x": 17426,
+      "y": -11655
+    },
+    {
+      "x": 17621,
+      "y": -11655
+    },
+    {
+      "x": 17621,
+      "y": -11641
+    },
+    {
+      "x": 17426,
+      "y": -11641
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-d701b544be8c",
+  "frameId": "027aa980-7c8e-8028-8008-d701b544be79",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-google-sans-flex",
+                "fontSize": "16",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#848383",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Google Sans Flex",
+                "text": "Dokumente durchsuchen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-google-sans-flex",
+            "key": "5glj",
+            "fontSize": "16",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#848383",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Google Sans Flex"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 17426,
+      "y": -11635.5,
+      "width": 182.28125,
+      "height": 20,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 182.28125,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#848383",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"Google Sans Flex\"",
+      "text": "Dokumente durchsuchen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

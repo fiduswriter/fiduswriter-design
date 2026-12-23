@@ -1,0 +1,310 @@
+{
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d658",
+  "name": "Sie k\u00f6nnen 2 Dokumente mit der kostenlosen Version ohne Probezeit schreiben.\nWenn Sie weitere Dokumente verfassen m\u00f6chten, k\u00f6nnen Sie Ihren Zahlungsplaweiter unten aktualisieren.\n",
+  "type": "text",
+  "x": 5610,
+  "y": -14756.627777777778,
+  "width": 660,
+  "height": 114.65925925925876,
+  "rotation": 0,
+  "selrect": {
+    "x": 5610,
+    "y": -14756.627777777778,
+    "width": 660,
+    "height": 114.65925925925876,
+    "x1": 5610,
+    "y1": -14756.627777777778,
+    "x2": 6270,
+    "y2": -14641.968518518519
+  },
+  "points": [
+    {
+      "x": 5610,
+      "y": -14756.627777777778
+    },
+    {
+      "x": 6270,
+      "y": -14756.627777777778
+    },
+    {
+      "x": 6270,
+      "y": -14641.968518518519
+    },
+    {
+      "x": 5610,
+      "y": -14641.968518518519
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "frameId": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Sie k\u00f6nnen 2 Dokumente mit der kostenlosen Version ohne Probezeit schreiben."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "textDirection": "ltr",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wenn Sie weitere Dokumente verfassen m\u00f6chten, k\u00f6nnen Sie Ihren Zahlungsplaweiter unten aktualisieren."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "9lb54",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          },
+          {
+            "lineHeight": "1.8",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.8",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-poppins",
+                "fontSize": "16",
+                "fontWeight": "300",
+                "fontVariantId": "300",
+                "textDecoration": "none",
+                "letterSpacing": "0.2",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": ""
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-poppins",
+            "key": "7nur1",
+            "fontSize": "16",
+            "fontWeight": "300",
+            "type": "paragraph",
+            "fontVariantId": "300",
+            "textDecoration": "none",
+            "letterSpacing": "0.2",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 5620.234375,
+      "y": -14731.127777777778,
+      "width": 639.5234375,
+      "height": 22.5,
+      "x1": 10.234375,
+      "y1": 3,
+      "x2": 649.7578125,
+      "y2": 25.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Sie k\u00f6nnen 2 Dokumente mit der kostenlosen Version ohne Probezeit schreiben."
+    },
+    {
+      "x": 5668.7265625,
+      "y": -14702.330902777778,
+      "width": 542.5390625,
+      "height": 22.5,
+      "x1": 58.7265625,
+      "y1": 31.796875,
+      "x2": 601.265625,
+      "y2": 54.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wenn Sie weitere Dokumente verfassen m\u00f6chten, k\u00f6nnen Sie Ihren "
+    },
+    {
+      "x": 5784.515625,
+      "y": -14673.534027777778,
+      "width": 310.9609375,
+      "height": 22.5,
+      "x1": 174.515625,
+      "y1": 60.59375,
+      "x2": 485.4765625,
+      "y2": 83.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Zahlungsplaweiter unten aktualisieren."
+    },
+    {
+      "x": 5937.703125,
+      "y": -14644.737152777778,
+      "width": 4.5859375,
+      "height": 22.5,
+      "x1": 327.703125,
+      "y1": 89.390625,
+      "x2": 332.2890625,
+      "y2": 111.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "300",
+      "textDecoration": "none",
+      "letterSpacing": "0.2px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "\u00a0"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

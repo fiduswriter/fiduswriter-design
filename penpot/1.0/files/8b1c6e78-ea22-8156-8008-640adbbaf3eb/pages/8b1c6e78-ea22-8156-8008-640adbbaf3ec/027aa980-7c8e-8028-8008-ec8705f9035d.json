@@ -1,0 +1,195 @@
+{
+  "id": "027aa980-7c8e-8028-8008-ec8705f9035d",
+  "name": "Stefan Dreibrodt, Stefan.Dreibrodt@rps.bwl.de, Landesamt Berlin",
+  "type": "text",
+  "x": 21773,
+  "y": 400,
+  "width": 498,
+  "height": 30,
+  "rotation": 0,
+  "selrect": {
+    "x": 21773,
+    "y": 400,
+    "width": 498,
+    "height": 30,
+    "x1": 21773,
+    "y1": 400,
+    "x2": 22271,
+    "y2": 430
+  },
+  "points": [
+    {
+      "x": 21773,
+      "y": 400
+    },
+    {
+      "x": 22271,
+      "y": 400
+    },
+    {
+      "x": 22271,
+      "y": 430
+    },
+    {
+      "x": 21773,
+      "y": 430
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "frameId": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#50c95f",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Stefan Dreibrodt, "
+              },
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#50c95f",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Stefan.Dreibrodt@rps.bwl.de, Landesamt Berlin"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#50c95f",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 21773,
+      "y": 422.5,
+      "width": 130.8203125,
+      "height": 21.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 130.8203125,
+      "y2": 22.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#50c95f",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Stefan Dreibrodt, "
+    },
+    {
+      "x": 21903.8203125,
+      "y": 422.5,
+      "width": 348.7421875,
+      "height": 21.5,
+      "x1": 130.8203125,
+      "y1": 1,
+      "x2": 479.5625,
+      "y2": 22.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#50c95f",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Stefan.Dreibrodt@rps.bwl.de, Landesamt Berlin"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

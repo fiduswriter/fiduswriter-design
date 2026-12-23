@@ -1,0 +1,222 @@
+{
+  "id": "a0814e76-29de-807c-8008-f5a4f3311a64",
+  "name": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von band-keramischen Fundpl\u00e4tzen im Oberen \u017ditavatal S\u00fcdwestslowakei",
+  "type": "text",
+  "x": -4724,
+  "y": -11117.000000000002,
+  "width": 268,
+  "height": 94,
+  "rotation": 0,
+  "selrect": {
+    "x": -4724,
+    "y": -11117.000000000002,
+    "width": 268,
+    "height": 94,
+    "x1": -4724,
+    "y1": -11117.000000000002,
+    "x2": -4456,
+    "y2": -11023.000000000002
+  },
+  "points": [
+    {
+      "x": -4724,
+      "y": -11117.000000000002
+    },
+    {
+      "x": -4456,
+      "y": -11117.000000000002
+    },
+    {
+      "x": -4456,
+      "y": -11023.000000000002
+    },
+    {
+      "x": -4724,
+      "y": -11023.000000000002
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a0814e76-29de-807c-8008-f5a4f3311a2d",
+  "frameId": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.6",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.6",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von band-keramischen Fundpl\u00e4tzen im Oberen \u017ditavatal S\u00fcdwestslowakei"
+              }
+            ],
+            "textTransform": "none",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": -4724,
+      "y": -11096.500000000002,
+      "width": 243.6328125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 243.6328125,
+      "y2": 20.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Wieviel fehlt? Das Absch\u00e4tzen von "
+    },
+    {
+      "x": -4724,
+      "y": -11074.101562500002,
+      "width": 215.421875,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 23.3984375,
+      "x2": 215.421875,
+      "y2": 42.8984375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Erosion am Beispiel von band-"
+    },
+    {
+      "x": -4724,
+      "y": -11051.703125000002,
+      "width": 264.28125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 45.796875,
+      "x2": 264.28125,
+      "y2": 65.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "keramischen Fundpl\u00e4tzen im Oberen "
+    },
+    {
+      "x": -4724,
+      "y": -11029.304687500002,
+      "width": 186.9453125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 68.1953125,
+      "x2": 186.9453125,
+      "y2": 87.6953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "\u017ditavatal S\u00fcdwestslowakei"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

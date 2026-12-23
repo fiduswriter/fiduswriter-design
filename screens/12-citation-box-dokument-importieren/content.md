@@ -1,0 +1,203 @@
+# Citation Box Dokument importieren
+
+- Board ID: `027aa980-7c8e-8028-8008-d6f95a9df13f`
+- Size: 1920×1080 px
+- Position on canvas: x=6816, y=-11696
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- DOKUMENTE
+- Dokumente durchsuchen
+- Dokument importieren
+- Neuen Ordner anlegen
+- Neues Dokument erstellen
+- Dokument importieren
+- Titel
+- Besitzer
+- Erstellt
+- Letzte Änderungen
+- Dokumententyp
+- Neuer Ordner
+- Datei wählen
+- 27.04.2026
+- 27.04.2026
+- Mein erstes Dokument
+- Standard Article
+- Anne Wittorf-Kojima
+- 08:48
+- 08:48
+- Unterstützte Formate:
+- 27.04.2026
+- 27.04.2026
+- Anne Malou
+- Wittorf-Kojima
+- Standard Article
+- Mein erstes Dokument
+- FIDUS, Pandoc JSON (json), ODT (odt), DOCX (docx),
+- Zip Dateien (in einem dieser Formate), Bilder, Bibtex Datei
+- 08:48
+- 08:48
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- Johannes Wilm
+- JNA Article
+- 08:48
+- 08:48
+- Importieren
+- Abbrechen
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [text] DOKUMENTE
+  - [group] icon
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neues Dokument erstellen
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neuen Ordner anlegen
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [text] Dokument importieren
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [frame] Board
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Dokumente durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anne Wittorf-Kojima
+  - [text] Besitzer
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] sort-down-solid-full
+    - [path] svg-path
+  - [text] Titel
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [group] Group
+    - [group] sort-down-solid-full
+      - [path] svg-path
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Anne Malou
+Wittorf-Kojima
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Johannes Wilm
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [text] Dokumententyp
+  - [text] Standard Article
+  - [text] Standard Article
+  - [text] JNA Article
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [rect] Rectangle
+  - [text] Neuer Ordner
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Unterstützte Formate:
+        - [text] Dokument importieren
+        - [text] FIDUS, Pandoc JSON (json), ODT (odt), DOCX (docx), 
+Zip Dateien (in einem dieser Formate), Bilder, Bibtex Datei
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Datei wählen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+      - [group] Group
+        - [text] Importieren
+      - [text] Abbrechen

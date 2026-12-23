@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd4bf217ff11",
+  "name": "Besitzer",
+  "type": "text",
+  "x": 8051,
+  "y": -5579,
+  "width": 54,
+  "height": 11,
+  "rotation": 0,
+  "selrect": {
+    "x": 8051,
+    "y": -5579,
+    "width": 54,
+    "height": 11,
+    "x1": 8051,
+    "y1": -5579,
+    "x2": 8105,
+    "y2": -5568
+  },
+  "points": [
+    {
+      "x": 8051,
+      "y": -5579
+    },
+    {
+      "x": 8105,
+      "y": -5579
+    },
+    {
+      "x": 8105,
+      "y": -5568
+    },
+    {
+      "x": 8051,
+      "y": -5568
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd4bf217fefe",
+  "frameId": "027aa980-7c8e-8028-8008-dd4bf217fecc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Besitzer"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 8051,
+      "y": -5561,
+      "width": 53.3828125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 53.3828125,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Besitzer"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

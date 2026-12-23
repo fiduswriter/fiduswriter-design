@@ -1,0 +1,123 @@
+# Bilder Liste
+
+- Board ID: `027aa980-7c8e-8028-8008-e36da334bd73`
+- Size: 1920×1080 px
+- Position on canvas: x=901, y=-7806
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- BILDER
+- Alle Kategorien
+- Kategorie bearbeiten
+- Neues Bild hochladen
+- Bilder durchsuchen
+- Hinzugefügt
+- Datei
+- Größe (px)
+- Fiduskopf
+- JPG
+- 13.01.2026
+- 1488 x 1984
+- PNG
+- Wald
+- 13.01.2026
+- 1488 x 1984
+
+## Element tree (names)
+
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [circle] Ellipse
+        - [circle] Ellipse
+        - [circle] Ellipse
+    - [group] icon
+    - [group] Group
+      - [group] Group
+        - [circle] Ellipse
+        - [text] A
+    - [rect] 3d_polygon_fuchs_freundlich
+    - [group] Group
+      - [rect] Rectangle
+      - [group] comment-regular-full
+        - [path] svg-path
+    - [text] BILDER
+  - [group] Group
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [text] Größe (px)
+    - [text] Datei
+    - [group] Group
+      - [text] Hinzugefügt
+    - [group] trash-solid-full
+      - [path] svg-path
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Kategorie bearbeiten
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+        - [text] Neues Bild hochladen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [text] Alle Kategorien
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+    - [group] Group
+      - [path] Rectangle
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [rect] Rectangle
+  - [text] Fiduskopf
+JPG
+  - [text] Wald
+PNG
+  - [text] 1488 x 1984 
+  - [text] 1488 x 1984 
+  - [text] 13.01.2026
+  - [text] 13.01.2026
+  - [group] Group
+    - [rect] Rectangle
+    - [rect] 3d_polygon_fuchs_freundlich
+  - [rect] Wald
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [group] sistrix-brands-solid-full
+        - [path] svg-path
+    - [text] Bilder durchsuchen
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path

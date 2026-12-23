@@ -1,0 +1,171 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd66ddb6d262",
+  "name": "Quelle: Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im oberen Zitabatal S\u00fcdwestslowakei",
+  "type": "text",
+  "x": 9458,
+  "y": -5059,
+  "width": 486,
+  "height": 40,
+  "rotation": 0,
+  "selrect": {
+    "x": 9458,
+    "y": -5059,
+    "width": 486,
+    "height": 40,
+    "x1": 9458,
+    "y1": -5059,
+    "x2": 9944,
+    "y2": -5019
+  },
+  "points": [
+    {
+      "x": 9458,
+      "y": -5059
+    },
+    {
+      "x": 9944,
+      "y": -5059
+    },
+    {
+      "x": 9944,
+      "y": -5019
+    },
+    {
+      "x": 9458,
+      "y": -5019
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "frameId": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "flipX": null,
+  "flipY": null,
+  "lastResizeDirection": "horizontal",
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Quelle: Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von bandkeramischen Fundpl\u00e4tzen im oberen Zitabatal S\u00fcdwestslowakei"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "6cs2g",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "positionData": [
+    {
+      "x": 9458,
+      "y": -5039.5,
+      "width": 459.359375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 0,
+      "x2": 459.359375,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Quelle: Wieviel fehlt? Das Absch\u00e4tzen von Erosion am Beispiel von "
+    },
+    {
+      "x": 9458,
+      "y": -5019.90625,
+      "width": 482.34375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": 19.59375,
+      "x2": 482.34375,
+      "y2": 39.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "bandkeramischen Fundpl\u00e4tzen im oberen Zitabatal S\u00fcdwestslowakei"
+    }
+  ],
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec"
+}

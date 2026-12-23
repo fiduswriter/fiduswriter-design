@@ -1,0 +1,166 @@
+# Dokumente Navigation Alternative
+
+- Board ID: `a0814e76-29de-807c-8008-f5a4f330d6d1`
+- Size: 1920×1080 px
+- Position on canvas: x=-5077, y=-11746
+
+## Visible text (reading order, top-to-bottom)
+
+- A
+- DOKUMENTE
+- Dokumente durchsuchen
+- Dokument importieren
+- Neuen Ordner anlegen
+- Neues Dokument erstellen
+- Besitzer
+- Erstellt
+- Letzte Änderungen
+- Titel
+- Dokumententyp
+- 27.04.2026
+- 27.04.2026
+- Standard Article
+- Anne Wittorf-Kojima
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Anne Malou
+- Wittorf-Kojima
+- 27.04.2026
+- 27.04.2026
+- Standard Article
+- Mein erstes Dokument
+- 08:48
+- 08:48
+- Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+- 27.04.2026
+- 27.04.2026
+- Johannes Wilm
+- JNA Article
+- 08:48
+- 08:48
+
+## Element tree (names)
+
+  - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [group] Group
+      - [circle] Ellipse
+      - [circle] Ellipse
+      - [circle] Ellipse
+  - [group] icon
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Neuen Ordner anlegen
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+    - [text] Dokument importieren
+  - [group] Group
+    - [group] Group
+      - [circle] Ellipse
+      - [text] A
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [path] Rectangle
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [rect] Rectangle
+    - [text] Dokumente durchsuchen
+    - [group] sistrix-brands-solid-full
+      - [path] svg-path
+  - [text] Anne Wittorf-Kojima
+  - [text] Besitzer
+  - [group] Group
+    - [text] 27.04.2026
+    - [text] 08:48
+    - [text] 08:48
+    - [text] Erstellt
+  - [text] 27.04.2026
+  - [text] Letzte Änderungen
+  - [text] Titel
+  - [rect] Rectangle
+  - [text] Mein erstes Dokument
+  - [rect] Rectangle
+  - [path] Rectangle
+  - [text] Anne Malou
+Wittorf-Kojima
+  - [group] Group
+    - [group] Group
+      - [text] 27.04.2026
+      - [text] 08:48
+      - [text] 08:48
+    - [text] 27.04.2026
+  - [group] Group
+    - [text] Wieviel fehlt? Das Abschätzen von Erosion am Beispiel von band-keramischen Fundplätzen im Oberen Žitavatal Südwestslowakei
+    - [rect] Rectangle
+    - [path] Rectangle
+    - [text] Johannes Wilm
+    - [group] Group
+      - [group] Group
+        - [text] 27.04.2026
+        - [text] 08:48
+        - [text] 08:48
+      - [text] 27.04.2026
+  - [text] Dokumententyp
+  - [text] Standard Article
+  - [text] Standard Article
+  - [text] JNA Article
+  - [rect] 3d_polygon_fuchs_freundlich
+  - [group] Group
+    - [rect] Rectangle
+    - [group] comment-regular-full
+      - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [circle] Ellipse
+    - [circle] Ellipse
+    - [circle] Ellipse
+  - [group] trash-solid-full
+    - [path] svg-path
+  - [group] clock-rotate-left-solid-full
+    - [path] svg-path
+  - [group] Group
+    - [group] Group
+      - [rect] Rectangle
+      - [text] Neues Dokument erstellen
+    - [group] Group
+      - [group] Group
+        - [rect] Rectangle
+        - [rect] Rectangle
+  - [group] Group
+    - [rect] Rectangle
+    - [frame] Board
+    - [group] Group
+      - [rect] Rectangle
+      - [group] Group
+        - [group] Group
+          - [rect] Rectangle
+          - [rect] Rectangle
+  - [text] DOKUMENTE
+  - [group] arrow-up-short-wide-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path
+  - [group] arrow-right-arrow-left-solid-full
+    - [path] svg-path

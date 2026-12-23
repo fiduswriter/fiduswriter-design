@@ -1,0 +1,578 @@
+[
+ {
+  "n": 1,
+  "slug": "01-login",
+  "name": "Login",
+  "id": "b8aaa3ac-b6e7-8089-8008-69351bed1bae",
+  "w": 1920,
+  "h": 1080,
+  "texts": 14
+ },
+ {
+  "n": 2,
+  "slug": "02-login",
+  "name": "Login",
+  "id": "b8aaa3ac-b6e7-8089-8008-6955a5e02df3",
+  "w": 1920,
+  "h": 1080,
+  "texts": 13
+ },
+ {
+  "n": 3,
+  "slug": "03-preise",
+  "name": "Preise",
+  "id": "2befcaef-ecef-80d1-8008-cefbdc87d64e",
+  "w": 1920,
+  "h": 1346,
+  "texts": 26
+ },
+ {
+  "n": 4,
+  "slug": "04-technischer-support",
+  "name": "Technischer Support",
+  "id": "027aa980-7c8e-8028-8008-e789d21cd433",
+  "w": 1920,
+  "h": 1346,
+  "texts": 31
+ },
+ {
+  "n": 5,
+  "slug": "05-dokumente-navigation-alternative",
+  "name": "Dokumente Navigation Alternative",
+  "id": "a0814e76-29de-807c-8008-f5a4f330d6d1",
+  "w": 1920,
+  "h": 1080,
+  "texts": 33
+ },
+ {
+  "n": 6,
+  "slug": "06-dokumentenuebersicht-mobile",
+  "name": "Dokumentenübersicht Mobile",
+  "id": "2befcaef-ecef-80d1-8008-cf2df60ad897",
+  "w": 375,
+  "h": 994,
+  "texts": 16
+ },
+ {
+  "n": 7,
+  "slug": "07-editor-mobile-burger-menue-auf",
+  "name": "Editor Mobile Burger Menü Auf",
+  "id": "027aa980-7c8e-8028-8008-e37716fc4b30",
+  "w": 375,
+  "h": 506,
+  "texts": 10
+ },
+ {
+  "n": 8,
+  "slug": "08-dokumentenuebersicht-mobile",
+  "name": "Dokumentenübersicht Mobile",
+  "id": "027aa980-7c8e-8028-8008-e37a6564e9d9",
+  "w": 375,
+  "h": 994,
+  "texts": 24
+ },
+ {
+  "n": 9,
+  "slug": "09-dokumente",
+  "name": "Dokumente",
+  "id": "027aa980-7c8e-8028-8008-d6d53feae4b1",
+  "w": 1920,
+  "h": 1080,
+  "texts": 33
+ },
+ {
+  "n": 10,
+  "slug": "10-citation-box-neuer-ordner-default",
+  "name": "Citation Box Neuer Ordner Default",
+  "id": "027aa980-7c8e-8028-8008-d6d25a000e84",
+  "w": 1920,
+  "h": 1080,
+  "texts": 37
+ },
+ {
+  "n": 11,
+  "slug": "11-citation-box-neuer-ordner-eingabe",
+  "name": "Citation Box Neuer Ordner Eingabe",
+  "id": "027aa980-7c8e-8028-8008-d6d2ffd862de",
+  "w": 1920,
+  "h": 1080,
+  "texts": 38
+ },
+ {
+  "n": 12,
+  "slug": "12-citation-box-dokument-importieren",
+  "name": "Citation Box Dokument importieren",
+  "id": "027aa980-7c8e-8028-8008-d6f95a9df13f",
+  "w": 1920,
+  "h": 1080,
+  "texts": 41
+ },
+ {
+  "n": 13,
+  "slug": "13-dokumente",
+  "name": "Dokumente",
+  "id": "027aa980-7c8e-8028-8008-d6fa1d393dcc",
+  "w": 1920,
+  "h": 1080,
+  "texts": 36
+ },
+ {
+  "n": 14,
+  "slug": "14-citation-box-auswahl-bearbeiten",
+  "name": "Citation Box Auswahl bearbeiten",
+  "id": "027aa980-7c8e-8028-8008-d6fc5a5760bc",
+  "w": 1920,
+  "h": 1080,
+  "texts": 58
+ },
+ {
+  "n": 15,
+  "slug": "15-citation-box-ausgewaehltes-dokument-verschieben",
+  "name": "Citation Box Ausgewähltes Dokument verschieben",
+  "id": "027aa980-7c8e-8028-8008-d6fddcaacf4f",
+  "w": 1920,
+  "h": 1080,
+  "texts": 37
+ },
+ {
+  "n": 16,
+  "slug": "16-citation-box-dokumenten-settings",
+  "name": "Citation Box Dokumenten Settings",
+  "id": "027aa980-7c8e-8028-8008-d700370c42a1",
+  "w": 1920,
+  "h": 1239,
+  "texts": 41
+ },
+ {
+  "n": 17,
+  "slug": "17-citation-box-dokumenten-settings",
+  "name": "Citation Box Dokumenten Settings",
+  "id": "027aa980-7c8e-8028-8008-d701b544be79",
+  "w": 1920,
+  "h": 1239,
+  "texts": 51
+ },
+ {
+  "n": 18,
+  "slug": "18-bibliografie",
+  "name": "Bibliografie",
+  "id": "027aa980-7c8e-8028-8008-d7dbc1c55447",
+  "w": 1920,
+  "h": 1080,
+  "texts": 29
+ },
+ {
+  "n": 19,
+  "slug": "19-burger-menue-offen",
+  "name": "Burger Menü offen",
+  "id": "027aa980-7c8e-8028-8008-d7d8d9473f77",
+  "w": 1920,
+  "h": 1080,
+  "texts": 35
+ },
+ {
+  "n": 20,
+  "slug": "20-citation-box-kategorie-bearbeiten",
+  "name": "Citation Box Kategorie bearbeiten",
+  "id": "027aa980-7c8e-8028-8008-d80f8b46b176",
+  "w": 1920,
+  "h": 1080,
+  "texts": 33
+ },
+ {
+  "n": 21,
+  "slug": "21-citation-box-kategorie-bearbeiten",
+  "name": "Citation Box Kategorie bearbeiten",
+  "id": "027aa980-7c8e-8028-8008-d8100862a837",
+  "w": 1920,
+  "h": 1080,
+  "texts": 34
+ },
+ {
+  "n": 22,
+  "slug": "22-citation-box-neue-quelle-registrieren-basisangaben",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-d8114d988cf1",
+  "w": 1920,
+  "h": 1375,
+  "texts": 50
+ },
+ {
+  "n": 23,
+  "slug": "23-citation-box-neue-quelle-registrieren-basisangaben",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-dd0b1dd5a78a",
+  "w": 1920,
+  "h": 1375,
+  "texts": 53
+ },
+ {
+  "n": 24,
+  "slug": "24-citation-box-neue-quelle-registrieren-basisangaben",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-dd0dd5d61e8f",
+  "w": 1920,
+  "h": 2750.999999999999,
+  "texts": 80
+ },
+ {
+  "n": 25,
+  "slug": "25-citation-box-neue-quelle-registrieren-basisangaben",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-dd2149c621e0",
+  "w": 1920,
+  "h": 1375,
+  "texts": 38
+ },
+ {
+  "n": 26,
+  "slug": "26-citation-box-neue-quelle-registrieren-basisangaben",
+  "name": "Citation Box Neue Quelle registrieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-dd21f9cda9c0",
+  "w": 1920,
+  "h": 1375,
+  "texts": 39
+ },
+ {
+  "n": 27,
+  "slug": "27-bilder-liste",
+  "name": "Bilder Liste",
+  "id": "027aa980-7c8e-8028-8008-e36da334bd73",
+  "w": 1920,
+  "h": 1080,
+  "texts": 17
+ },
+ {
+  "n": 28,
+  "slug": "28-bilder-raster-layout",
+  "name": "Bilder Raster Layout",
+  "id": "027aa980-7c8e-8028-8008-e37216f0c09d",
+  "w": 1920,
+  "h": 1080,
+  "texts": 13
+ },
+ {
+  "n": 29,
+  "slug": "29-bilder-neues-bild-hochladen",
+  "name": "Bilder Neues Bild hochladen",
+  "id": "027aa980-7c8e-8028-8008-e37363464ff9",
+  "w": 1920,
+  "h": 1080,
+  "texts": 22
+ },
+ {
+  "n": 30,
+  "slug": "30-bilder-neues-bild-hochladen-bearbeiten",
+  "name": "Bilder Neues Bild hochladen, bearbeiten",
+  "id": "027aa980-7c8e-8028-8008-e373fafed828",
+  "w": 1920,
+  "h": 1080,
+  "texts": 26
+ },
+ {
+  "n": 31,
+  "slug": "31-buecher",
+  "name": "Bücher",
+  "id": "ec83fd9f-8273-8018-8008-c0f9b26421b6",
+  "w": 1920,
+  "h": 1080,
+  "texts": 29
+ },
+ {
+  "n": 32,
+  "slug": "32-buecher",
+  "name": "Bücher",
+  "id": "027aa980-7c8e-8028-8008-dd3db72ae7ff",
+  "w": 1920,
+  "h": 1356,
+  "texts": 53
+ },
+ {
+  "n": 33,
+  "slug": "33-buecher-neues-buch-erstellen-default",
+  "name": "Bücher Neues Buch erstellen Default",
+  "id": "027aa980-7c8e-8028-8008-dd433505135d",
+  "w": 1920,
+  "h": 1356,
+  "texts": 42
+ },
+ {
+  "n": 34,
+  "slug": "34-buecher-neues-buch-erstellen-default",
+  "name": "Bücher Neues Buch erstellen Default",
+  "id": "027aa980-7c8e-8028-8008-dd4bf217fecc",
+  "w": 1920,
+  "h": 1356,
+  "texts": 44
+ },
+ {
+  "n": 35,
+  "slug": "35-buecher",
+  "name": "Bücher",
+  "id": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "w": 1920,
+  "h": 1356,
+  "texts": 48
+ },
+ {
+  "n": 36,
+  "slug": "36-profil-konfigurieren-basisangaben-2-faktor-authenthizifierung-deaktiviert",
+  "name": "Profil konfigurieren Basisangaben, 2 Faktor Authenthizifierung Deaktiviert",
+  "id": "027aa980-7c8e-8028-8008-e3b4262e919a",
+  "w": 1920,
+  "h": 1351.9999999999995,
+  "texts": 19
+ },
+ {
+  "n": 37,
+  "slug": "37-profil-konfigurieren-basisangaben-2-faktor-authenthizifierung-aktiviert",
+  "name": "Profil konfigurieren Basisangaben, 2 Faktor Authenthizifierung Aktiviert",
+  "id": "027aa980-7c8e-8028-8008-e3d59edf9b47",
+  "w": 1920,
+  "h": 1351.9999999999995,
+  "texts": 19
+ },
+ {
+  "n": 38,
+  "slug": "38-profil-konfigurieren-profibild",
+  "name": "Profil konfigurieren Profibild",
+  "id": "027aa980-7c8e-8028-8008-e3d7408c0dcc",
+  "w": 1920,
+  "h": 1351.9999999999995,
+  "texts": 14
+ },
+ {
+  "n": 39,
+  "slug": "39-profil-konfigurieren-profibild",
+  "name": "Profil konfigurieren Profibild",
+  "id": "027aa980-7c8e-8028-8008-e40f8dffac8f",
+  "w": 1920,
+  "h": 1351.9999999999995,
+  "texts": 7
+ },
+ {
+  "n": 40,
+  "slug": "40-profil-konfigurieren-profibild",
+  "name": "Profil konfigurieren Profibild",
+  "id": "027aa980-7c8e-8028-8008-e41052cc5512",
+  "w": 1920,
+  "h": 1351.9999999999995,
+  "texts": 6
+ },
+ {
+  "n": 41,
+  "slug": "41-editor-mobile",
+  "name": "Editor Mobile",
+  "id": "027aa980-7c8e-8028-8008-d44a85b9ddbe",
+  "w": 375,
+  "h": 1251.000000000001,
+  "texts": 4
+ },
+ {
+  "n": 42,
+  "slug": "42-editor-mobile",
+  "name": "Editor Mobile",
+  "id": "027aa980-7c8e-8028-8008-d48ab270a37f",
+  "w": 375,
+  "h": 1250.9999999999995,
+  "texts": 0
+ },
+ {
+  "n": 43,
+  "slug": "43-editor-mobile-burger-menue-auf",
+  "name": "Editor Mobile Burger Menü Auf",
+  "id": "027aa980-7c8e-8028-8008-d44b357f04a2",
+  "w": 375,
+  "h": 506,
+  "texts": 8
+ },
+ {
+  "n": 44,
+  "slug": "44-editor-mobile-dokumentennavigator-offen",
+  "name": "Editor Mobile Dokumentennavigator offen",
+  "id": "027aa980-7c8e-8028-8008-d3f9ac6defbd",
+  "w": 375,
+  "h": 1272.9999999999995,
+  "texts": 15
+ },
+ {
+  "n": 45,
+  "slug": "45-editor-mobile-dokumentennavigator-offen",
+  "name": "Editor Mobile Dokumentennavigator offen",
+  "id": "027aa980-7c8e-8028-8008-d96d74c83c20",
+  "w": 375,
+  "h": 1272.9999999999995,
+  "texts": 4
+ },
+ {
+  "n": 46,
+  "slug": "46-editor",
+  "name": "Editor",
+  "id": "027aa980-7c8e-8028-8008-d4496df57532",
+  "w": 1920,
+  "h": 1481.0000000000005,
+  "texts": 10
+ },
+ {
+  "n": 47,
+  "slug": "47-editor-ordner-default",
+  "name": "Editor Ordner Default",
+  "id": "027aa980-7c8e-8028-8008-d6a460df68ec",
+  "w": 1920,
+  "h": 1481.0000000000005,
+  "texts": 9
+ },
+ {
+  "n": 48,
+  "slug": "48-editor-header-klein",
+  "name": "Editor HEADER klein",
+  "id": "027aa980-7c8e-8028-8008-d2dc8e61b481",
+  "w": 1920,
+  "h": 1482,
+  "texts": 7
+ },
+ {
+  "n": 49,
+  "slug": "49-editor-dokumentennavigator-ebene-1",
+  "name": "Editor Dokumentennavigator Ebene 1",
+  "id": "027aa980-7c8e-8028-8008-d2edaa745013",
+  "w": 1920,
+  "h": 1478,
+  "texts": 18
+ },
+ {
+  "n": 50,
+  "slug": "50-editor-kommentare-1",
+  "name": "Editor Kommentare 1",
+  "id": "027aa980-7c8e-8028-8008-d2fdf17cb796",
+  "w": 1920,
+  "h": 1478,
+  "texts": 16
+ },
+ {
+  "n": 51,
+  "slug": "51-editor-kommentare-und-infobox",
+  "name": "Editor Kommentare und Infobox",
+  "id": "027aa980-7c8e-8028-8008-d305e2a80a0f",
+  "w": 1920,
+  "h": 1941,
+  "texts": 22
+ },
+ {
+  "n": 52,
+  "slug": "52-dokumentenstil-1-der-zeitlose-klassiker-cormorand-garamond-eb-garamond",
+  "name": "Dokumentenstil 1: DER ZEITLOSE KLASSIKER: Cormorand Garamond / EB Garamond",
+  "id": "027aa980-7c8e-8028-8008-ec7379971959",
+  "w": 1920,
+  "h": 1941,
+  "texts": 33
+ },
+ {
+  "n": 53,
+  "slug": "53-dokumentenstil-2-der-moderne-standard-montserrat-merriweather",
+  "name": "Dokumentenstil 2: DER MODERNE STANDARD: Montserrat / Merriweather",
+  "id": "027aa980-7c8e-8028-8008-ec810f5dce56",
+  "w": 1920,
+  "h": 1941,
+  "texts": 33
+ },
+ {
+  "n": 54,
+  "slug": "54-dokumentenstil-3-das-literarische-statement-playfair-display-judson",
+  "name": "Dokumentenstil 3: DAS LITERARISCHE STATEMENT: Playfair Display / Judson",
+  "id": "027aa980-7c8e-8028-8008-ec83e1869356",
+  "w": 1920,
+  "h": 1941,
+  "texts": 30
+ },
+ {
+  "n": 55,
+  "slug": "55-dokumentenstil-4-das-cleane-non-fiction-layout-inter-lato",
+  "name": "Dokumentenstil 4: DAS CLEANE NON FICTION LAYOUT: Inter / Lato",
+  "id": "027aa980-7c8e-8028-8008-ec8705f90349",
+  "w": 1920,
+  "h": 1941,
+  "texts": 34
+ },
+ {
+  "n": 56,
+  "slug": "56-editor-mobile-burger-menue-auf-ebene-2",
+  "name": "Editor Mobile Burger Menü Auf Ebene 2",
+  "id": "027aa980-7c8e-8028-8008-da83d7c973ce",
+  "w": 375,
+  "h": 900.0000000000002,
+  "texts": 14
+ },
+ {
+  "n": 57,
+  "slug": "57-editor-ordner-auswaehlen",
+  "name": "Editor Ordner auswählen",
+  "id": "027aa980-7c8e-8028-8008-d974d47664a8",
+  "w": 1920,
+  "h": 1088,
+  "texts": 25
+ },
+ {
+  "n": 58,
+  "slug": "58-editor-header-klein-navi-auf",
+  "name": "Editor HEADER klein Navi Auf",
+  "id": "027aa980-7c8e-8028-8008-d6a636f3bc23",
+  "w": 1920,
+  "h": 1482,
+  "texts": 30
+ },
+ {
+  "n": 59,
+  "slug": "59-editor-dokumentennavigator-ebene-2",
+  "name": "Editor Dokumentennavigator Ebene 2",
+  "id": "027aa980-7c8e-8028-8008-d6aa2ba26f65",
+  "w": 1920,
+  "h": 1478,
+  "texts": 24
+ },
+ {
+  "n": 60,
+  "slug": "60-vorlagen-liste",
+  "name": "Vorlagen Liste",
+  "id": "027aa980-7c8e-8028-8008-e6041fada39e",
+  "w": 1920,
+  "h": 1080,
+  "texts": 17
+ },
+ {
+  "n": 61,
+  "slug": "61-vorlage-editieren-basisangaben",
+  "name": "Vorlage editieren Basisangaben",
+  "id": "027aa980-7c8e-8028-8008-e6063861e11e",
+  "w": 1919.743770278183,
+  "h": 1277.1657996204294,
+  "texts": 31
+ },
+ {
+  "n": 62,
+  "slug": "62-vorlage-editieren-dokumentenstruktur",
+  "name": "Vorlage editieren Dokumentenstruktur",
+  "id": "027aa980-7c8e-8028-8008-e61ceb2c1751",
+  "w": 1919.7437751135876,
+  "h": 1653.214604261032,
+  "texts": 43
+ },
+ {
+  "n": 63,
+  "slug": "63-vorlage-editieren-dokumentenstruktur-2",
+  "name": "Vorlage editieren Dokumentenstruktur 2",
+  "id": "027aa980-7c8e-8028-8008-e62af14b9e2a",
+  "w": 1919.743782754238,
+  "h": 2115.274574511659,
+  "texts": 58
+ },
+ {
+  "n": 64,
+  "slug": "64-vorlagen-editieren-rahmen-wert",
+  "name": "Vorlagen editieren Rahmen / Wert",
+  "id": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "w": 1919.7437824767349,
+  "h": 2100.2726273956214,
+  "texts": 88
+ }
+]

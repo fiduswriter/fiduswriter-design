@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e75f62fb8ff2",
+  "name": "Benutzerdefinierter Bibliografie Header",
+  "type": "text",
+  "x": 9393.415872609348,
+  "y": 5935.560151909681,
+  "width": 287.99673360722954,
+  "height": 19.029054475156954,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 9393.415872609348,
+    "y": 5935.560151909681,
+    "width": 287.99673360722954,
+    "height": 19.029054475156954,
+    "x1": 9393.415872609348,
+    "y1": 5935.560151909681,
+    "x2": 9681.412606216578,
+    "y2": 5954.589206384838
+  },
+  "points": [
+    {
+      "x": 9393.414239412965,
+      "y": 5935.574679147259
+    },
+    {
+      "x": 9681.410971554646,
+      "y": 5935.545624952696
+    },
+    {
+      "x": 9681.414239412961,
+      "y": 5954.574679147259
+    },
+    {
+      "x": 9393.41750727128,
+      "y": 5954.603733341822
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e75f62fb8fef",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Benutzerdefinierter Bibliografie Header"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9393.415872609348,
+      "y": 5953.560151909681,
+      "width": 272.3984375,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 272.3984375,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Benutzerdefinierter Bibliografie Header"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-dd49f5295dbd",
+  "name": "Bibliografie durchsuchen",
+  "type": "text",
+  "x": 9615.000000000002,
+  "y": -5921,
+  "width": 195,
+  "height": 14,
+  "rotation": 0,
+  "selrect": {
+    "x": 9615.000000000002,
+    "y": -5921,
+    "width": 195,
+    "height": 14,
+    "x1": 9615.000000000002,
+    "y1": -5921,
+    "x2": 9810.000000000002,
+    "y2": -5907
+  },
+  "points": [
+    {
+      "x": 9615.000000000002,
+      "y": -5921
+    },
+    {
+      "x": 9810.000000000002,
+      "y": -5921
+    },
+    {
+      "x": 9810.000000000002,
+      "y": -5907
+    },
+    {
+      "x": 9615.000000000002,
+      "y": -5907
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-dd49f5295daf",
+  "frameId": "027aa980-7c8e-8028-8008-dd49f5295d97",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-dm-sans",
+                "fontSize": "16",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#848383",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "DM Sans",
+                "text": "Bibliografie durchsuchen"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-dm-sans",
+            "key": "5glj",
+            "fontSize": "16",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#848383",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "DM Sans"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9615.000000000002,
+      "y": -5901,
+      "width": 182.9609375,
+      "height": 21,
+      "x1": 0,
+      "y1": -1,
+      "x2": 182.9609375,
+      "y2": 20,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#848383",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "\"DM Sans\"",
+      "text": "Bibliografie durchsuchen"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

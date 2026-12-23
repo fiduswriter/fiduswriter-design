@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e7427c33041f",
+  "name": "Zuverl\u00e4ssige Papierformate",
+  "type": "text",
+  "x": 9393.965761082027,
+  "y": 5676.900148991539,
+  "width": 221.9964194580425,
+  "height": 22.023648650264477,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 9393.965761082027,
+    "y": 5676.900148991539,
+    "width": 221.9964194580425,
+    "height": 22.023648650264477,
+    "x1": 9393.965761082027,
+    "y1": 5676.900148991539,
+    "x2": 9615.96218054007,
+    "y2": 5698.9237976418035
+  },
+  "points": [
+    {
+      "x": 9393.963970811048,
+      "y": 5676.911973316672
+    },
+    {
+      "x": 9615.96038900951,
+      "y": 5676.8883249576675
+    },
+    {
+      "x": 9615.963970811048,
+      "y": 5698.911973316672
+    },
+    {
+      "x": 9393.967552612581,
+      "y": 5698.935621675674
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e7427c33041c",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "15",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0.3",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 0.5
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Zuverl\u00e4ssige Papierformate"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "15",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0.3",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 0.5
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9393.965761082027,
+      "y": 5696.400148991539,
+      "width": 213.484375,
+      "height": 21.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 213.484375,
+      "y2": 19.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.3px",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 0.5
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Zuverl\u00e4ssige Papierformate"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

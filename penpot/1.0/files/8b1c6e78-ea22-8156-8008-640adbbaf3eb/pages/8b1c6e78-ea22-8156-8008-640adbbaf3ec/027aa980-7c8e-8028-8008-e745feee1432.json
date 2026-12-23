@@ -1,0 +1,149 @@
+{
+  "id": "027aa980-7c8e-8028-8008-e745feee1432",
+  "name": "Verf\u00fcgbare Codeblockkategorien",
+  "type": "text",
+  "x": 9394.965331629477,
+  "y": 5764.90208736804,
+  "width": 239.99727836314378,
+  "height": 18.027525232110747,
+  "rotation": 359.99245852530464,
+  "selrect": {
+    "x": 9394.965331629477,
+    "y": 5764.90208736804,
+    "width": 239.99727836314378,
+    "height": 18.027525232110747,
+    "x1": 9394.965331629477,
+    "y1": 5764.90208736804,
+    "x2": 9634.96260999262,
+    "y2": 5782.929612600151
+  },
+  "points": [
+    {
+      "x": 9394.963970811048,
+      "y": 5764.915849984095
+    },
+    {
+      "x": 9634.961247595784,
+      "y": 5764.8883249576675
+    },
+    {
+      "x": 9634.963970811048,
+      "y": 5782.915849984095
+    },
+    {
+      "x": 9394.966694026309,
+      "y": 5782.943375010523
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "027aa980-7c8e-8028-8008-e746064bb3d5",
+  "frameId": "027aa980-7c8e-8028-8008-e66e7766e1db",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-poppins",
+                "fontSize": "14",
+                "fontWeight": "500",
+                "textDirection": "ltr",
+                "fontVariantId": "500",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#000000",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Poppins",
+                "text": "Verf\u00fcgbare Codeblockkategorien"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-poppins",
+            "key": "5glj",
+            "fontSize": "14",
+            "fontWeight": "500",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "500",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#000000",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "hideInViewer": false,
+  "pageId": "8b1c6e78-ea22-8156-8008-640adbbaf3ec",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "hidden": false,
+  "positionData": [
+    {
+      "x": 9394.965331629477,
+      "y": 5782.90208736804,
+      "width": 236.0703125,
+      "height": 19.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 236.0703125,
+      "y2": 18,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#000000",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Poppins",
+      "text": "Verf\u00fcgbare Codeblockkategorien"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}
